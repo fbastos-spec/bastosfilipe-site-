@@ -28,7 +28,7 @@ Chaque pièce du corpus se tient sur la même base. Elle est rappelée ici pour 
 
 **0.1 (Th).** Les positions 1 à 9 précèdent toute figure. Le 9 est la clôture, jamais le zéro : tout nombre s'écrit n = 9k + sa position, le compte des tours k et la position de 1 à 9. Le 9 ne ferme pas sur rien, il scelle un tour accompli. L'écriture « base moins un, fois k, plus position » est la congruence de position, elle vaut dans toute base ; elle n'est pas une numération bijective sans zéro. Foster (1947) écrit ainsi la base dix, avec un signe de plus pour dix ; Forslund (1995) étend le procédé à toute base ; prise sur les seuls neuf signes 1 à 9, c'est la base bijective neuf, où dix s'écrit 11.
 
-**0.2 (Th).** Les inversions ferment à 9 : 1 et 8, 2 et 7, 3 et 6, 4 et 5 ; 9 se ferme avec 9. Elles se lisent sans forcer dans les tables de multiplication : la table de n et la table de 9 − n sont inverses, leurs positions se répondent terme à terme et somment à 9. Sur le cercle des positions, chaque paire est un diamètre. Le centre des quatre paires est 4,5, et aucune position ne l'occupe : c'est le centre vide.
+**0.2 (Th).** Les inversions ferment à 9 : 1 et 8, 2 et 7, 3 et 6, 4 et 5 ; 9 se ferme avec 9. Elles se lisent sans forcer dans les tables de multiplication : la table de n et la table de 9 − n sont inverses, leurs positions se répondent terme à terme et somment à 9. Sur le cercle des neuf positions, chaque paire est une corde : les quatre cordes sont parallèles, de part et d'autre de l'axe qui passe par le 9, et chacune a son milieu sur cet axe (correctif du 3 décembre 2026 : la version mise en ligne écrivait « chaque paire est un diamètre », ce qui est faux sur neuf positions, aucune n'ayant de vis-à-vis exact). Le centre des quatre paires est 4,5, et aucune position ne l'occupe : c'est le centre vide.
 
 **0.3 (Th).** Après 2 et 3, un premier n'a jamais pour position 3, 6 ou 9 : un nombre de position 3, 6 ou 9 est divisible par 3. Tout premier est alors au bord d'un multiple de 6, un de moins ou un de plus, sur deux rails. Le rail du 5 porte 5, 11, 17, 23 ; le rail du 7 porte 7, 13, 19, 25. Les multiples de 6 sont l'axe, et aucun premier ne s'y pose. Vérifié sur les 5 761 453 premiers de 5 à cent millions.
 
@@ -190,7 +190,7 @@ Comptes faits sur les 600 premiers zéros, jusqu'à la hauteur 939,02.
 - la rampe de Gauss et la somme sur les zéros n'ont pas de correspondant : rien n'a été jeté, il n'y a rien à corriger ;
 - les zéros se lisent comme les jonctions de l'onde décalée ;
 - la droite du milieu devient le centre vide, 4,5 sur 9 ;
-- la cloche continue devient le cercle, et la symétrie devient les diamètres, les inversions.
+- la cloche continue devient le cercle, et la symétrie devient les cordes parallèles des inversions.
 
 **8.2 (L).** Chez eux, le point fixe est un zéro posé sur une droite ; chez l'auteur, c'est le centre vide, traversé deux fois par tour, jamais occupé.
 
