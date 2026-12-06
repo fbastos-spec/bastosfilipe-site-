@@ -29,8 +29,159 @@
 <div class="wrap page-shell d-page">
 <p style="font-size:.85rem;margin:0 0 6px"><a href="/en/library/">Library</a> / Paper</p>
 <h1 class="entry-title">Yang–Mills, Torsion and the Gap</h1>
-<p class="d-note">Text version of the memoir, for online reading, search and answer engines. The PDF is authoritative for layout and formulas: <a href="/arc/dossiers/Yang_Mills_torsion_and_the_gap_v1_0_en.pdf">PDF in English</a> · <a href="/arc/dossiers/Yang_Mills_la_torsion_et_le_gap_v1_0_fr.pdf">PDF en français</a>. Lean archive of steps 1 to 32 (42 modules, logs, verification script): <a href="/arc/dossiers/Yang_Mills_ARC_Lean_etapes_1_a_32.zip">Yang_Mills_ARC_Lean_etapes_1_a_32.zip</a>; Lean 4.32.0, Mathlib 81a5d257, repository yang-mills-group/OpenAI-YM-20261028 revision 3456e5e; no sorry, standard axioms only. Version 1.0, 3 December 2026. Filipe Bastos · ARC corpus · CC BY 4.0.</p>
+<p class="d-note">Text version of the memoir, for online reading, search and answer engines. The PDF is authoritative for layout and formulas: <a href="/arc/dossiers/Yang_Mills_torsion_and_the_gap_v1_1_en.pdf">PDF in English</a> · <a href="/arc/dossiers/Yang_Mills_la_torsion_et_le_gap_v1_1_fr.pdf">PDF en français</a>. Lean archive of steps 1 to 32 (42 modules, logs, verification script): <a href="/arc/dossiers/Yang_Mills_ARC_Lean_etapes_1_a_32.zip">Yang_Mills_ARC_Lean_etapes_1_a_32.zip</a>; Lean 4.32.0, Mathlib 81a5d257, repository yang-mills-group/OpenAI-YM-20261028 revision 3456e5e; no sorry, standard axioms only. Version 1.1, 6 December 2026: section 0, “Before the proof”, is added; no step and no statement of version 1.0 is changed. Version 1.0 of 3 December 2026 stays online (<a href="/arc/dossiers/Yang_Mills_torsion_and_the_gap_v1_0_en.pdf">PDF v1.0</a>). Filipe Bastos · ARC corpus · CC BY 4.0.</p>
 <p><strong>Abstract.</strong> The Jaffe–Witten problem asks that a quantum Yang–Mills theory on ℝ⁴ have a mass gap. This memoir argues that the gap never existed: it is neither proved nor refuted inside the received framework, because that framework manufactures it. The demonstration proceeds by formal equivalences checked in Lean 4, on the very definitions of the public repository OpenAI-YM-20261028: thirty-two steps, with no sorry and only the standard axioms. On the lattice, steps 6 to 17 build the transfer operator, its vacuum and the strict contraction at each turn; what exists is a torsion per turn and a step of one unit at the bottleneck between addresses 4 and 5, with no integer centre. On the reading, steps 18 to 32 name the gestures that turn this passage into a hole: 9 written as 0, which seats the fixed point of the site mirror on an address while the repository’s own link cut has none; the Wilson energy, a square that discards the turn and the sign; the vacuum subtracted from itself; a spectral measure that is itself a square, discards the phase and reads only the time axis; a band read from the seat where the whole vacuum measure sits, μ_Ω = δ₀. On SU(3), an empty interval appears as soon as the domain is restricted to the three central matrices and vanishes on the continuous family: the hole belongs to the chosen domain, not to the group. Deciding Gap T on these terms would amount to endorsing the reading these steps take apart. The burden of proof lies with them: to show that what they measure exists.</p>
+<h1 id="before-the-proof-what-it-means-to-settle-a-question">0. Before
+the proof: what it means to settle a question</h1>
+<p>In this section, [A] marks an axiom of the author, [F] a received and
+dated fact, [Corpus] a statement read under the axioms of the
+corpus.</p>
+<p>This section opens each of the corpus’s proofs on the Millennium
+problems. It says, in the terms of received logic, what a proof
+certifies, and how a question is settled when it is the question that is
+at issue. It is the same, word for word, in each of these proofs, except
+subsection 0.3 and the paragraphs that begin with “For this
+problem”.</p>
+<h2 id="the-axiom-of-5-december-2026">0.0 The axiom of 5 December
+2026</h2>
+<p><strong>[A] (the author, 5 December 2026).</strong> “A proof never
+exists outside a real structure.”</p>
+<p>Every proof has its closed geometry, its relational bonds, its volume
+and its logic. It is not a string of signs that would stand alone: it
+stands in a structure, and it is the structure that carries it. A proof
+must therefore pass every paradigm: if it holds only in the framework
+that wrote it, it certifies that framework and nothing else. The rule of
+method that follows is the author’s as well: nothing is proved by piling
+up cases; everything is proved by the constraint of structure.</p>
+<p>The axiom goes further than Popper and further than Kuhn. Popper
+(<em>Logik der Forschung</em>, 1934, [F]) keeps the fall and discards
+the rising: for him everything is conjecture, and the ground becomes a
+decision (Volume 5, chapter 11, [11.4]). Kuhn (<em>The Structure of
+Scientific Revolutions</em>, 1962, [F]) ties the proof to the paradigm
+that receives it. The axiom asks the opposite: that it pass from one
+paradigm to another without coming apart, because the structure that
+carries it belongs to none.</p>
+<h2 id="what-a-proof-certifies">0.1 What a proof certifies</h2>
+<p>A proof is a chain. It starts from posited axioms and advances step
+by step, each step authorised by a rule, to a conclusion. It guarantees
+that the conclusion follows from the axioms. It guarantees nothing about
+the axioms themselves: they are posited (Volume 6, <em>L’Histoire de la
+Preuve</em>, É 3.2). A valid proof therefore certifies that a statement
+conforms to a construction; it does not certify that the construction
+describes the object. If the construction is sound, the proof certifies
+something sound. If the construction has discarded a datum, the proof
+certifies what lacks that datum, with the same rigour.</p>
+<p>Logic established this by itself, in three theorems ([F], Volume 6, É
+3.5).</p>
+<ul>
+<li><strong>Gödel (1931).</strong> A consistent formal system that
+contains arithmetic does not prove its own consistency, and there are
+true statements it does not prove.</li>
+<li><strong>Gentzen (1936).</strong> The consistency of arithmetic can
+be proved, but only by a principle taken from outside the system and
+stronger than it.</li>
+<li><strong>Tarski (1933).</strong> Arithmetical truth cannot be defined
+in the language of arithmetic.</li>
+</ul>
+<p>A proof founds neither its consistency nor its truth; it is always
+founded from elsewhere. To judge a question is therefore first to judge
+the construction in which it is posed.</p>
+<h2 id="to-solve-and-to-render-moot">0.2 To solve, and to render
+moot</h2>
+<p>A question is closed in two ways. To solve it is to validate the
+question and give it the answer it asks for, in its framework. To render
+it <strong>moot</strong> (<em>non avenue</em>; Volume 5, <em>Les Grands
+Problèmes</em>, chapter 12, §0) is to prove that the question was posed
+in a framework that lacked a datum, to name that datum, to date it, to
+prove what it gives back, and to show that once it is given back the
+question no longer arises in its received form: it was questioning the
+instrument and not the object. The second gesture is more demanding than
+the first: four things are owed, and the chapter “What step 28 brings
+together” gives them.</p>
+<h2 id="stepping-outside-the-framework-to-judge-the-seat">0.3 Stepping
+outside the framework to judge the seat</h2>
+<p>It must be said why this memoir looks at their construction from
+outside, and why that look is legitimate.</p>
+<p>Their statement (Jaffe and Witten, [1]) asks for a theory on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>4</mn></msup><annotation encoding="application/x-tex">{\mathbb{R}}^{4}</annotation></semantics></math>
+that satisfies axioms, and for an empty interval in its energy spectrum,
+above the vacuum. In the repository, the target is Gap(T): there exists
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta &gt; 0</annotation></semantics></math>
+such that the projection-valued measure vanishes on the band
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><msup><mi>p</mi><mn>0</mn></msup><mo>&lt;</mo><mi>Δ</mi></mrow><annotation encoding="application/x-tex">0 &lt; p^{0} &lt; \Delta</annotation></semantics></math>.
+This band is read from one point, the origin, where axioms W0 to W2 seat
+the whole measure of the vacuum:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>μ</mi><mi>Ω</mi></msub><mo>=</mo><msub><mi>δ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\mu_{\Omega} = \delta_{0}</annotation></semantics></math>
+(step 31). Their framework therefore begins by positing the seat from
+which the gap will be measured, and it posits it by definition and by
+normalisation, not by a count.</p>
+<p>When a framework does this, it cannot be judged from inside. From
+inside, one can only measure from that seat, and so take for granted
+what is to be examined. This is the lesson of Gödel and Gentzen: the
+consistency of arithmetic is not established within arithmetic; Gentzen
+stepped outside the system, and it is by stepping outside that he could
+say what the system held. The parallel is a parallel of form, and it is
+declared as such.</p>
+<p>This memoir steps outside in the same way. It does not measure from
+their seat. It looks, on the very definitions of the repository, at what
+each gesture of the reading keeps and what it discards before the band
+is read: the site mirror, the Wilson square, the subtraction of the
+vacuum, the spectral measure.</p>
+<h2 id="three-marks-of-a-statement-posed-in-a-framework-at-issue">0.4
+Three marks of a statement posed in a framework at issue</h2>
+<p>The Millennium Prize statements are written in a language that
+changes the object along the way without changing its name (Volume 5,
+chapter 1). Three marks signal it, always the same [Corpus]:</p>
+<ul>
+<li><strong>M1</strong>, one name for two objects of distinct
+status;</li>
+<li><strong>M2</strong>, an endless sequence ended by an equals
+sign;</li>
+<li><strong>M3</strong>, what the instrument manufactures, declared a
+property of the object.</li>
+</ul>
+<p><strong>For this problem.</strong> For Yang–Mills: the word “gap”
+covers a step of one unit at the bottleneck, between addresses 4 and 5
+(steps 16 and 17), and an empty interval of the spectral measure (M1);
+and what the reading manufactures, a hole that appears on the three
+central matrices of SU(3) and disappears on the continuous family (step
+29 and complement), is questioned as a property of the group (M3).</p>
+<h2 id="the-precedents-a-parallel-of-form">0.5 The precedents: a
+parallel of form</h2>
+<p>The history of mathematics counts, among its great resolutions,
+answers that say neither yes nor no. They prove that the framework in
+which the question is posed cannot decide it, or that what is asked is
+impossible with the tools posited. Each is held to be a complete
+resolution ([F]).</p>
+<ul>
+<li><strong>The continuum hypothesis</strong>, Hilbert’s first problem
+(1900). Gödel (1938, monograph of 1940) proves that it cannot be refuted
+from the received axioms of set theory; Cohen (1963) proves that it
+cannot be proved either. The answer is that the question, posed in this
+framework, has no answer in this framework.</li>
+<li><strong>Hilbert’s tenth problem.</strong> A procedure was asked for
+that decides whether a Diophantine equation has integer solutions.
+Matiyasevich (1970), completing the work of Davis, Putnam and Robinson,
+proves that no such procedure can exist.</li>
+<li><strong>Equations of degree five.</strong> A formula by radicals was
+sought. Ruffini (1799) and then Abel (1824) prove that there is none in
+general.</li>
+<li><strong>Ruler-and-compass constructions.</strong> Doubling the cube
+and trisecting the angle are declared impossible by Wantzel (1837);
+squaring the circle by Lindemann (1882).</li>
+</ul>
+<p>Each of these answers is final: no one is still looking for the
+formula of degree five, or for the compass that trisects the angle.</p>
+<p>These precedents are not the postulate; they are a parallel of form
+to it, declared as such. What is borrowed from them comes down to two
+things, which do not depend on their mechanism: that a proof certifies a
+construction and not the object, and that a question is also closed by
+proving what its framework cannot fix.</p>
+<p><strong>For this problem.</strong> This memoir claims no independence
+from the axioms, and it does not claim that the construction asked for
+is impossible. Gödel serves here to say what a proof certifies, not to
+say that the question is undecidable. The mechanism of the memoir is
+specific to Yang–Mills: it is given by steps 18 to 32.</p>
 <h1 id="statement-of-scope">Statement of scope</h1>
 <p>The gap never existed. It is neither proved nor refuted inside their framework: that framework manufactures it. The steps of this memoir show how, on the very definitions of the repository. Their zero is the fixed point of the site mirror, E ↦ −E, whereas the repository’s own link cut, r ↦ −1 − r, has no fixed point on any integer address. The Wilson energy is a square that discards the turn and the sign. Their spectral measure is a square that discards the phase, and their band reads only the time axis. On SU(3), an empty interval appears as soon as the domain is restricted to the three central matrices (step 29), and it vanishes on the continuous family, which reaches down to zero (complement): the hole belongs to the chosen domain, not to the group. Their vacuum is fixed by its own normalisation, its whole mass sits on that seat, and the band is read from it; the separation that the subtraction carries is already laid down as a premise. Deciding Gap T on these terms would amount to endorsing the reading these steps take apart. The burden of proof lies with them: to show that what they measure exists.</p>
 <h1 id="what-the-erased-centre-makes-it-possible-to-distinguish">What the erased centre makes it possible to distinguish</h1>
@@ -536,6 +687,17 @@
 <h2 id="reproduction">Reproduction</h2>
 <p>Lean 4.32.0, repository [2], Mathlib <code>81a5d257</code>. From the unzipped folder, after installing the dependencies, run the command below. The script builds the ARC modules in a fresh directory and records the outputs. See <code>LISEZ_MOI.md</code>.</p>
 <p><code>python3 verifier.py /path/to/repository --preparer</code></p>
+
+<h1 id="corrections-and-evolution">Corrections and evolution</h1>
+<p>Nothing is erased; additions are dated.</p>
+<p><strong>Version 1.1 (6 December 2026).</strong> Section 0, new:
+“Before the proof”, in the form common to the corpus’s proofs on the
+Millennium problems (Riemann, Yang–Mills, Birch and Swinnerton-Dyer):
+the axiom of 5 December 2026; Gödel, Gentzen and Tarski on what a proof
+certifies; to solve or to render moot; the seat posited by their axioms
+(step 31); the three marks; the precedents as a parallel of form. No
+Lean step and no statement of version 1.0 is changed. Version 1.0 of 3
+December 2026 stays online.</p>
 
 </div>
 </main>

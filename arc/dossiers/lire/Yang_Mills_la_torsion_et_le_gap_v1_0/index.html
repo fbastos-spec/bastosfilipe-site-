@@ -29,8 +29,162 @@
 <div class="wrap page-shell d-page">
 <p style="font-size:.85rem;margin:0 0 6px"><a href="/bibliotheque-des-documents/">Bibliothèque des documents</a> / Dossier</p>
 <h1 class="entry-title">Yang–Mills, la torsion et le gap</h1>
-<p class="d-note">Version texte du mémoire, pour la lecture en ligne, la recherche et les moteurs de réponse. Le PDF fait foi pour la mise en page et les formules : <a href="/arc/dossiers/Yang_Mills_la_torsion_et_le_gap_v1_0_fr.pdf">PDF en français</a> · <a href="/arc/dossiers/Yang_Mills_torsion_and_the_gap_v1_0_en.pdf">PDF in English</a>. Archive Lean des étapes 1 à 32 (42 modules, journaux, script de vérification) : <a href="/arc/dossiers/Yang_Mills_ARC_Lean_etapes_1_a_32.zip">Yang_Mills_ARC_Lean_etapes_1_a_32.zip</a> ; Lean 4.32.0, Mathlib 81a5d257, dépôt yang-mills-group/OpenAI-YM-20261028 révision 3456e5e ; aucun sorry, axiomes standard seuls. Version 1.0, 3 décembre 2026. Filipe Bastos · Corpus ARC · CC BY 4.0.</p>
+<p class="d-note">Version texte du mémoire, pour la lecture en ligne, la recherche et les moteurs de réponse. Le PDF fait foi pour la mise en page et les formules : <a href="/arc/dossiers/Yang_Mills_la_torsion_et_le_gap_v1_1_fr.pdf">PDF en français</a> · <a href="/arc/dossiers/Yang_Mills_torsion_and_the_gap_v1_1_en.pdf">PDF in English</a>. Archive Lean des étapes 1 à 32 (42 modules, journaux, script de vérification) : <a href="/arc/dossiers/Yang_Mills_ARC_Lean_etapes_1_a_32.zip">Yang_Mills_ARC_Lean_etapes_1_a_32.zip</a> ; Lean 4.32.0, Mathlib 81a5d257, dépôt yang-mills-group/OpenAI-YM-20261028 révision 3456e5e ; aucun sorry, axiomes standard seuls. Version 1.1, 6 décembre 2026 : la section 0, « Avant la preuve », est ajoutée ; aucune étape ni aucun énoncé de la version 1.0 n’est changé. La version 1.0 du 3 décembre 2026 demeure en ligne (<a href="/arc/dossiers/Yang_Mills_la_torsion_et_le_gap_v1_0_fr.pdf">PDF v1.0</a>). Filipe Bastos · Corpus ARC · CC BY 4.0.</p>
 <p><strong>Résumé.</strong> Le problème de Jaffe et Witten demande qu’une théorie quantique de Yang–Mills sur ℝ⁴ possède un gap de masse. Ce mémoire soutient que ce gap n’a jamais existé : il n’est ni prouvé ni réfuté à l’intérieur du cadre reçu, parce que c’est ce cadre qui le fabrique. La démonstration procède par équivalences formelles vérifiées en Lean 4, sur les définitions mêmes du dépôt public OpenAI-YM-20261028 : trente-deux étapes, sans aucun sorry, avec les seuls axiomes standard. Sur le réseau, les étapes 6 à 17 construisent le transfert, son vide et la contraction stricte à chaque tour ; ce qui existe est une torsion par tour et un pas d’une unité au goulot entre les adresses 4 et 5, sans centre entier. Sur la lecture, les étapes 18 à 32 nomment les gestes qui changent ce passage en trou : le 9 écrit 0, qui pose le point fixe du miroir site sur une adresse alors que la coupe lien du dépôt n’en a aucune ; l’énergie de Wilson, un carré qui jette le tour et le signe ; le vide soustrait de lui-même ; une mesure spectrale qui est elle-même un carré, jette la phase et ne lit que l’axe du temps ; une bande lue depuis le siège où toute la mesure du vide est posée, μ_Ω = δ₀. Sur SU(3), un intervalle vide apparaît dès que l’on restreint le domaine aux trois matrices centrales et disparaît sur la famille continue : le trou appartient au domaine choisi, non au groupe. Trancher Gap T dans ces termes reviendrait à reconnaître la lecture que ces étapes démontent. La charge de la preuve est de leur côté : montrer que ce qu’ils mesurent existe.</p>
+<h1 id="avant-la-preuve-ce-que-veut-dire-résoudre-une-question">0. Avant
+la preuve : ce que veut dire résoudre une question</h1>
+<p>Dans cette section, [A] marque un axiome de l’auteur, [F] un fait
+reçu et daté, [Corpus] un énoncé lu sous les axiomes du corpus.</p>
+<p>Cette section ouvre chacune des preuves du corpus sur les problèmes
+du millénaire. Elle dit, dans les termes de la logique reçue, ce qu’une
+preuve certifie, et comment une question se résout quand c’est la
+question qui est en cause. Elle est la même, mot pour mot, dans chacune
+de ces preuves, sauf la sous-section 0.3 et les alinéas qui commencent
+par « Pour ce problème ».</p>
+<h2 id="laxiome-du-5-décembre-2026">0.0 L’axiome du 5 décembre 2026</h2>
+<p><strong>[A] (l’auteur, 5 décembre 2026).</strong> « Une preuve
+n’existe jamais en dehors d’une structure réelle. »</p>
+<p>Toute preuve a sa géométrie fermée, ses liaisons relationnelles, son
+volume et sa logique. Elle n’est pas une suite de signes qui tiendrait
+seule : elle tient dans une structure, et c’est la structure qui la
+porte. Une preuve doit donc passer tout paradigme : si elle ne vaut que
+dans le cadre qui l’a écrite, elle certifie ce cadre et rien d’autre. La
+règle de méthode qui en découle est de l’auteur aussi : rien ne se
+prouve par empilement de cas ; tout se prouve par la contrainte de
+structure.</p>
+<p>L’axiome va plus loin que Popper et plus loin que Kuhn. Popper
+(<em>Logik der Forschung</em>, 1934, [F]) garde la chute et jette le
+relèvement : chez lui tout est conjecture, et le sol devient une
+décision (Volume 5, chapitre 11, [11.4]). Kuhn (<em>La Structure des
+révolutions scientifiques</em>, 1962, [F]) attache la preuve au
+paradigme qui la reçoit. L’axiome demande l’inverse : qu’elle passe d’un
+paradigme à l’autre sans se défaire, parce que la structure qui la porte
+n’appartient à aucun.</p>
+<h2 id="ce-quune-preuve-certifie">0.1 Ce qu’une preuve certifie</h2>
+<p>Une preuve est une chaîne. Elle part d’axiomes posés et avance pas
+après pas, chaque pas autorisé par une règle, jusqu’à une conclusion.
+Elle garantit que la conclusion découle des axiomes. Elle ne garantit
+rien des axiomes eux-mêmes : ils se posent (Volume 6, <em>L’Histoire de
+la Preuve</em>, É 3.2). Une preuve valide certifie donc qu’un énoncé est
+conforme à une construction ; elle ne certifie pas que la construction
+décrit l’objet. Si la construction est saine, la preuve certifie du
+sain. Si la construction a jeté une donnée, la preuve certifie ce qui
+manque de cette donnée, avec la même rigueur.</p>
+<p>La logique l’a établi d’elle-même, en trois théorèmes ([F], Volume 6,
+É 3.5).</p>
+<ul>
+<li><strong>Gödel (1931).</strong> Un système formel cohérent qui
+contient l’arithmétique ne démontre pas sa propre cohérence, et il
+existe des énoncés vrais qu’il ne démontre pas.</li>
+<li><strong>Gentzen (1936).</strong> La cohérence de l’arithmétique se
+démontre, mais seulement par un principe pris hors du système et plus
+fort que lui.</li>
+<li><strong>Tarski (1933).</strong> La vérité arithmétique ne se définit
+pas dans le langage de l’arithmétique.</li>
+</ul>
+<p>La preuve ne fonde ni sa cohérence ni sa vérité ; elle se fonde
+toujours d’ailleurs. Juger une question, c’est donc d’abord juger la
+construction dans laquelle elle est posée.</p>
+<h2 id="résoudre-et-rendre-non-avenue">0.2 Résoudre, et rendre non
+avenue</h2>
+<p>Une question se ferme de deux façons. Résoudre, c’est valider la
+question et lui donner la réponse qu’elle demande, dans son cadre.
+Rendre <strong>non avenue</strong> (Volume 5, <em>Les Grands
+Problèmes</em>, chapitre 12, §0), c’est démontrer que la question fut
+posée dans un cadre auquel il manquait une donnée, nommer cette donnée,
+la dater, démontrer ce qu’elle rend, et montrer qu’une fois rendue la
+question ne se pose plus sous sa forme reçue : elle interrogeait
+l’instrument et non l’objet. Le second geste est plus exigeant que le
+premier : quatre choses sont dues, et le chapitre « Ce que réunit
+l’étape 28 » les rend.</p>
+<h2 id="sortir-du-cadre-pour-juger-le-siège">0.3 Sortir du cadre pour
+juger le siège</h2>
+<p>Il faut dire pourquoi ce mémoire regarde leur construction du dehors,
+et pourquoi ce regard est légitime.</p>
+<p>Leur énoncé (Jaffe et Witten, [1]) demande une théorie sur
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>4</mn></msup><annotation encoding="application/x-tex">{\mathbb{R}}^{4}</annotation></semantics></math>
+qui satisfait des axiomes, et un intervalle vide dans son spectre
+d’énergie, au-dessus du vide. Dans le dépôt, la cible est Gap(T) : il
+existe
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta &gt; 0</annotation></semantics></math>
+tel que la mesure à valeurs projecteurs s’annule sur la bande
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><msup><mi>p</mi><mn>0</mn></msup><mo>&lt;</mo><mi>Δ</mi></mrow><annotation encoding="application/x-tex">0 &lt; p^{0} &lt; \Delta</annotation></semantics></math>.
+Cette bande est lue depuis un point, l’origine, où les axiomes W0 à W2
+posent toute la mesure du vide :
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>μ</mi><mi>Ω</mi></msub><mo>=</mo><msub><mi>δ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\mu_{\Omega} = \delta_{0}</annotation></semantics></math>
+(étape 31). Leur cadre commence donc par poser le siège depuis lequel le
+gap sera mesuré, et il le pose par définition et par normalisation, non
+par un compte.</p>
+<p>Quand un cadre fait cela, on ne peut pas le juger du dedans. Du
+dedans, on ne peut que mesurer depuis ce siège, donc tenir pour acquis
+ce qu’il s’agit d’examiner. C’est la leçon de Gödel et de Gentzen : la
+cohérence de l’arithmétique ne s’établit pas dans l’arithmétique ;
+Gentzen est sorti du système, et c’est en sortant qu’il a pu dire ce que
+le système tenait. Le parallèle est un parallèle de forme, et il est
+déclaré tel.</p>
+<p>Ce mémoire sort de la même façon. Il ne mesure pas depuis leur siège.
+Il regarde, sur les définitions mêmes du dépôt, ce que chaque geste de
+la lecture garde et ce qu’il jette avant que la bande soit lue : le
+miroir site, le carré de Wilson, la soustraction du vide, la mesure
+spectrale.</p>
+<h2 id="trois-marques-dun-énoncé-posé-dans-un-cadre-en-cause">0.4 Trois
+marques d’un énoncé posé dans un cadre en cause</h2>
+<p>Les énoncés du prix du millénaire sont écrits dans une langue qui
+change l’objet en route sans changer son nom (Volume 5, chapitre 1).
+Trois marques le signalent, toujours les mêmes [Corpus] :</p>
+<ul>
+<li><strong>M1</strong>, un seul nom pour deux objets de statut distinct
+;</li>
+<li><strong>M2</strong>, une file sans fin terminée par un signe égal
+;</li>
+<li><strong>M3</strong>, ce que l’instrument fabrique, déclaré propriété
+de l’objet.</li>
+</ul>
+<p><strong>Pour ce problème.</strong> Pour Yang–Mills : le mot « gap »
+couvre un pas d’une unité au goulot, entre les adresses 4 et 5 (étapes
+16 et 17), et un intervalle vide de la mesure spectrale (M1) ; et ce que
+la lecture fabrique, un trou qui apparaît sur les trois matrices
+centrales de SU(3) et disparaît sur la famille continue (étape 29 et
+complément), est interrogé comme une propriété du groupe (M3).</p>
+<h2 id="les-précédents-un-parallèle-de-forme">0.5 Les précédents : un
+parallèle de forme</h2>
+<p>L’histoire des mathématiques compte, parmi ses grandes résolutions,
+des réponses qui ne disent ni oui ni non. Elles démontrent que le cadre
+où la question est posée ne peut pas la trancher, ou que la demande est
+impossible avec les outils posés. Chacune est tenue pour une résolution
+complète ([F]).</p>
+<ul>
+<li><strong>L’hypothèse du continu</strong>, premier problème de Hilbert
+(1900). Gödel (1938, monographie de 1940) démontre qu’on ne peut pas la
+réfuter à partir des axiomes reçus de la théorie des ensembles ; Cohen
+(1963) démontre qu’on ne peut pas non plus la démontrer. La réponse est
+que la question, posée dans ce cadre, n’a pas de réponse dans ce
+cadre.</li>
+<li><strong>Le dixième problème de Hilbert.</strong> On demandait un
+procédé qui décide si une équation diophantienne a des solutions
+entières. Matiyasevich (1970), achevant les travaux de Davis, Putnam et
+Robinson, démontre qu’un tel procédé ne peut pas exister.</li>
+<li><strong>Les équations de degré cinq.</strong> On cherchait une
+formule par radicaux. Ruffini (1799) puis Abel (1824) démontrent qu’il
+n’en existe pas en général.</li>
+<li><strong>Les constructions à la règle et au compas.</strong> La
+duplication du cube et la trisection de l’angle sont déclarées
+impossibles par Wantzel (1837) ; la quadrature du cercle par Lindemann
+(1882).</li>
+</ul>
+<p>Chacune de ces réponses est finale : personne ne cherche plus la
+formule du degré cinq, ni le compas qui triple l’angle.</p>
+<p>Ces précédents ne sont pas le postulat ; ils en sont un parallèle de
+forme, déclaré tel. Ce qui leur est emprunté tient en deux choses, qui
+ne dépendent pas de leur mécanisme : qu’une preuve certifie une
+construction et non l’objet, et qu’une question se ferme aussi en
+démontrant ce que son cadre ne peut pas fixer.</p>
+<p><strong>Pour ce problème.</strong> Ce mémoire n’affirme aucune
+indépendance à l’égard des axiomes, et il n’affirme pas que la
+construction demandée est impossible. Gödel sert ici à dire ce qu’une
+preuve certifie, non à dire que la question est indécidable. Le
+mécanisme du mémoire est propre à Yang–Mills : il est donné par les
+étapes 18 à 32.</p>
 <h1 id="résultat-de-portée">Résultat de portée</h1>
 <p>Le gap n’a jamais existé. Il n’est ni prouvé ni réfuté à l’intérieur de leur cadre : c’est ce cadre qui le fabrique. Les étapes de ce mémoire montrent comment, sur les définitions mêmes du dépôt. Leur zéro est le point fixe du miroir site, E ↦ −E, alors que la coupe lien du dépôt, r ↦ −1 − r, n’a de point fixe sur aucune adresse entière. L’énergie de Wilson est un carré qui jette le tour et le signe. Leur mesure spectrale est un carré qui jette la phase, et leur bande ne lit que l’axe du temps. Sur SU(3), un intervalle vide apparaît dès que l’on restreint le domaine aux trois matrices centrales (étape 29), et il disparaît sur la famille continue, qui descend jusqu’à zéro (complément) : le trou appartient au domaine choisi, non au groupe. Leur vide est fixé par sa propre normalisation, toute sa masse est posée sur ce siège, et la bande est lue depuis lui ; la séparation que la soustraction transporte est déjà posée en prémisse. Trancher Gap T dans ces termes reviendrait à reconnaître la lecture que ces étapes démontent. La charge de la preuve est de leur côté : montrer que ce qu’ils mesurent existe.</p>
 <h1 id="ce-que-le-centre-effacé-permet-de-distinguer">Ce que le centre effacé permet de distinguer</h1>
@@ -535,6 +689,17 @@
 <h2 id="reproduction">Reproduction</h2>
 <p>Lean 4.32.0, dépôt [2], Mathlib <code>81a5d257</code>. Depuis le dossier décompressé, après installation des dépendances, exécuter la commande ci-dessous. Le script construit les modules ARC dans un répertoire neuf et enregistre les sorties. Voir <code>LISEZ_MOI.md</code>.</p>
 <p><code>python3 verifier.py /chemin/du/depot --preparer</code></p>
+
+<h1 id="corrections-et-évolution">Corrections et évolution</h1>
+<p>Rien n’est effacé ; les ajouts sont datés.</p>
+<p><strong>Version 1.1 (6 décembre 2026).</strong> Section 0, neuve : «
+Avant la preuve », dans la forme commune aux preuves du corpus sur les
+problèmes du millénaire (Riemann, Yang–Mills, Birch et Swinnerton-Dyer)
+: l’axiome du 5 décembre 2026 ; Gödel, Gentzen et Tarski sur ce qu’une
+preuve certifie ; résoudre ou rendre non avenue ; le siège posé par
+leurs axiomes (étape 31) ; les trois marques ; les précédents comme
+parallèle de forme. Aucune étape Lean et aucun énoncé de la version 1.0
+n’est changé. La version 1.0 du 3 décembre 2026 demeure en ligne.</p>
 
 </div>
 </main>
