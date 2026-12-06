@@ -29,7 +29,7 @@
 <div class="wrap page-shell d-page">
 <p style="font-size:.85rem;margin:0 0 6px"><a href="/en/library/">Library</a> / Paper</p>
 <h1 class="entry-title">Yang–Mills, Torsion and the Gap</h1>
-<p class="d-note">Text version of the memoir, for online reading, search and answer engines. The PDF is authoritative for layout and formulas: <a href="/arc/dossiers/Yang_Mills_torsion_and_the_gap_v1_1_en.pdf">PDF in English</a> · <a href="/arc/dossiers/Yang_Mills_la_torsion_et_le_gap_v1_1_fr.pdf">PDF en français</a>. Lean archive of steps 1 to 32 (42 modules, logs, verification script): <a href="/arc/dossiers/Yang_Mills_ARC_Lean_etapes_1_a_32.zip">Yang_Mills_ARC_Lean_etapes_1_a_32.zip</a>; Lean 4.32.0, Mathlib 81a5d257, repository yang-mills-group/OpenAI-YM-20261028 revision 3456e5e; no sorry, standard axioms only. Version 1.1, 6 December 2026: section 0, “Before the proof”, is added; no step and no statement of version 1.0 is changed. Version 1.0 of 3 December 2026 stays online (<a href="/arc/dossiers/Yang_Mills_torsion_and_the_gap_v1_0_en.pdf">PDF v1.0</a>). Filipe Bastos · ARC corpus · CC BY 4.0.</p>
+<p class="d-note">Text version of the memoir, for online reading, search and answer engines. The PDF is authoritative for layout and formulas: <a href="/arc/dossiers/Yang_Mills_torsion_and_the_gap_v1_2_en.pdf">PDF in English</a> · <a href="/arc/dossiers/Yang_Mills_la_torsion_et_le_gap_v1_2_fr.pdf">PDF en français</a>. Lean archive of steps 1 to 32 (42 modules, logs, verification script): <a href="/arc/dossiers/Yang_Mills_ARC_Lean_etapes_1_a_32.zip">Yang_Mills_ARC_Lean_etapes_1_a_32.zip</a>; Lean 4.32.0, Mathlib 81a5d257, repository yang-mills-group/OpenAI-YM-20261028 revision 3456e5e; no sorry, standard axioms only. Version 1.2, 6 December 2026: a chapter “Answers given in advance” is added (<a href="/arc/dossiers/Yang_Mills_torsion_and_the_gap_v1_1_en.pdf">PDF v1.1</a>). Version 1.1, 6 December 2026: section 0, “Before the proof”, is added; no step and no statement of version 1.0 is changed. Version 1.0 of 3 December 2026 stays online (<a href="/arc/dossiers/Yang_Mills_torsion_and_the_gap_v1_0_en.pdf">PDF v1.0</a>). Filipe Bastos · ARC corpus · CC BY 4.0.</p>
 <p><strong>Abstract.</strong> The Jaffe–Witten problem asks that a quantum Yang–Mills theory on ℝ⁴ have a mass gap. This memoir argues that the gap never existed: it is neither proved nor refuted inside the received framework, because that framework manufactures it. The demonstration proceeds by formal equivalences checked in Lean 4, on the very definitions of the public repository OpenAI-YM-20261028: thirty-two steps, with no sorry and only the standard axioms. On the lattice, steps 6 to 17 build the transfer operator, its vacuum and the strict contraction at each turn; what exists is a torsion per turn and a step of one unit at the bottleneck between addresses 4 and 5, with no integer centre. On the reading, steps 18 to 32 name the gestures that turn this passage into a hole: 9 written as 0, which seats the fixed point of the site mirror on an address while the repository’s own link cut has none; the Wilson energy, a square that discards the turn and the sign; the vacuum subtracted from itself; a spectral measure that is itself a square, discards the phase and reads only the time axis; a band read from the seat where the whole vacuum measure sits, μ_Ω = δ₀. On SU(3), an empty interval appears as soon as the domain is restricted to the three central matrices and vanishes on the continuous family: the hole belongs to the chosen domain, not to the group. Deciding Gap T on these terms would amount to endorsing the reading these steps take apart. The burden of proof lies with them: to show that what they measure exists.</p>
 <h1 id="before-the-proof-what-it-means-to-settle-a-question">0. Before
 the proof: what it means to settle a question</h1>
@@ -480,6 +480,54 @@ specific to Yang–Mills: it is given by steps 18 to 32.</p>
 <h2 id="one-spectral-vacuum-two-answers-about-the-excitations">One spectral vacuum, two answers about the excitations</h2>
 <p>Step 31 gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>μ</mi><mi>Ω</mi></msub><mo>=</mo><msub><mi>δ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\mu_{\Omega} = \delta_{0}</annotation></semantics></math>. To see exactly what this information determines, take two diagonal operators on an orthonormal basis <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>e</mi><mn>0</mn></msub><mo>,</mo><msub><mi>e</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">e_{0},e_{1},\ldots</annotation></semantics></math>, with the same vacuum <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Ω</mi><mo>=</mo><msub><mi>e</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\Omega = e_{0}</annotation></semantics></math> of energy zero. In the first, each <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>e</mi><mi>n</mi></msub><annotation encoding="application/x-tex">e_{n}</annotation></semantics></math> with index <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n \geq 1</annotation></semantics></math> has energy <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>. In the second, it has energy <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">1/n</annotation></semantics></math>. The vacuum measure is identical in both examples. Yet the band <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,1)</annotation></semantics></math> is empty for the first. In the second, every <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta &gt; 0</annotation></semantics></math> admits an integer <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>1</mn><mi>/</mi><mi>Δ</mi></mrow><annotation encoding="application/x-tex">n &gt; 1/\Delta</annotation></semantics></math>, and the state <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>e</mi><mi>n</mi></msub><annotation encoding="application/x-tex">e_{n}</annotation></semantics></math> has all its mass in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>Δ</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,\Delta)</annotation></semantics></math>. These elementary examples illustrate the logic of the vacuum measure.</p>
 <p>At the bottleneck, the unit measures the distance between two addresses. At the spectral seat, the unit measures the mass the vacuum carries at the origin. <strong>That the seat carries the whole mass of the vacuum fixes no distance to the first excitation.</strong> The indirect objection thus establishes what an erased datum prevents one from inferring. In §11.8 of <em>Le centre effacé</em>, this erasure is the cause: a value that keeps neither the turn nor the origin cannot say how far away an excitation is. The gap demanded of it is that distance, read exactly where it was erased.</p>
+<h1 id="answers-given-in-advance">Answers given in advance</h1>
+<p>These answers follow an outside audit of 6 December 2026. Each one
+stands on a count or on a line of the memoir.</p>
+<p><strong>“An energy that descends continuously to zero does not
+exclude a quantum gap: the harmonic oscillator is the example.”</strong>
+The memoir says so itself, in the chapter “Which object carries the
+gap?”: “A statement about a family of matrices answers a different
+question from a statement about the excitations of such a theory”, and:
+“Choosing a plaquette angle of arbitrarily small energy does not by
+itself supply such a vector.” Step 29 and its complement establish
+nothing about the spectrum. They establish this: with the same Wilson
+formula and in the same group SU(3), an empty interval appears on the
+three central matrices and disappears on the continuous family. The hole
+follows the chosen domain.</p>
+<p><strong>“With the same Wilson action and the same seat, U(1) in four
+dimensions has no gap at weak coupling: so the instrument does not
+manufacture the gap.”</strong> Two counts. First, U(1) is not in the
+question: the statement asks for a compact simple gauge group [1], and
+U(1) is not one. Second, the example says something other than what it
+is made to say. For this same group and this same instrument, the theory
+has no gap in four dimensions at weak coupling (Guth, 1980; Fröhlich and
+Spencer, 1982), it confines and carries a gap in four dimensions at
+strong coupling (Osterwalder and Seiler, 1978), and it confines in three
+dimensions at every coupling (Göpfert and Mack, 1982). One group,
+opposite answers: the gap does not follow the group, it follows the
+dimension and the setting of the reading. This is the form of step
+29.</p>
+<p><strong>“SU(3) in four dimensions generates the hadron spectrum: the
+lattice computes it to within one or two per cent.”</strong> The
+computation cited (Dürr and collaborators, <em>Science</em>, 2008) is
+numerical. It concerns the theory with quarks, not pure Yang–Mills; it
+is done on three lattice spacings and in finite volume; and its scale is
+fixed from outside, by a measured mass, because the lattice gives only
+ratios. It says nothing about the uniform rate as the spacing tends to
+zero, which is the obstacle isolated at step 15. That rate is
+established by no theorem: it is the very statement of the prize [1].
+One cannot hold the question open and oppose it as an established
+fact.</p>
+<p><strong>“Seating the vacuum at the origin prejudges neither the
+presence nor the absence of a gap.”</strong> This is a theorem of this
+memoir, not an objection. The chapter “One spectral vacuum, two answers
+about the excitations” gives two operators of energies 1 and 1/n with
+the same vacuum measure, and concludes: the seat fixes no distance to
+the first excitation.</p>
+<p><strong>“The statements are certified by Lean.”</strong> They are, on
+both sides. A certificate establishes that a statement follows from its
+definitions (section 0.1). It does not say that the definitions describe
+the object. It is on the definitions that this memoir bears.</p>
 <h1 id="concordance-of-proofs-steps-1-to-14">Concordance of proofs · Steps 1 to 14</h1>
 <p>The number after the file name gives the declaration line in the attached archive. Each entry points to the complete proof term.</p>
 <table>
@@ -690,14 +738,18 @@ specific to Yang–Mills: it is given by steps 18 to 32.</p>
 
 <h1 id="corrections-and-evolution">Corrections and evolution</h1>
 <p>Nothing is erased; additions are dated.</p>
+<p><strong>Version 1.2 (6 December 2026).</strong> New chapter, “Answers
+given in advance”, after an outside audit of the same day: the
+oscillator, U(1), the lattice hadron computation, the seat,
+certification. No Lean step and no earlier statement is changed.</p>
 <p><strong>Version 1.1 (6 December 2026).</strong> Section 0, new:
 “Before the proof”, in the form common to the corpus’s proofs on the
 Millennium problems (Riemann, Yang–Mills, Birch and Swinnerton-Dyer):
 the axiom of 5 December 2026; Gödel, Gentzen and Tarski on what a proof
 certifies; to solve or to render moot; the seat posited by their axioms
 (step 31); the three marks; the precedents as a parallel of form. No
-Lean step and no statement of version 1.0 is changed. Version 1.0 of 3
-December 2026 stays online.</p>
+Lean step and no statement of version 1.0 is changed. Versions 1.0 of 3
+December and 1.1 of 6 December 2026 stay online.</p>
 
 </div>
 </main>

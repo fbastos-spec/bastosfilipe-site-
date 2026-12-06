@@ -29,7 +29,7 @@
 <div class="wrap page-shell d-page">
 <p style="font-size:.85rem;margin:0 0 6px"><a href="/bibliotheque-des-documents/">Bibliothèque des documents</a> / Dossier</p>
 <h1 class="entry-title">Yang–Mills, la torsion et le gap</h1>
-<p class="d-note">Version texte du mémoire, pour la lecture en ligne, la recherche et les moteurs de réponse. Le PDF fait foi pour la mise en page et les formules : <a href="/arc/dossiers/Yang_Mills_la_torsion_et_le_gap_v1_1_fr.pdf">PDF en français</a> · <a href="/arc/dossiers/Yang_Mills_torsion_and_the_gap_v1_1_en.pdf">PDF in English</a>. Archive Lean des étapes 1 à 32 (42 modules, journaux, script de vérification) : <a href="/arc/dossiers/Yang_Mills_ARC_Lean_etapes_1_a_32.zip">Yang_Mills_ARC_Lean_etapes_1_a_32.zip</a> ; Lean 4.32.0, Mathlib 81a5d257, dépôt yang-mills-group/OpenAI-YM-20261028 révision 3456e5e ; aucun sorry, axiomes standard seuls. Version 1.1, 6 décembre 2026 : la section 0, « Avant la preuve », est ajoutée ; aucune étape ni aucun énoncé de la version 1.0 n’est changé. La version 1.0 du 3 décembre 2026 demeure en ligne (<a href="/arc/dossiers/Yang_Mills_la_torsion_et_le_gap_v1_0_fr.pdf">PDF v1.0</a>). Filipe Bastos · Corpus ARC · CC BY 4.0.</p>
+<p class="d-note">Version texte du mémoire, pour la lecture en ligne, la recherche et les moteurs de réponse. Le PDF fait foi pour la mise en page et les formules : <a href="/arc/dossiers/Yang_Mills_la_torsion_et_le_gap_v1_2_fr.pdf">PDF en français</a> · <a href="/arc/dossiers/Yang_Mills_torsion_and_the_gap_v1_2_en.pdf">PDF in English</a>. Archive Lean des étapes 1 à 32 (42 modules, journaux, script de vérification) : <a href="/arc/dossiers/Yang_Mills_ARC_Lean_etapes_1_a_32.zip">Yang_Mills_ARC_Lean_etapes_1_a_32.zip</a> ; Lean 4.32.0, Mathlib 81a5d257, dépôt yang-mills-group/OpenAI-YM-20261028 révision 3456e5e ; aucun sorry, axiomes standard seuls. Version 1.2, 6 décembre 2026 : un chapitre « Réponses données d’avance » est ajouté (<a href="/arc/dossiers/Yang_Mills_la_torsion_et_le_gap_v1_1_fr.pdf">PDF v1.1</a>). Version 1.1, 6 décembre 2026 : la section 0, « Avant la preuve », est ajoutée ; aucune étape ni aucun énoncé de la version 1.0 n’est changé. La version 1.0 du 3 décembre 2026 demeure en ligne (<a href="/arc/dossiers/Yang_Mills_la_torsion_et_le_gap_v1_0_fr.pdf">PDF v1.0</a>). Filipe Bastos · Corpus ARC · CC BY 4.0.</p>
 <p><strong>Résumé.</strong> Le problème de Jaffe et Witten demande qu’une théorie quantique de Yang–Mills sur ℝ⁴ possède un gap de masse. Ce mémoire soutient que ce gap n’a jamais existé : il n’est ni prouvé ni réfuté à l’intérieur du cadre reçu, parce que c’est ce cadre qui le fabrique. La démonstration procède par équivalences formelles vérifiées en Lean 4, sur les définitions mêmes du dépôt public OpenAI-YM-20261028 : trente-deux étapes, sans aucun sorry, avec les seuls axiomes standard. Sur le réseau, les étapes 6 à 17 construisent le transfert, son vide et la contraction stricte à chaque tour ; ce qui existe est une torsion par tour et un pas d’une unité au goulot entre les adresses 4 et 5, sans centre entier. Sur la lecture, les étapes 18 à 32 nomment les gestes qui changent ce passage en trou : le 9 écrit 0, qui pose le point fixe du miroir site sur une adresse alors que la coupe lien du dépôt n’en a aucune ; l’énergie de Wilson, un carré qui jette le tour et le signe ; le vide soustrait de lui-même ; une mesure spectrale qui est elle-même un carré, jette la phase et ne lit que l’axe du temps ; une bande lue depuis le siège où toute la mesure du vide est posée, μ_Ω = δ₀. Sur SU(3), un intervalle vide apparaît dès que l’on restreint le domaine aux trois matrices centrales et disparaît sur la famille continue : le trou appartient au domaine choisi, non au groupe. Trancher Gap T dans ces termes reviendrait à reconnaître la lecture que ces étapes démontent. La charge de la preuve est de leur côté : montrer que ce qu’ils mesurent existe.</p>
 <h1 id="avant-la-preuve-ce-que-veut-dire-résoudre-une-question">0. Avant
 la preuve : ce que veut dire résoudre une question</h1>
@@ -483,6 +483,52 @@ mécanisme du mémoire est propre à Yang–Mills : il est donné par les
 <h2 id="un-même-vide-spectral-deux-réponses-sur-les-excitations">Un même vide spectral, deux réponses sur les excitations</h2>
 <p>L’étape 31 donne <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>μ</mi><mi>Ω</mi></msub><mo>=</mo><msub><mi>δ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\mu_{\Omega} = \delta_{0}</annotation></semantics></math>. Pour voir exactement ce que cette information détermine, prenons deux opérateurs diagonaux sur une base orthonormée <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>e</mi><mn>0</mn></msub><mo>,</mo><msub><mi>e</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">e_{0},e_{1},\ldots</annotation></semantics></math>, avec le même vide <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Ω</mi><mo>=</mo><msub><mi>e</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\Omega = e_{0}</annotation></semantics></math> d’énergie zéro. Dans le premier, chaque <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>e</mi><mi>n</mi></msub><annotation encoding="application/x-tex">e_{n}</annotation></semantics></math> d’indice <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n \geq 1</annotation></semantics></math> a l’énergie <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>. Dans le second, il a l’énergie <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">1/n</annotation></semantics></math>. La mesure du vide est identique dans les deux exemples. Pourtant, la bande <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,1)</annotation></semantics></math> est vide pour le premier. Dans le second, tout <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta &gt; 0</annotation></semantics></math> admet un entier <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>1</mn><mi>/</mi><mi>Δ</mi></mrow><annotation encoding="application/x-tex">n &gt; 1/\Delta</annotation></semantics></math> et l’état <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>e</mi><mi>n</mi></msub><annotation encoding="application/x-tex">e_{n}</annotation></semantics></math> a toute sa masse dans <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>Δ</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,\Delta)</annotation></semantics></math>. Ces exemples élémentaires illustrent la logique de la mesure du vide.</p>
 <p>Au goulot, l’unité mesure la distance entre deux adresses. Au siège spectral, l’unité mesure la masse que le vide porte à l’origine. <strong>Que le siège porte toute la masse du vide ne fixe aucune distance jusqu’à la première excitation.</strong> L’objection indirecte établit ainsi ce qu’une donnée effacée empêche d’inférer. Au §11.8 du Centre effacé, cet effacement est la cause : une valeur qui ne garde ni le tour ni l’origine ne peut pas dire à quelle distance se trouve une excitation. Le gap qu’on lui demande est cette distance, lue là où elle a été effacée.</p>
+<h1 id="réponses-données-davance">Réponses données d’avance</h1>
+<p>Ces réponses suivent un audit extérieur du 6 décembre 2026. Chacune
+tient par un compte ou par une ligne du mémoire.</p>
+<p><strong>« Une énergie qui descend continûment jusqu’à zéro n’exclut
+pas un gap quantique : l’oscillateur harmonique en est l’exemple.
+»</strong> Le mémoire l’écrit lui-même, au chapitre « Quel objet porte
+le gap ? » : « Un énoncé sur une famille de matrices répond à une
+question différente d’un énoncé sur les excitations d’une telle théorie
+», et : « Le fait de choisir un angle de plaquette d’énergie
+arbitrairement petite ne fournit pas à lui seul un tel vecteur. »
+L’étape 29 et son complément n’établissent rien sur le spectre. Ils
+établissent ceci : avec la même formule de Wilson et dans le même groupe
+SU(3), un intervalle vide apparaît sur les trois matrices centrales et
+disparaît sur la famille continue. Le trou suit le domaine choisi.</p>
+<p><strong>« Avec la même action de Wilson et le même siège, U(1) en
+quatre dimensions n’a pas de gap à faible couplage : l’instrument ne
+fabrique donc pas le gap. »</strong> Deux comptes. D’abord, U(1) n’est
+pas dans la question : l’énoncé demande un groupe compact simple [1], et
+U(1) ne l’est pas. Ensuite, l’exemple dit autre chose que ce qu’on lui
+fait dire. Pour ce même groupe et ce même instrument, la théorie n’a pas
+de gap en quatre dimensions à faible couplage (Guth, 1980 ; Fröhlich et
+Spencer, 1982), elle confine et porte un gap en quatre dimensions à fort
+couplage (Osterwalder et Seiler, 1978), et elle confine en trois
+dimensions à tout couplage (Göpfert et Mack, 1982). Un seul groupe, des
+réponses opposées : le gap ne suit pas le groupe, il suit la dimension
+et le réglage de la lecture. C’est la forme de l’étape 29.</p>
+<p><strong>« SU(3) en quatre dimensions engendre le spectre des hadrons
+: le réseau le calcule à un ou deux pour cent près. »</strong> Le calcul
+cité (Dürr et collaborateurs, <em>Science</em>, 2008) est numérique. Il
+porte sur la théorie avec quarks, non sur Yang–Mills pur ; il est fait
+sur trois mailles et en volume fini ; et son échelle est fixée du
+dehors, par une masse mesurée, parce que le réseau ne rend que des
+rapports. Il ne dit rien du taux uniforme quand la maille tend vers
+zéro, qui est l’obstacle isolé à l’étape 15. Ce taux n’est établi par
+aucun théorème : c’est l’énoncé même du prix [1]. On ne peut pas tenir
+la question pour ouverte et l’opposer comme un fait établi.</p>
+<p><strong>« Poser le vide à l’origine ne préjuge ni de la présence ni
+de l’absence d’un gap. »</strong> C’est un théorème de ce mémoire, non
+une objection. Le chapitre « Un même vide spectral, deux réponses sur
+les excitations » donne deux opérateurs d’énergies 1 et 1/n qui ont la
+même mesure du vide, et conclut : le siège ne fixe aucune distance
+jusqu’à la première excitation.</p>
+<p><strong>« Les énoncés sont certifiés par Lean. »</strong> Ils le
+sont, des deux côtés. Un certificat établit qu’un énoncé découle de ses
+définitions (section 0.1). Il ne dit pas que les définitions décrivent
+l’objet. C’est sur les définitions que porte ce mémoire.</p>
 <h1 id="concordance-des-preuves-étapes-1-à-14">Concordance des preuves · Étapes 1 à 14</h1>
 <p>Le numéro après le nom de fichier indique la ligne de déclaration dans l’archive jointe. Chaque entrée renvoie au terme de preuve complet.</p>
 <table>
@@ -692,6 +738,11 @@ mécanisme du mémoire est propre à Yang–Mills : il est donné par les
 
 <h1 id="corrections-et-évolution">Corrections et évolution</h1>
 <p>Rien n’est effacé ; les ajouts sont datés.</p>
+<p><strong>Version 1.2 (6 décembre 2026).</strong> Chapitre neuf, «
+Réponses données d’avance », après un audit extérieur du même jour :
+l’oscillateur, U(1), le calcul des hadrons sur réseau, le siège, la
+certification. Aucune étape Lean et aucun énoncé antérieur n’est
+changé.</p>
 <p><strong>Version 1.1 (6 décembre 2026).</strong> Section 0, neuve : «
 Avant la preuve », dans la forme commune aux preuves du corpus sur les
 problèmes du millénaire (Riemann, Yang–Mills, Birch et Swinnerton-Dyer)
@@ -699,7 +750,8 @@ problèmes du millénaire (Riemann, Yang–Mills, Birch et Swinnerton-Dyer)
 preuve certifie ; résoudre ou rendre non avenue ; le siège posé par
 leurs axiomes (étape 31) ; les trois marques ; les précédents comme
 parallèle de forme. Aucune étape Lean et aucun énoncé de la version 1.0
-n’est changé. La version 1.0 du 3 décembre 2026 demeure en ligne.</p>
+n’est changé. Les versions 1.0 du 3 décembre et 1.1 du 6 décembre 2026
+demeurent en ligne.</p>
 
 </div>
 </main>

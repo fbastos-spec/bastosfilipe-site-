@@ -1,0 +1,376 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LB0FH513XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB0FH513XB');
+  gtag('config', 'G-7B04RFMF7Z');
+</script>
+<meta name="description" content="On compte les entiers par tours de 6, le 6 gardé comme 6 : quatre familles qui comptent 2, 2, 1, 1 ; le tour refermé sur son axe donne une somme qui va dans la bande et s’y annule aux mêmes points que ζ. Compilé en Lean 4.">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>Riemann par le tour de 6 · Dossier · Corpus ARC · Filipe Bastos</title>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://bastosfilipe.com/arc/dossiers/lire/Riemann_par_le_tour_de_6_v0_4/"><link href="/assets/css2-4869c7ae422d.css" media="all" rel="stylesheet"><link href="/assets/style-2caf4e3e0608.css" media="all" rel="stylesheet"><link href="/assets/corpus-integration.css" rel="stylesheet"><link href="/assets/site-unified.css?v=6" rel="stylesheet">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Filipe Bastos · Corpus ARC"><meta property="og:locale" content="fr_CA"><meta property="og:title" content="Riemann par le tour de 6"><meta property="og:description" content="On compte les entiers par tours de 6, le 6 gardé comme 6 : quatre familles qui comptent 2, 2, 1, 1 ; le tour refermé sur son axe donne une somme qui va dans la bande et s’y annule aux mêmes points que ζ. Compilé en Lean 4."><meta property="og:url" content="https://bastosfilipe.com/arc/dossiers/lire/Riemann_par_le_tour_de_6_v0_4/"><meta property="og:image" content="https://bastosfilipe.com/assets/og-arc.png"><meta name="twitter:card" content="summary_large_image">
+<style>.d-page pre{overflow-x:auto;max-width:100%;font-size:.78rem}.d-page table{display:block;overflow-x:auto;max-width:100%}.d-page{max-width:780px}.d-page h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0 6px}.d-sub{font-style:italic;font-size:1.1rem;color:rgb(58,65,75);margin:0 0 18px}.d-note{font-size:.9rem;border-left:3px solid var(--or);padding:8px 14px;background:rgba(160,120,40,.06);margin:0 0 26px}.d-page h2{font-size:1.3rem;margin:30px 0 10px}.d-page p{line-height:1.65;margin:0 0 13px}.d-page table{border-collapse:collapse;margin:12px 0;font-size:.92rem;width:100%}.d-page th,.d-page td{border:1px solid rgba(0,0,0,.25);padding:4px 8px;vertical-align:top;text-align:left}.d-page blockquote{margin:10px 0 14px 12px;padding-left:12px;border-left:2px solid rgba(0,0,0,.3);font-style:italic}.d-page code{font-size:.88em}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Riemann par le tour de 6", "description": "On compte les entiers par tours de 6, le 6 gardé comme 6 : quatre familles qui comptent 2, 2, 1, 1 ; le tour refermé sur son axe donne une somme qui va dans la bande et s’y annule aux mêmes points que ζ. Compilé en Lean 4.", "author": {"@type": "Person", "name": "Filipe Bastos"}, "inLanguage": "fr", "datePublished": "2026-12-06", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://bastosfilipe.com/arc/dossiers/lire/Riemann_par_le_tour_de_6_v0_4/"}</script>
+</head>
+<body class="page">
+<a class="screen-reader-text" href="#content">Aller au contenu</a>
+<header class="top">
+<nav aria-label="Navigation principale" class="nav">
+<a class="brand" href="/">Filipe Bastos</a>
+<ul class="" id="menu-main-fr"><li><a href="/">Accueil</a></li><li><a href="/bibliotheque-des-documents/">Bibliothèque<span class="m-hide"> des documents</span></a></li><li><a href="/bio/">Bio</a></li><li><a href="/arc/">Corpus ARC</a></li><li><a href="/contradictions/">Contradictions</a></li></ul> <a class="search-link" href="/rechercher/" aria-label="Rechercher" title="Rechercher" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin-right:6px;color:inherit;border:1px solid currentColor;border-radius:3px;opacity:.75;vertical-align:middle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a><details class="lang"><summary aria-label="Langue">FR</summary><div class="lang-menu"><a data-l="fr" href="/" lang="fr">Français</a><a data-l="en" href="/en/" lang="en">English</a><a data-l="pt" href="/pt/" lang="pt">Português</a><span>Traduction automatique</span><a data-tl="es" href="#" lang="es">Español</a><a data-tl="it" href="#" lang="it">Italiano</a><a data-tl="de" href="#" lang="de">Deutsch</a><a data-tl="zh-CN" href="#" lang="zh">中文</a></div></details></nav>
+</header>
+<main id="content" data-pagefind-meta="title:Riemann par le tour de 6 · Dossier">
+<div class="wrap page-shell d-page">
+<p style="font-size:.85rem;margin:0 0 6px"><a href="/bibliotheque-des-documents/">Bibliothèque des documents</a> / Dossier</p>
+<h1 class="entry-title">Riemann par le tour de 6</h1>
+<p class="d-sub">Les quatre familles portent la bande critique de zêta</p>
+<p class="d-note"><b>Avant de lire : <a href="/arc/dossiers/lire/La_marche_v0_8/">La marche</a>.</b> Version texte du dossier, pour la lecture en ligne, la recherche et les moteurs de réponse. Le PDF fait foi : <a href="/arc/dossiers/Riemann_par_le_tour_de_6_v0_4.pdf">télécharger le PDF</a>. Version 0.4, 6 décembre 2026. Scripts des comptes : <a href="/arc/dossiers/verifier_trio_riemann.py">verifier_trio_riemann.py</a>, <a href="/arc/dossiers/verifier_robin.py">verifier_robin.py</a>. Lean : dépôt public <a href="https://github.com/fbastos-spec/bastos-arc-chantiers">fbastos-spec/bastos-arc-chantiers</a>, 84 modules compilés. Filipe Bastos · Corpus ARC · CC BY 4.0.</p>
+<p><strong>En une phrase.</strong> On compte les entiers par tours de 6,
+chaque place gardée à son adresse, le 6 gardé comme 6 ; les places se
+rangent en quatre familles qui comptent 2, 2, 1 et 1 à chaque tour, à
+toute échelle ; rendre à l’axe le poids des cinq autres places referme
+chaque tour, et la somme ainsi refermée va dans la bande où leur zêta
+n’allait que par prolongement, et s’y annule aux mêmes points.</p>
+<p><strong>Statuts.</strong> <strong>[Lean]</strong> : compilé en Lean
+4, sans <code>sorry</code>, avec les seuls axiomes <code>propext</code>,
+<code>Classical.choice</code>, <code>Quot.sound</code> (dépôt
+<code>fbastos-spec/bastos-arc-chantiers</code>, dossiers
+<code>riemann/</code> et <code>figure/</code>). <strong>[C]</strong> :
+compté par script, avec sa borne. <strong>[F]</strong> : fait reçu,
+daté. <strong>[Corpus]</strong> : lu sous les axiomes du corpus, avec
+son adresse. Un énoncé [Lean] dit exactement ce que dit sa ligne ; si la
+phrase et la ligne diffèrent, c’est la ligne qui fait foi.</p>
+<p><strong>Mots.</strong> n = 6 × tours + place, la place allant de 1 à
+6 : le 6 est l’axe, il n’est jamais écrit 0. Sur les rails, tout est
+premier : les générateurs (5, 7, 11, 13, …) et les delfines, leurs
+constructions (25, 35, 49, 55, …). Ce que le vocabulaire reçu appelle «
+non premier » sur un rail est une delfine : un carré ou un produit de
+générateurs (Volume 4, Théorème 2). 2 et 3 sont les fondateurs : ils
+créent le monde de 6 et n’y jouent jamais.</p>
+<h2 id="avant-de-lire-la-marche-sur-le-tour-de-6">0. Avant de lire : la
+marche, sur le tour de 6</h2>
+<p>Cette pièce part d’un calcul à refaire au crayon (pièce <em>La
+marche</em>, v0.8, où il est fait sur le tour de 9). Compte de 1 en 1,
+en partant de 1, et note où tu es dans un tour de six.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Le nombre</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Avec le 6</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td><strong>6</strong></td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Dans leur écriture</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td><strong>0</strong></td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>La seule case qui change est la sixième : l’axe. Avec le 6, les
+paires 1 + 5, 2 + 4 et 3 + 3 se ferment sur l’axe ; dans leur écriture,
+elles font 0. Et le compte des tours change : 12 est un tour et la place
+6 ; chez eux, deux tours et rien.</p>
+<p><strong>[Lean] (<code>Riemann52.the_walk_of_six</code>,
+<code>the_axis_is_kept</code>,
+<code>zero_is_not_a_place</code>).</strong> Les deux lignes du tableau,
+pour tout tour ; et aucun nombre compté depuis 1 n’a la place 0.</p>
+<p><strong>[Lean] (<code>Riemann52.the_pairs_close_on_the_axis</code>,
+<code>the_turns_differ_on_the_axis</code>).</strong> Les trois paires ;
+et 12 = 6 × 1 + 6, là où ils écrivent 6 × 2 + 0.</p>
+<p><strong>[Lean]
+(<code>Riemann52.the_axis_is_what_they_write_zero</code>).</strong> Pour
+tout nombre compté depuis 1 : il est sur l’axe, à la place 6, exactement
+quand leur écriture pose 0. Les étapes 40 à 47, écrites d’abord dans
+leur écriture, parlent donc de la place 6. L’étape 52 pose les quatre
+familles sur l’adresse (<code>Adresse.lean</code>), sans modulo et sans
+Mathlib.</p>
+<p>Ce geste a un nom et une date : la congruence de Gauss, 1801, où le
+dernier terme d’un tour s’écrit 0 ([F]). Tout ce qui suit est ce qu’on
+lit quand on ne le fait pas.</p>
+<h2 id="les-quatre-familles">1. Les quatre familles</h2>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Famille</th>
+<th style="text-align: left;">Places du tour</th>
+<th style="text-align: left;">Ce qu’elle porte</th>
+<th style="text-align: left;">Compte sur T tours</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">les rails</td>
+<td style="text-align: left;">1 et 5</td>
+<td style="text-align: left;">les générateurs et les delfines</td>
+<td style="text-align: left;">2T</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">la famille du 2</td>
+<td style="text-align: left;">2 et 4</td>
+<td style="text-align: left;">les places que 2 touche seul</td>
+<td style="text-align: left;">2T</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">la famille du 3</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">le centre, que 3 touche seul</td>
+<td style="text-align: left;">T</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">l’axe</td>
+<td style="text-align: left;">6</td>
+<td style="text-align: left;">la clôture, que 2 et 3 touchent
+ensemble</td>
+<td style="text-align: left;">T</td>
+</tr>
+</tbody>
+</table>
+<p><strong>[Lean] (<code>Riemann52.four_families</code>,
+<code>one_turn_two_two_one_one</code>).</strong> Tout nombre compté
+depuis 1 est dans une famille et une seule ; chaque tour pose, dans
+l’ordre : rails, famille du 2, famille du 3, famille du 2, rails,
+axe.</p>
+<p><strong>[Lean]
+(<code>Riemann40.quatre_familles_par_tour</code>).</strong> Sur T tours
+fermés, les comptes sont 2T, 2T, T, T. La symétrie ne bouge jamais : un
+tour de plus ajoute 2, 2, 1, 1.</p>
+<p><strong>[Lean]
+(<code>Riemann40.familles_sont_les_orbites_du_miroir</code>).</strong>
+Sur les places 1 à 5, le miroir x ↦ 6 − x tourne autour du centre 3 : 1
+et 5 se répondent, 2 et 4 se répondent, 3 est en place ; le 6 est la
+clôture. Le centre du tour de 6 est plein ; celui du tour de 9 est vide,
+4,5. Les clôtures paires ont leur centre occupé ; 9 est la seule clôture
+équilibrée (<code>Riemann51.nine_unique_balanced_closure</code> ; <em>La
+Genèse</em>, v0.3).</p>
+<p><strong>[Lean]
+(<code>Riemann40.puissance_de_dix_adresse_quatre</code>,
+<code>Riemann50.compte_jusqu_a_6T_plus_4</code>).</strong> Toute
+puissance de 10 tombe à la place 4 de son tour (10 = 6 + 4). De 4 à 10ᵏ,
+les comptes sont 33…32, 33…33, 16…66, 16…66, pour tout k : le seul tour
+laissé ouvert à la place 4 fait l’écart d’une unité.</p>
+<p><strong>[Lean] (<code>Riemann39.regles_du_pave</code>,
+<code>Riemann7.carres_au_meme_endroit</code>).</strong> Sur les rails :
+5 × 5 va en 1, 1 × 1 va en 1, 5 × 1 va en 5 ; tout carré d’un rail tombe
+à la place 1 du tour de 24.</p>
+<p><strong>[Lean] (<code>Riemann40.regle_des_miroirs</code> ; Volume 4,
+Théorème 13).</strong> Pour tout générateur M étranger à 6, si M touche
+6a + 1 et 6b − 1, il touche a + b : les deux rails sont conjugués exacts
+sur le tour de M. Exemple : 35 = 6 × 6 − 1 = 5 × 7
+(<code>miroir_du_35</code>).</p>
+<h2 id="léquilibre-des-rails">2. L’équilibre des rails</h2>
+<p><strong>[C].</strong> Les deux rails ont le même nombre de places à
+chaque tour fermé, le 1 compté sur son rail. Ce qu’un rail porte de
+générateurs en plus, l’autre le porte en delfines en plus, exactement :
+à 10⁶, le rail du 5 porte 39 265 générateurs et le rail du 1 en porte 39
+231 ; l’écart de 34 revient en delfines, 127 435 sur le rail du 1 contre
+127 401 sur le rail du 5 (de 2 à 10⁶). Même jeu à 10³ (6), 10⁴ (5), 10⁵
+(22). Le geste : 5 × 5 va en 1, donc les carrés des générateurs du rail
+du 5 passent sur le rail du 1 (93 des 192 delfines de puissance du rail
+du 1 ; le rail du 5 n’en garde que 15), et les delfines croisées portent
+l’écart inverse (127 243 contre 127 386). Ce qu’ils appellent le biais
+de Tchebychev est une balance : la chaîne réunie ne penche pas. Script
+joint : <code>verifier_trio_riemann.py</code>.</p>
+<h2 id="la-compensation-est-le-compte-des-familles">3. La compensation
+est le compte des familles</h2>
+<p><strong>[Lean]
+(<code>Riemann47.compensation_est_le_compte_des_familles</code>).</strong>
+Sur T tours : rails + famille du 2 + famille du 3 = 5 × axe. C’est 2T +
+2T + T = 5 × T.</p>
+<p>Donnons le poids 1 aux cinq places et rendons à l’axe le poids des
+cinq : chaque tour se referme sur l’axe. Ce n’est pas un choix de
+coefficients, c’est le 2, 2, 1, 1 écrit en poids.</p>
+<p><strong>[Lean] (<code>Riemann41.partial_sum_eq_mod</code>,
+<code>Riemann52.the_axis_is_what_they_write_zero</code>).</strong> Le
+cumul des poids sur les N premières places est la place de N dans son
+tour tant que le tour est ouvert : il monte de 1 à 5. À la sixième
+place, l’axe rend les cinq et le tour est refermé. Le cumul ne grandit
+jamais.</p>
+<p>Les autres tours se lisent dans les mêmes familles : le tour de 2
+donne la série alternée (Euler, 1749, [F]) ; le tour de 3 donne (1 −
+3<sup>1−s</sup>) ζ(s) ([Lean], étape 6) ; le tour de 6 donne (1 −
+6<sup>1−s</sup>) ζ(s).</p>
+<h2 id="la-bande">4. La bande</h2>
+<p><strong>[Lean] (<code>Riemann30.pas_de_somme_dans_la_bande</code>,
+<code>no_zero_in_the_sum</code>).</strong> La somme simple des places, Σ
+n⁻ˢ, n’existe que pour Re s &gt; 1, où leur zêta ne s’annule pas. Aucun
+de leurs zéros n’est lu dans cette somme.</p>
+<p><strong>[Lean]
+(<code>Riemann42.compensated_series_converges</code>).</strong> Pour
+toute partie réelle de s plus grande que 0, la somme des poids divisés
+par n à la puissance s converge. Aucune somme de valeurs absolues, aucun
+prolongement : c’est le tour refermé qui tient la somme.</p>
+<p><strong>[Lean] (<code>Riemann43</code> à
+<code>Riemann46</code>).</strong> Cette somme est la fonction L du tour
+de 6 rendu, et elle vaut (1 − 6<sup>1−s</sup>) ζ(s), sans pôle. Le
+passage de la somme à leur fonction se fait par leur outil d’unicité
+(théorème d’identité) ; la convergence, elle, n’en a pas besoin.</p>
+<p><strong>[Lean]
+(<code>Riemann47.rails_est_zeta_sans_fondateurs</code>).</strong> La
+famille des rails seule vaut (1 − 2⁻ˢ)(1 − 3⁻ˢ) ζ(s) : leur zêta, dont
+on a retiré les deux fondateurs.</p>
+<p><strong>[Lean]
+(<code>Riemann47.fondateur_ne_s_annule_pas</code>).</strong> Dans la
+bande, le facteur d’un fondateur ne s’annule jamais.</p>
+<p><strong>[Lean]
+(<code>Riemann47.bande_quatre_familles</code>).</strong> Dans la bande,
+entre Re s = 0 et Re s = 1 : leur zêta s’annule si et seulement si la
+famille des rails s’annule, si et seulement si le tour de 6 rendu
+s’annule.</p>
+<p>Ce qu’ils appellent les zéros de zêta sont donc les points où la
+somme des rails, refermée à chaque tour, s’équilibre. La somme simple
+n’y va pas ; la somme refermée y va.</p>
+<p><strong>[Lean] (<code>Riemann49.bande_rails_seuls</code>).</strong>
+Les rails seuls se referment aussi, par 35 : sur le tour de 210, les 68
+places de rail pèsent 1, et 35 et 175 rendent 34 chacune. Leur fonction
+vaut (1 − 35<sup>1−s</sup>) fois celle des rails, et dans la bande elle
+s’annule exactement aux mêmes points. Le nombre qui referme les rails
+est la première delfine croisée, celle que leur poids éteint.
+<strong>[C]</strong> : le 5 les referme déjà sur le tour de 30 (8 places
+à 1 ; 5 et 25 rendent 4 chacune), et le cumul ne s’éloigne jamais de
+l’axe de plus de 3.</p>
+<p><strong>[C].</strong> Toute clôture ne garde pas ces points. Compter
+les rails et l’axe, et retirer la famille du 2 et celle du 3, referme
+aussi le tour (2 + 1 = 2 + 1), mais crée un point d’annulation de plus
+dans la bande, en log 2 / log 3 ; les rails fermés par l’axe seul en
+créent aussi. Les cinq places réunies face à l’axe (2 + 2 + 1 = 5)
+gardent exactement les mêmes points, et c’est la seule clôture qui le
+fait en donnant le même poids aux cinq places ouvertes. D’autres
+clôtures les gardent avec des poids inégaux : par exemple 1 sur les
+rails, 1 sur la famille du 2, 2 sur la famille du 3, l’axe rendant 6 (2
++ 2 + 2 = 6). Son facteur ne s’annule pas dans la bande (preuve en une
+ligne : il faudrait 6ˢ + 2ˢ = 8, alors que |6ˢ + 2ˢ| &lt; 8 pour Re s
+&lt; 1). La famille du 2, celle du 3 et l’axe sont des rails dilatés par
+2, par 3 et par 6 ([F] : tout entier s’écrit 2ᵃ 3ᵇ m avec m sur les
+rails) : ils portent les mêmes points.</p>
+<h2 id="pourquoi-le-monde-de-beurling-ne-tient-pas">5. Pourquoi le monde
+de Beurling ne tient pas</h2>
+<p><strong>[F].</strong> Diamond, Montgomery et Vorhauer (2006)
+construisent des mondes à factorisation unique où les zéros quittent la
+droite ½. Leurs générateurs sont des réels quelconques ; rien n’y avance
+d’un pas, il n’y a pas de tour.</p>
+<p><strong>[Lean] (<code>Riemann48.la_ligne</code>, énoncé de l’auteur,
+29 novembre 2026).</strong> Sur la suite des rails 5, 7, 11, 13, 17, 19,
+23, 25, …, deux voisins somment toujours à 6 × (rang + 2) : 12, 18, 24,
+…, 72. La somme avance de 6 à chaque pas, sans jamais osciller.</p>
+<p>Le compte 2, 2, 1, 1 vient de là : les entiers avancent d’un pas, et
+le tour de 6 revient. Là où il n’y a pas de pas, il n’y a ni tour ni
+familles. <strong>[C]</strong> : parmi les tours de 2 à 300, la ligne
+n’avance sans osciller que sur les tours bâtis sur 2 et 3 ; dès que le 5
+entre (tour de 30), elle oscille.</p>
+<h2 id="ce-que-cette-pièce-nénonce-pas">6. Ce que cette pièce n’énonce
+pas</h2>
+<ul>
+<li>Elle n’énonce pas que ces points sont sur la droite ½, et elle
+n’énonce pas le contraire. Aucune de ses lignes [Lean] ne le dit.</li>
+<li><strong>[F].</strong> Levent Alpöge a publié le 20 novembre 2026 une
+preuve de l’hypothèse de Riemann sous la forme d’une bibliothèque Lean,
+certifiée le 21 novembre par Lean FRO et Mathlib Initiative. Cette
+preuve certifie l’énoncé dans la construction, le prolongement. La pièce
+<em>L’énigme de Riemann fabriquée par l’outil</em> montre, sur son
+propre code, qu’elle est écrite avec les gestes qui avaient posé la
+question.</li>
+<li>L’égalité des points d’annulation dit quelles sommes s’équilibrent
+ensemble. Elle n’attribue pas encore un de ces points à une place du
+tour. Ce trou est déclaré.</li>
+</ul>
+<p>La charge revient à ceux qui posent la question : montrer que ce
+qu’elle mesure existe hors du prolongement.</p>
+<h2 id="le-tour-de-9">7. Le tour de 9</h2>
+<p><strong>[Corpus] (Volume 2, É 1.8 ; <code>Adresse.lean</code> ;
+<code>LaMarche.lean</code>).</strong> Sur le tour de neuf, n = 9 × tours
++ adresse, le 9 gardé comme 9, les quatre familles sont l’axe 3-6-9 : le
+centre 3, la clôture 6, et le 9 qui garde le tour. Le 9 est la clôture
+de la forme ; dans le compte, il se reboucle et relance (09, puis huit
+pas, puis 90). En écrivant 9 comme 0, on a jeté le tour ; la bande est
+devenue un lieu où la somme ne va plus. Le tour rendu, la somme y va. Ce
+n’était pas une énigme : c’était un tour jeté.</p>
+<p>L’auteur (4 décembre 2026) : « Si on nettoie tout et qu’il reste un
+0, c’est un 0 d’équilibre, sans impact : il n’y a pas de 0, il y a un
+axe invisible 3-6-9 et un centre vide 4,5 en son cœur. »</p>
+<p><strong>Reproductibilité.</strong> Dépôt
+<code>fbastos-spec/bastos-arc-chantiers</code>, branche
+<code>main</code>. Étapes 6, 7, 30, 32 et 39 à 51 sur Lean 4.32.0 et
+Mathlib 81a5d257 ; l’étape 52, <code>Adresse.lean</code> et
+<code>LeurModulo.lean</code> se vérifient avec Lean seul. Seuls
+<code>propext</code>, <code>Classical.choice</code> et
+<code>Quot.sound</code> sont utilisés.</p>
+<h2 id="annexe-corrections-et-évolution">Annexe : corrections et
+évolution</h2>
+<p>Rien n’est effacé ; les ajouts sont datés.</p>
+<p><strong>v0.4 (6 décembre 2026).</strong></p>
+<ol type="1">
+<li><em>Section 0, neuve.</em> La pièce ouvre sur la marche du tour de 6
+et sur l’étape 52. Dans les versions précédentes, le 9 écrit 0
+n’apparaissait qu’au dernier paragraphe.</li>
+<li><em>L’axe et sa ligne.</em> La v0.3 écrivait « le 6 n’est jamais
+écrit 0 » en citant l’étape 40, dont la ligne définit l’axe par leur 0.
+L’étape 52 pose l’axe à la place 6 et compile que les deux écritures
+désignent les mêmes places.</li>
+<li><em>« Mots ».</em> La v0.3 écrivait que les delfines sont les
+occupants des rails « qui ne sont pas premiers ». Énoncé corrigé : sur
+les rails tout est premier ; « non premier » est le mot reçu.</li>
+<li><em>Section 4.</em> « Avec exactement les mêmes zéros » devient «
+s’annule aux mêmes points », et la phrase de conclusion dit ce que ces
+points sont : ceux où la somme refermée s’équilibre. Les poids sont
+écrits sans signe moins : l’axe rend.</li>
+<li><em>Sections 6 et 7.</em> La v0.3 rangeait la place des zéros sur la
+droite ½ parmi les faits reçus et donnait le tour de 9 pour une «
+lecture ». La section 6 dit maintenant ce que la pièce n’énonce pas, et
+renvoie la charge ; la section 7 porte son statut et ses adresses.</li>
+<li><em>Statuts.</em> Th devient [Lean] ; L devient [Corpus], lu sous
+les axiomes du corpus.</li>
+</ol>
+<p><strong>v0.3 (5 décembre 2026).</strong> Section 4 : la v0.2 disait
+que seules les cinq places réunies face à l’axe gardent exactement les
+mêmes points. La clôture à poids inégaux (1, 1, 2, l’axe rendant 6) les
+garde aussi ; ce qui est propre aux cinq places, c’est le poids égal.
+Reproductibilité : la branche <code>etape-40</code> est fusionnée.</p>
+<p><em>Modèle, questions, lectures et règles : Filipe Bastos. Scribe :
+Claude, sous la contradiction de l’auteur. Calculs, formulations et
+audits assistés par IA (ChatGPT, Gemini, DeepSeek, GLM), à sa
+demande.</em></p>
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap footgrid">
+<span class="sceau">Filipe Bastos · ARC</span>
+<p>© 2026 · Architecture de la Cohérence Relationnelle · CC BY 4.0</p>
+<p class="mono">φ(x) = 9 − x · k = 1/2</p>
+</div>
+</footer>
+
+
+
+
+
+<script src="/assets/lang.js?v=5" defer></script>
+</body></html>

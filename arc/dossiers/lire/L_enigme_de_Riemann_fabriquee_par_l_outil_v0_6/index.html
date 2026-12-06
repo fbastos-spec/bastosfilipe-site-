@@ -1,0 +1,611 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LB0FH513XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB0FH513XB');
+  gtag('config', 'G-7B04RFMF7Z');
+</script>
+<meta name="description" content="Le prolongement est le gap. La somme des entiers n’existe pas là où sont leurs zéros ; le tour rendu, une somme refermée y va. La pièce suit les coupes qui ont posé la question, lit la preuve du 20 novembre 2026 sur son propre code, et répond d’avance à Robin.">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>L’énigme de Riemann fabriquée par l’outil · Dossier · Corpus ARC · Filipe Bastos</title>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://bastosfilipe.com/arc/dossiers/lire/L_enigme_de_Riemann_fabriquee_par_l_outil_v0_6/"><link href="/assets/css2-4869c7ae422d.css" media="all" rel="stylesheet"><link href="/assets/style-2caf4e3e0608.css" media="all" rel="stylesheet"><link href="/assets/corpus-integration.css" rel="stylesheet"><link href="/assets/site-unified.css?v=6" rel="stylesheet">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Filipe Bastos · Corpus ARC"><meta property="og:locale" content="fr_CA"><meta property="og:title" content="L’énigme de Riemann fabriquée par l’outil"><meta property="og:description" content="Le prolongement est le gap. La somme des entiers n’existe pas là où sont leurs zéros ; le tour rendu, une somme refermée y va. La pièce suit les coupes qui ont posé la question, lit la preuve du 20 novembre 2026 sur son propre code, et répond d’avance à Robin."><meta property="og:url" content="https://bastosfilipe.com/arc/dossiers/lire/L_enigme_de_Riemann_fabriquee_par_l_outil_v0_6/"><meta property="og:image" content="https://bastosfilipe.com/assets/og-arc.png"><meta name="twitter:card" content="summary_large_image">
+<style>.d-page pre{overflow-x:auto;max-width:100%;font-size:.78rem}.d-page table{display:block;overflow-x:auto;max-width:100%}.d-page{max-width:780px}.d-page h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0 6px}.d-sub{font-style:italic;font-size:1.1rem;color:rgb(58,65,75);margin:0 0 18px}.d-note{font-size:.9rem;border-left:3px solid var(--or);padding:8px 14px;background:rgba(160,120,40,.06);margin:0 0 26px}.d-page h2{font-size:1.3rem;margin:30px 0 10px}.d-page p{line-height:1.65;margin:0 0 13px}.d-page table{border-collapse:collapse;margin:12px 0;font-size:.92rem;width:100%}.d-page th,.d-page td{border:1px solid rgba(0,0,0,.25);padding:4px 8px;vertical-align:top;text-align:left}.d-page blockquote{margin:10px 0 14px 12px;padding-left:12px;border-left:2px solid rgba(0,0,0,.3);font-style:italic}.d-page code{font-size:.88em}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "L’énigme de Riemann fabriquée par l’outil", "description": "Le prolongement est le gap. La somme des entiers n’existe pas là où sont leurs zéros ; le tour rendu, une somme refermée y va. La pièce suit les coupes qui ont posé la question, lit la preuve du 20 novembre 2026 sur son propre code, et répond d’avance à Robin.", "author": {"@type": "Person", "name": "Filipe Bastos"}, "inLanguage": "fr", "datePublished": "2026-12-06", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://bastosfilipe.com/arc/dossiers/lire/L_enigme_de_Riemann_fabriquee_par_l_outil_v0_6/"}</script>
+</head>
+<body class="page">
+<a class="screen-reader-text" href="#content">Aller au contenu</a>
+<header class="top">
+<nav aria-label="Navigation principale" class="nav">
+<a class="brand" href="/">Filipe Bastos</a>
+<ul class="" id="menu-main-fr"><li><a href="/">Accueil</a></li><li><a href="/bibliotheque-des-documents/">Bibliothèque<span class="m-hide"> des documents</span></a></li><li><a href="/bio/">Bio</a></li><li><a href="/arc/">Corpus ARC</a></li><li><a href="/contradictions/">Contradictions</a></li></ul> <a class="search-link" href="/rechercher/" aria-label="Rechercher" title="Rechercher" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin-right:6px;color:inherit;border:1px solid currentColor;border-radius:3px;opacity:.75;vertical-align:middle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a><details class="lang"><summary aria-label="Langue">FR</summary><div class="lang-menu"><a data-l="fr" href="/" lang="fr">Français</a><a data-l="en" href="/en/" lang="en">English</a><a data-l="pt" href="/pt/" lang="pt">Português</a><span>Traduction automatique</span><a data-tl="es" href="#" lang="es">Español</a><a data-tl="it" href="#" lang="it">Italiano</a><a data-tl="de" href="#" lang="de">Deutsch</a><a data-tl="zh-CN" href="#" lang="zh">中文</a></div></details></nav>
+</header>
+<main id="content" data-pagefind-meta="title:L’énigme de Riemann fabriquée par l’outil · Dossier">
+<div class="wrap page-shell d-page">
+<p style="font-size:.85rem;margin:0 0 6px"><a href="/bibliotheque-des-documents/">Bibliothèque des documents</a> / Dossier</p>
+<h1 class="entry-title">L’énigme de Riemann fabriquée par l’outil</h1>
+<p class="d-sub">Comment la question a été posée, coupe par coupe, et pourquoi la solution est faite des mêmes coupes</p>
+<p class="d-note"><b>Avant de lire : <a href="/arc/dossiers/lire/La_marche_v0_8/">La marche</a>.</b> Version texte du dossier, pour la lecture en ligne, la recherche et les moteurs de réponse. Le PDF fait foi : <a href="/arc/dossiers/L_enigme_de_Riemann_fabriquee_par_l_outil_v0_6.pdf">télécharger le PDF</a>. Version 0.6, 6 décembre 2026. Scripts des comptes : <a href="/arc/dossiers/verifier_trio_riemann.py">verifier_trio_riemann.py</a>, <a href="/arc/dossiers/verifier_robin.py">verifier_robin.py</a>. Lean : dépôt public <a href="https://github.com/fbastos-spec/bastos-arc-chantiers">fbastos-spec/bastos-arc-chantiers</a>, 84 modules compilés. Filipe Bastos · Corpus ARC · CC BY 4.0.</p>
+<p><strong>Thèse : le prolongement est le gap.</strong> Là où sont leurs
+zéros, la somme simple des entiers n’existe pas ([Lean], étape 30) ;
+leur fonction y est fixée par une exigence de dérivabilité, non par un
+compte ([Lean], étape 31). « Leurs zéros sont la correction de leur
+outil » (l’auteur). Le tour de 6 rendu, l’axe gardé comme 6, une somme
+d’entiers va dans toute la bande et s’y annule exactement aux mêmes
+points ([Lean], étapes 46, 47 et 52). Ce que l’outil nommait le zéro
+d’une fonction sans somme est donc le point où un tour refermé
+s’équilibre. L’énigme n’était pas dans les nombres : elle a été
+fabriquée par les coupes. Cette pièce les suit dans l’ordre, montre que
+la preuve qui a répondu à la question (Alpöge, 20 novembre 2026,
+certifiée en Lean le 21) est écrite avec les mêmes coupes, et montre ce
+qu’on lit quand on ne coupe pas.</p>
+<p><strong>Statuts.</strong> <strong>[Lean]</strong> : compilé en Lean
+4, sans <code>sorry</code>, avec les seuls axiomes standards (dépôt
+<code>fbastos-spec/bastos-arc-chantiers</code>). <strong>[C]</strong> :
+compté par script. <strong>[F]</strong> : fait reçu, daté.
+<strong>[Corpus]</strong> : lu sous les axiomes du corpus, avec son
+adresse. Un énoncé [Lean] dit exactement ce que dit sa ligne.</p>
+<h2 id="avant-la-preuve-ce-que-veut-dire-résoudre-une-question">0. Avant
+la preuve : ce que veut dire résoudre une question</h2>
+<p>Cette section ouvre chacune des preuves du corpus sur les problèmes
+du millénaire. Elle dit, dans les termes de la logique reçue, ce qu’une
+preuve certifie, et comment une question se résout quand c’est la
+question qui est en cause. Elle est la même, mot pour mot, dans chacune
+de ces preuves, sauf la sous-section 0.3 et les alinéas qui commencent
+par « Pour ce problème ».</p>
+<h2 id="laxiome-du-5-décembre-2026">0.0 L’axiome du 5 décembre 2026</h2>
+<p><strong>[A] (l’auteur, 5 décembre 2026).</strong> « Une preuve
+n’existe jamais en dehors d’une structure réelle. »</p>
+<p>Toute preuve a sa géométrie fermée, ses liaisons relationnelles, son
+volume et sa logique. Elle n’est pas une suite de signes qui tiendrait
+seule : elle tient dans une structure, et c’est la structure qui la
+porte. Une preuve doit donc passer tout paradigme : si elle ne vaut que
+dans le cadre qui l’a écrite, elle certifie ce cadre et rien d’autre. La
+règle de méthode qui en découle est de l’auteur aussi : rien ne se
+prouve par empilement de cas ; tout se prouve par la contrainte de
+structure.</p>
+<p>L’axiome va plus loin que Popper et plus loin que Kuhn. Popper
+(<em>Logik der Forschung</em>, 1934, [F]) garde la chute et jette le
+relèvement : chez lui tout est conjecture, et le sol devient une
+décision (Volume 5, chapitre 11, [11.4]). Kuhn (<em>La Structure des
+révolutions scientifiques</em>, 1962, [F]) attache la preuve au
+paradigme qui la reçoit. L’axiome demande l’inverse : qu’elle passe d’un
+paradigme à l’autre sans se défaire, parce que la structure qui la porte
+n’appartient à aucun.</p>
+<h2 id="ce-quune-preuve-certifie">0.1 Ce qu’une preuve certifie</h2>
+<p>Une preuve est une chaîne. Elle part d’axiomes posés et avance pas
+après pas, chaque pas autorisé par une règle, jusqu’à une conclusion.
+Elle garantit que la conclusion découle des axiomes. Elle ne garantit
+rien des axiomes eux-mêmes : ils se posent (Volume 6, <em>L’Histoire de
+la Preuve</em>, É 3.2). Une preuve valide certifie donc qu’un énoncé est
+conforme à une construction ; elle ne certifie pas que la construction
+décrit l’objet. Si la construction est saine, la preuve certifie du
+sain. Si la construction a jeté une donnée, la preuve certifie ce qui
+manque de cette donnée, avec la même rigueur.</p>
+<p>La logique l’a établi d’elle-même, en trois théorèmes ([F], Volume 6,
+É 3.5).</p>
+<ul>
+<li><strong>Gödel (1931).</strong> Un système formel cohérent qui
+contient l’arithmétique ne démontre pas sa propre cohérence, et il
+existe des énoncés vrais qu’il ne démontre pas.</li>
+<li><strong>Gentzen (1936).</strong> La cohérence de l’arithmétique se
+démontre, mais seulement par un principe pris hors du système et plus
+fort que lui.</li>
+<li><strong>Tarski (1933).</strong> La vérité arithmétique ne se définit
+pas dans le langage de l’arithmétique.</li>
+</ul>
+<p>La preuve ne fonde ni sa cohérence ni sa vérité ; elle se fonde
+toujours d’ailleurs. Juger une question, c’est donc d’abord juger la
+construction dans laquelle elle est posée.</p>
+<h2 id="résoudre-et-rendre-non-avenue">0.2 Résoudre, et rendre non
+avenue</h2>
+<p>Une question se ferme de deux façons. Résoudre, c’est valider la
+question et lui donner la réponse qu’elle demande, dans son cadre.
+Rendre <strong>non avenue</strong> (Volume 5, <em>Les Grands
+Problèmes</em>, chapitre 12, §0), c’est démontrer que la question fut
+posée dans un cadre auquel il manquait une donnée, nommer cette donnée,
+la dater, démontrer ce qu’elle rend, et montrer qu’une fois rendue la
+question ne se pose plus sous sa forme reçue : elle interrogeait
+l’instrument et non l’objet. Le second geste est plus exigeant que le
+premier : quatre choses sont dues, et les sections 1 à 5 les
+rendent.</p>
+<h2 id="sortir-du-cadre-pour-juger-la-somme-et-son-prolongement">0.3
+Sortir du cadre pour juger la somme et son prolongement</h2>
+<p>Il faut dire pourquoi cette pièce regarde leur construction du
+dehors, et pourquoi ce regard est légitime.</p>
+<p>Leur fonction ζ(s) est d’abord une somme, un terme par entier, et un
+produit, un facteur par nombre premier (Euler, 1737, [F]). Somme et
+produit ne sont définis que pour Re s &gt; 1, où ζ ne s’annule pas
+([Lean], étape 30). Leur question, elle, est posée dans la bande, là où
+ni la somme ni le produit ne parlent. Pour y parler, ils sortent de la
+somme : ils prennent le prolongement (Riemann, 1859, [F]), que fixe une
+exigence de dérivabilité et non un compte ([Lean], étape 31). Leur cadre
+commence donc par un pas hors de l’objet qu’il nomme. Dans Birch et
+Swinnerton-Dyer, ce pas est cité ; ici, il est compilé.</p>
+<p>Quand un cadre fait cela, on ne peut pas le juger du dedans. Du
+dedans, on ne peut que calculer avec le prolongement, donc tenir pour
+acquis ce qu’il s’agit d’examiner. C’est la leçon de Gödel et de Gentzen
+: la cohérence de l’arithmétique ne s’établit pas dans l’arithmétique ;
+Gentzen est sorti du système, et c’est en sortant qu’il a pu dire ce que
+le système tenait. Le parallèle est un parallèle de forme, et il est
+déclaré tel.</p>
+<p>C’est aussi ce qui situe la certification du 21 novembre 2026. Lean
+certifie qu’un énoncé découle des axiomes et des définitions de Mathlib
+; dans Mathlib, ζ est le prolongement. La certification porte donc sur
+la construction, comme toute preuve (section 0.1). Elle ne dit pas, et
+ne prétend pas dire, que cette construction est le compte des
+entiers.</p>
+<p>Cette pièce sort de la même façon. Elle ne calcule pas dans leur
+prolongement. Elle regarde, sur les entiers et sur leur propre code, ce
+que chaque coupe retire avant que la fonction soit formée, et ce qu’on
+lit quand on ne coupe pas.</p>
+<h2 id="trois-marques-dun-énoncé-posé-dans-un-cadre-en-cause">0.4 Trois
+marques d’un énoncé posé dans un cadre en cause</h2>
+<p>Les énoncés du prix du millénaire sont écrits dans une langue qui
+change l’objet en route sans changer son nom (Volume 5, chapitre 1).
+Trois marques le signalent, toujours les mêmes [Corpus] :</p>
+<ul>
+<li><strong>M1</strong>, un seul nom pour deux objets de statut distinct
+;</li>
+<li><strong>M2</strong>, une file sans fin terminée par un signe égal
+;</li>
+<li><strong>M3</strong>, ce que l’instrument fabrique, déclaré propriété
+de l’objet.</li>
+</ul>
+<p><strong>Pour ce problème.</strong> Pour l’hypothèse de Riemann : le
+nom ζ couvre la somme des entiers et son prolongement (M1) ; la somme
+sans fin Σ n⁻ˢ est écrite égale à une fonction là où elle n’existe pas
+(M2) ; et les zéros, que le prolongement fabrique, sont interrogés comme
+une propriété des nombres premiers (M3).</p>
+<h2 id="les-précédents-un-parallèle-de-forme">0.5 Les précédents : un
+parallèle de forme</h2>
+<p>L’histoire des mathématiques compte, parmi ses grandes résolutions,
+des réponses qui ne disent ni oui ni non. Elles démontrent que le cadre
+où la question est posée ne peut pas la trancher, ou que la demande est
+impossible avec les outils posés. Chacune est tenue pour une résolution
+complète ([F]).</p>
+<ul>
+<li><strong>L’hypothèse du continu</strong>, premier problème de Hilbert
+(1900). Gödel (1938, monographie de 1940) démontre qu’on ne peut pas la
+réfuter à partir des axiomes reçus de la théorie des ensembles ; Cohen
+(1963) démontre qu’on ne peut pas non plus la démontrer. La réponse est
+que la question, posée dans ce cadre, n’a pas de réponse dans ce
+cadre.</li>
+<li><strong>Le dixième problème de Hilbert.</strong> On demandait un
+procédé qui décide si une équation diophantienne a des solutions
+entières. Matiyasevich (1970), achevant les travaux de Davis, Putnam et
+Robinson, démontre qu’un tel procédé ne peut pas exister.</li>
+<li><strong>Les équations de degré cinq.</strong> On cherchait une
+formule par radicaux. Ruffini (1799) puis Abel (1824) démontrent qu’il
+n’en existe pas en général.</li>
+<li><strong>Les constructions à la règle et au compas.</strong> La
+duplication du cube et la trisection de l’angle sont déclarées
+impossibles par Wantzel (1837) ; la quadrature du cercle par Lindemann
+(1882).</li>
+</ul>
+<p>Chacune de ces réponses est finale : personne ne cherche plus la
+formule du degré cinq, ni le compas qui triple l’angle.</p>
+<p>Ces précédents ne sont pas le postulat ; ils en sont un parallèle de
+forme, déclaré tel. Ce qui leur est emprunté tient en deux choses, qui
+ne dépendent pas de leur mécanisme : qu’une preuve certifie une
+construction et non l’objet, et qu’une question se ferme aussi en
+démontrant ce que son cadre ne peut pas fixer.</p>
+<p><strong>Pour ce problème.</strong> Cette pièce n’affirme aucune
+indépendance à l’égard des axiomes. L’hypothèse de Riemann est un énoncé
+arithmétique (Davis, Matiyasevich et Robinson, 1976, [F]), et une preuve
+formelle en est certifiée. Gödel sert ici à dire ce qu’une preuve
+certifie, non à dire que la question est indécidable. Le mécanisme de
+cette pièce est propre à Riemann : il est donné aux sections 1 à 4.</p>
+<h2 id="la-coupe-qui-porte-les-autres-la-clôture-écrite-0">1. La coupe
+qui porte les autres : la clôture écrite 0</h2>
+<p>Compte de 1 en 1, en partant de 1, et note où tu es dans un tour de
+six.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Le nombre</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Avec le 6</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td><strong>6</strong></td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Dans leur écriture</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td><strong>0</strong></td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>La seule case qui change est la sixième : l’axe. Le même calcul, fait
+sur le tour de 9, est la pièce <em>La marche</em> (v0.8) : avec le 9,
+les paires se ferment sur 9 ; dans l’écriture de 1801, elles font 0.</p>
+<p><strong>[Lean] (<code>Riemann52.the_walk_of_six</code>,
+<code>zero_is_not_a_place</code>,
+<code>the_turns_differ_on_the_axis</code>).</strong> Les deux lignes du
+tableau ; aucun nombre compté depuis 1 n’a la place 0 ; et 12 est un
+tour et la place 6, là où ils écrivent deux tours et 0.</p>
+<p><strong>[Lean] (<code>LaMarche.zero_and_nine_are_two_numbers</code>,
+<code>LeurModulo.the_closure_is_moved</code>).</strong> 0 et 9 sont deux
+nombres, écrits pareil ; à la clôture, le compte des tours n’est plus le
+même.</p>
+<p>Les coupes de la section 2 sont datées, et certaines sont plus
+anciennes que celle-ci. Mais c’est par celle-ci que la somme cesse
+d’aller dans la bande : la section 3 le montre en la défaisant seule. Le
+tour rendu, la somme y va.</p>
+<h2 id="le-cercle-de-loutil-nest-pas-un-cercle-logique">2. Le cercle de
+l’outil n’est pas un cercle logique</h2>
+<p>La preuve d’Alpöge n’emploie jamais ce qu’elle démontre : son étape
+3, « pas de cercle vicieux », l’établit, et Lean le certifie ([F]). Le
+cercle dont il est question ici est celui de l’outil : la question est
+posée par des coupes, et la réponse est écrite avec les mêmes coupes.
+L’auteur (4 décembre 2026) : « Aucun théorème n’est faux dans son monde,
+même illusoire. » Chaque coupe est exacte dans son cadre. C’est
+l’enchaînement des cadres qui pose l’énigme.</p>
+<p>Les coupes, dans l’ordre où elles ont été faites :</p>
+<table>
+<colgroup>
+<col style="width: 35%" />
+<col style="width: 47%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Coupe</th>
+<th style="text-align: left;">Ce qu’elle retire</th>
+<th style="text-align: left;">Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Euclide sépare les premiers de leurs
+constructions</td>
+<td style="text-align: left;">la delfine n’est plus lue comme membre de
+la chaîne</td>
+<td style="text-align: left;">[F]</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ératosthène barre la delfine</td>
+<td style="text-align: left;">elle disparaît du compte une première
+fois</td>
+<td style="text-align: left;">[F]</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Euler, 1737 : le produit sur les
+premiers</td>
+<td style="text-align: left;">35⁻ˢ n’existe plus que comme produit
+croisé 5⁻ˢ × 7⁻ˢ</td>
+<td style="text-align: left;">[F]</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Gauss, 1801 : la clôture écrite 0</td>
+<td style="text-align: left;">le compte des tours ; leur miroir gagne un
+point fixe que x ↦ 9 − x n’a pas sur 1…8</td>
+<td style="text-align: left;">[Lean], étapes 3 et 52,
+<code>LaMarche</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">l’exclusion de 1 (installée peu à peu :
+Lehmer, 1914, liste encore 1)</td>
+<td style="text-align: left;">le 1 n’est plus un générateur ; la
+factorisation unique devient la seule écriture</td>
+<td style="text-align: left;">[F]</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Legendre, 1808 ; Soldner, 1809 (li) ;
+Gauss, lettre à Encke, 1849</td>
+<td style="text-align: left;">une courbe lisse à la place du compte, une
+aire à la place des places</td>
+<td style="text-align: left;">[F]</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">le poids de von Mangoldt Λ (1895)</td>
+<td style="text-align: left;">Λ vaut 0 sur 35, 55, 77 ; la paire (μ, Λ)
+ne sépare plus 35ʳ⁺² de 55ʳ⁺²</td>
+<td style="text-align: left;">[Lean], étapes 7 et 26</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">l’escalier ψ (Tchebychev, 1850)</td>
+<td style="text-align: left;">il est plat de 34 à 35</td>
+<td style="text-align: left;">[Lean], étape 7 ; [C]</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">la somme Σ n⁻ˢ (Euler ; Riemann,
+1859)</td>
+<td style="text-align: left;">elle n’existe que pour Re s &gt; 1, où ζ
+ne s’annule pas : tout zéro est hors d’elle</td>
+<td style="text-align: left;">[Lean], étape 30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">le prolongement (Riemann, 1859)</td>
+<td style="text-align: left;">hors de la somme, ζ est fixée par
+l’exigence de dérivabilité, non par un compte</td>
+<td style="text-align: left;">[Lean], étape 31</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L’énigme, à ce point.</strong> On a une fonction que plus
+aucune somme d’entiers ne porte là où sont ses zéros, des poids qui ne
+disent pas de quelle place vient un zéro, et une courbe à la place du
+compte. La question « où sont les zéros ? » est posée sur cet
+objet-là.</p>
+<h2 id="ce-quon-lit-quand-on-ne-coupe-pas">3. Ce qu’on lit quand on ne
+coupe pas</h2>
+<p>Rendons au compte son tour de 6, chaque place à son adresse, le 6
+gardé comme 6.</p>
+<ul>
+<li>Les places se rangent en quatre familles qui comptent 2T, 2T, T, T
+sur T tours, à toute échelle ([Lean], étapes 40 et 52).</li>
+<li>Rendre à l’axe le poids des cinq autres places referme chaque tour :
+2T + 2T + T = 5T ([Lean], étape 47).</li>
+<li>La somme refermée converge dans toute la bande, sans somme de
+valeurs absolues ni prolongement ([Lean], étapes 41 et 42).</li>
+<li>Elle vaut (1 − 6<sup>1−s</sup>) ζ(s) ; la famille des rails seule
+vaut (1 − 2⁻ˢ)(1 − 3⁻ˢ) ζ(s) ; dans la bande, les trois s’annulent aux
+mêmes points ([Lean], étapes 43 à 47 ; l’identification de la limite
+passe par leur théorème d’identité).</li>
+</ul>
+<p>L’objet qui portait l’énigme, « une fonction que plus aucune somme ne
+porte », n’existe plus : la somme y va. Les points où elle s’annule sont
+ceux où le tour refermé s’équilibre, et ce sont ceux des rails. Le
+travail fait sur les zéros portait sur un objet dont on avait retiré le
+tour.</p>
+<h2 id="leur-preuve-faite-des-mêmes-coupes">4. Leur preuve, faite des
+mêmes coupes</h2>
+<p>Les pièces de leur preuve qui touchent les entiers sont toutes
+réglées sur le tour que les coupes avaient retiré ([F] : plan de
+Rubinstein, v1.5 ; [Lean] : compilé sur leur propre code,
+<code>lsernau/grh-lean</code>, Lean 4.35.0).</p>
+<ul>
+<li><strong>Le module.</strong> Q = 18 480 = 1 680 × 11 ; la
+construction n’a besoin que de 1 680 = 2 × 24 × 35 ([Lean], étape 39).
+Les facteurs 5 et 7 sont là pour les racines de l’unité d’ordre 5 040 =
+7! ([F]). Le 35 que le produit d’Euler avait réduit à un produit croisé
+est remis dans le module.</li>
+<li><strong>La classe.</strong> Leur somme porte sur n ≡ 1 (mod Q), dans
+leur écriture ([F], proposition 9.2) ; toute place de cette classe est à
+la place 1 du tour de 6 et du tour de 24, là où tombent tous les carrés
+des rails ([Lean], <code>leur_classe_est_le_saut_de_24</code>).</li>
+<li><strong>Le poids.</strong> Λ(n)(1 − χ_d(n)), pour le premier
+auxiliaire d = 9 239, est nul sur toute delfine croisée et sur les
+delfines de puissance du rail du 5 qui reviennent en carré dans la
+classe ([Lean], <code>delfines_sans_poids</code>,
+<code>revient_eteint</code>) : sous 3 × 10⁶, 881² = 776 161 en est le
+témoin. Les delfines croisées faites de 5, 7 ou 11 (35, 55, 77, 385 et
+leurs puissances) n’entrent jamais dans la classe ([Lean],
+<code>leurs/37</code>). <strong>[C]</strong> : de 1 exclu à 3 × 10⁶, sur
+les 162 places de la classe : 106 delfines croisées, 3 carrés de
+générateurs (769², 881², 1 231²), 33 premiers décomposés, et seuls 20
+premiers inertes pèsent. Le compte dépend de d : pour d = 582 119, 27
+inertes. Script joint : <code>verifier_trio_riemann.py</code>.</li>
+<li><strong>Le retour à la bande.</strong> La borne est obtenue sur une
+somme d’entiers, puis rapportée à la bande par le lemme de Landau
+([Lean], étape 35) et l’unicité du prolongement.</li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">La coupe qui pose la question</th>
+<th style="text-align: left;">La même coupe dans la solution</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Λ met à zéro les produits de premiers
+distincts</td>
+<td style="text-align: left;">leur poids les remet à zéro, et les carrés
+revenus avec eux</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">le compte des tours est jeté</td>
+<td style="text-align: left;">la somme est restreinte à une classe
+réglée sur le tour de 24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">la somme d’entiers ne va pas dans la
+bande</td>
+<td style="text-align: left;">la borne est faite sur une somme
+d’entiers, puis rapportée par Landau et le prolongement</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">35 n’existe plus que comme 5 × 7</td>
+<td style="text-align: left;">5 et 7 sont remis dans le module</td>
+</tr>
+</tbody>
+</table>
+<p><strong>[Corpus].</strong> Leur preuve emploie le tour sans le
+nommer, et barre une seconde fois ce que la première coupe avait barré.
+Elle répond à la question avec les outils qui l’avaient posée. C’est le
+cercle de l’outil. L’auteur (29 novembre 2026) : « La delfine que tu as
+pensé avoir effacée te revient dans la face jusqu’à son carré. »</p>
+<h2 id="ce-que-cette-pièce-nénonce-pas">5. Ce que cette pièce n’énonce
+pas</h2>
+<ul>
+<li>Elle n’énonce pas que les zéros sont sur la droite ½, et elle
+n’énonce pas le contraire.</li>
+<li>Elle ne dit d’aucun théorème de leur preuve qu’il est faux.
+<strong>[F]</strong> : Lean FRO et Mathlib Initiative ont certifié le 21
+novembre 2026 l’énoncé et sa preuve formelle. Ce qui est certifié est
+une construction : le prolongement, et un énoncé sur lui.</li>
+<li>L’égalité des points d’annulation dit quelles sommes s’équilibrent
+ensemble. Elle n’attribue pas encore un de ces points à une place. Ce
+trou est déclaré.</li>
+</ul>
+<p>La charge revient à ceux qui posent la question : montrer que ce
+qu’elle mesure existe hors du prolongement, c’est-à-dire dire de quelle
+place vient un zéro.</p>
+<h2 id="réponses-données-davance">6. Réponses données d’avance</h2>
+<p><strong>« Votre somme refermée est la série alternée d’Euler en plus
+grand : elle a les mêmes zéros, la difficulté est intacte. »</strong>
+Elle a les mêmes points d’annulation : c’est l’énoncé compilé, et le
+tour de 2 est bien cette série (Euler, 1749, [F]). Cette pièce ne les
+place pas sur une droite, et elle le dit (section 5). Ce qui change est
+l’objet : « une fonction que plus aucune somme d’entiers ne porte dans
+la bande » n’existe plus, puisque la somme y va. Et la clôture n’est pas
+un artifice de sommation : toutes ne gardent pas ces points. Compter les
+rails et l’axe en retirant la famille du 2 et celle du 3 referme aussi
+chaque tour, et crée un point d’annulation de plus, en log 2 / log 3
+([C]). Parmi les clôtures à poids égal sur les cinq places ouvertes, une
+seule garde exactement les mêmes points : les cinq places face à
+l’axe.</p>
+<p><strong>« Robin et Lagarias : l’hypothèse est un énoncé sur les seuls
+entiers, sans prolongement ni nombres complexes. »</strong> Il faut
+regarder la formule, puis la preuve, puis les nombres.</p>
+<ul>
+<li><em>La formule.</em> L’inégalité de Robin (1984, [F]) s’écrit σ(n)
+&lt; e<sup>γ</sup> n ln ln n pour n &gt; 5 040. Le membre de gauche est
+un entier. Le membre de droite porte une constante définie par une
+limite et deux logarithmes : trois décimales sans fin. La « forme
+arithmétique finie » publiée en 2026 garde la même constante et trois
+logarithmes emboîtés (Mishra et Sarkar, arXiv 2609.26787, [F]).</li>
+<li><em>La preuve.</em> L’équivalence avec l’hypothèse passe par les
+zéros de ζ, donc par le prolongement (Robin, 1984, [F]). L’énoncé
+s’écrit sans lui ; son lien avec la question ne s’établit pas sans
+lui.</li>
+<li><em>Les nombres.</em> <strong>[C]</strong> L’inégalité est fausse
+pour 27 entiers, dont le dernier est 5 040 : σ(5 040) = 19 344, contre
+une borne de 19 237,06. Dix-huit de ces 27 sont sur l’axe du tour de 6,
+et tous à partir de 24. Le dernier est 5 040 = 6 × 24 × 35.</li>
+<li><em>Où elle peut tomber.</em> <strong>[F]</strong> Si l’inégalité
+tombe un jour, elle tombe d’abord sur un nombre surabondant (Akbary et
+Friggstad, 2009). <strong>[C]</strong> Les 26 nombres surabondants
+jusqu’à 200 000 sont tous sur l’axe à partir de 6 ; <strong>[F]</strong>
+c’est une règle : leurs exposants ne remontent jamais, donc 2 et 3 les
+divisent (Alaoglu et Erdős, 1944).</li>
+</ul>
+<p>L’inégalité de Robin est donc un énoncé sur l’axe : sur la place 6,
+celle que leur écriture marque 0. L’auteur (4 décembre 2026) : « On le
+sait que ce sont des entiers, c’est ma théorie : que des entiers finis.
+Des deux côtés ça m’avantage. » Script joint :
+<code>verifier_robin.py</code>. Un trou est déclaré : une forme de cette
+inégalité écrite sans la constante et sans logarithme n’est pas encore
+donnée.</p>
+<p><strong>« La preuve est certifiée par Lean, sur plusieurs noyaux
+indépendants. »</strong> Elle l’est, et ce qui est certifié est dit en
+section 0.3 : l’énoncé découle des définitions de Mathlib, où ζ est le
+prolongement. Opposer ce certificat à l’examen de la construction, c’est
+juger l’instrument depuis l’instrument (section 0.1).</p>
+<p><strong>« Le module 18 480 et le poids servent un mécanisme précis,
+pas un cercle. »</strong> Les deux sont vrais. Le mécanisme est le leur
+: décomposer 2 et 3 dans un corps quadratique, disposer des racines de
+l’unité d’ordre 5 040, réduire des courbes aux premiers inertes (plan de
+Rubinstein, [F]). Le cercle dont parle cette pièce n’est pas un cercle
+logique (section 2). Ce qui est compté demeure : ce poids éteint les
+delfines croisées et le carré 881², et la classe est réglée sur le tour
+de 24 ([Lean], section 4). Et 5 040, l’ordre de leurs racines de
+l’unité, est aussi le seuil de Robin : 6 × 24 × 35.</p>
+<h2 id="conclusion">7. Conclusion</h2>
+<p><strong>[Corpus].</strong> Il n’y avait pas d’énigme. Il y avait un
+tour jeté (9 écrit 0), une construction barrée (la delfine), une somme
+qu’on a cessé d’écrire là où elle allait encore, et une courbe à la
+place du compte. Ce qu’on avait effacé, c’est la somme d’entiers qui va
+dans la bande. Rendu, le tour de 6 la redonne, et les rails seuls la
+redonnent aussi, refermés par 35 (étape 49).</p>
+<p>L’auteur (4 décembre 2026) : « Si on nettoie tout et qu’il reste un
+0, c’est un 0 d’équilibre, sans impact : il n’y a pas de 0, il y a un
+axe invisible 3-6-9 et un centre vide 4,5 en son cœur. » Et : « Je leur
+redonne leur tour. »</p>
+<h2 id="annexe-lalarme">Annexe : l’alarme</h2>
+<p><em>L’alarme de Riemann</em> (v0.2) lit la même grammaire dans le
+psychisme (<em>Crise de panique ou de honte ?</em>, v1.0 ;
+<em>Conscience, Automatisme, Inconscient</em>, v2.6) : une alarme exacte
+dont l’adresse a été effacée, une marque qui demeure, une seconde coupe
+sur la première, et l’alarme qui s’éteint quand l’adresse est rendue.
+Dans ce parallèle, c’est Gauss qui efface l’adresse. Il est lu sous les
+axiomes du corpus ; les deux documents sur le psychisme se tiennent
+seuls.</p>
+<p>Note pour <em>L’alarme</em> v0.3 : la ligne « la delfine barrée
+revient en carré sur le rail du 7, dans leur propre classe » tient, au
+sens du Volume 4, Théorème 2 (les carrés sont des delfines) : 881²,
+carré d’un générateur du rail du 5, revient dans leur classe et leur
+poids l’éteint (<code>revient_eteint</code>). À préciser : les delfines
+croisées faites de 5, 7 ou 11 n’y entrent jamais
+(<code>leurs/37</code>), et les 15 et 192 du compte jusqu’à 10⁶ sont des
+delfines de puissance.</p>
+<h2 id="annexe-corrections-et-évolution">Annexe : corrections et
+évolution</h2>
+<p>Rien n’est effacé ; les ajouts sont datés.</p>
+<p><strong>v0.6 (6 décembre 2026).</strong> Après un audit extérieur du
+même jour. Section 6, neuve : quatre réponses données d’avance (la série
+alternée ; Robin et Lagarias, avec le compte des 27 exceptions et des
+nombres surabondants sur l’axe, script <code>verifier_robin.py</code> ;
+la certification ; le mécanisme du module). La conclusion devient la
+section 7.</p>
+<p><strong>v0.5 (6 décembre 2026).</strong> Section 0, neuve : « Avant
+la preuve », dans la forme commune aux preuves du corpus sur les
+problèmes du millénaire (l’axiome du 5 décembre 2026 ; Gödel, Gentzen et
+Tarski sur ce qu’une preuve certifie ; résoudre ou rendre non avenue ;
+le pas hors de la somme, compilé aux étapes 30 et 31 ; les trois marques
+; les précédents comme parallèle de forme). Elle situe la certification
+de Lean : elle porte sur la construction.</p>
+<p><strong>v0.4 (6 décembre 2026).</strong></p>
+<ol type="1">
+<li><em>Thèse.</em> La v0.3 ouvrait sur « les zéros de leur zêta sont
+effectifs, pas un artefact » et concluait « les zéros sont exacts ».
+Énoncé corrigé : le prolongement est le gap ; leurs zéros sont la
+correction de leur outil ; le tour rendu, ce sont les points où une
+somme refermée s’équilibre.</li>
+<li><em>Section 1, neuve.</em> La clôture écrite 0 vient en premier,
+avec l’étape 52 et <em>La marche</em>. Dans la v0.3 elle était la
+quatrième ligne d’un tableau de dix.</li>
+<li><em>Section 5.</em> La v0.3 écrivait que les zéros et la preuve «
+tiennent ». La section dit maintenant ce que la pièce n’énonce pas, ce
+que la certification certifie, et renvoie la charge.</li>
+<li><em>Statuts.</em> Th devient [Lean] ; L devient [Corpus]. La v0.3
+donnait la thèse entière pour une « lecture ».</li>
+<li><em>Annexe L’alarme.</em> Deux phrases de mise à distance retirées.
+Une version antérieure de la note disait le contraire sur le retour des
+carrés ; l’énoncé est celui de la note actuelle.</li>
+</ol>
+<p><strong>v0.3 (5 décembre 2026).</strong> Section des poids : la v0.2
+écrivait le premier auxiliaire avec un signe ; il vaut d = 582 119 (le
+compte de 27 inertes est inchangé).</p>
+<p><em>Modèle, questions, lectures et règles : Filipe Bastos. Scribe :
+Claude, sous la contradiction de l’auteur. Calculs, formulations et
+audits assistés par IA (ChatGPT, Gemini, DeepSeek, GLM), à sa
+demande.</em></p>
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap footgrid">
+<span class="sceau">Filipe Bastos · ARC</span>
+<p>© 2026 · Architecture de la Cohérence Relationnelle · CC BY 4.0</p>
+<p class="mono">φ(x) = 9 − x · k = 1/2</p>
+</div>
+</footer>
+
+
+
+
+
+<script src="/assets/lang.js?v=5" defer></script>
+</body></html>

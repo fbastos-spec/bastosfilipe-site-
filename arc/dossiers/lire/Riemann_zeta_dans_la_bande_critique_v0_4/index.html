@@ -1,0 +1,364 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LB0FH513XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB0FH513XB');
+  gtag('config', 'G-7B04RFMF7Z');
+</script>
+<meta name="description" content="Les entiers se rangent en quatre classes par bloc de six, d’effectifs 2T, 2T, T, T. Ce décompte porte une somme d’entiers qui converge dans toute la bande critique et y a les zéros de ζ. Compilé en Lean 4.">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>La fonction zêta de Riemann dans la bande critique · Dossier · Corpus ARC · Filipe Bastos</title>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://bastosfilipe.com/arc/dossiers/lire/Riemann_zeta_dans_la_bande_critique_v0_4/"><link href="/assets/css2-4869c7ae422d.css" media="all" rel="stylesheet"><link href="/assets/style-2caf4e3e0608.css" media="all" rel="stylesheet"><link href="/assets/corpus-integration.css" rel="stylesheet"><link href="/assets/site-unified.css?v=6" rel="stylesheet">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Filipe Bastos · Corpus ARC"><meta property="og:locale" content="fr_CA"><meta property="og:title" content="La fonction zêta de Riemann dans la bande critique"><meta property="og:description" content="Les entiers se rangent en quatre classes par bloc de six, d’effectifs 2T, 2T, T, T. Ce décompte porte une somme d’entiers qui converge dans toute la bande critique et y a les zéros de ζ. Compilé en Lean 4."><meta property="og:url" content="https://bastosfilipe.com/arc/dossiers/lire/Riemann_zeta_dans_la_bande_critique_v0_4/"><meta property="og:image" content="https://bastosfilipe.com/assets/og-arc.png"><meta name="twitter:card" content="summary_large_image">
+<style>.d-page pre{overflow-x:auto;max-width:100%;font-size:.78rem}.d-page table{display:block;overflow-x:auto;max-width:100%}.d-page{max-width:780px}.d-page h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0 6px}.d-sub{font-style:italic;font-size:1.1rem;color:rgb(58,65,75);margin:0 0 18px}.d-note{font-size:.9rem;border-left:3px solid var(--or);padding:8px 14px;background:rgba(160,120,40,.06);margin:0 0 26px}.d-page h2{font-size:1.3rem;margin:30px 0 10px}.d-page p{line-height:1.65;margin:0 0 13px}.d-page table{border-collapse:collapse;margin:12px 0;font-size:.92rem;width:100%}.d-page th,.d-page td{border:1px solid rgba(0,0,0,.25);padding:4px 8px;vertical-align:top;text-align:left}.d-page blockquote{margin:10px 0 14px 12px;padding-left:12px;border-left:2px solid rgba(0,0,0,.3);font-style:italic}.d-page code{font-size:.88em}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "La fonction zêta de Riemann dans la bande critique", "description": "Les entiers se rangent en quatre classes par bloc de six, d’effectifs 2T, 2T, T, T. Ce décompte porte une somme d’entiers qui converge dans toute la bande critique et y a les zéros de ζ. Compilé en Lean 4.", "author": {"@type": "Person", "name": "Filipe Bastos"}, "inLanguage": "fr", "datePublished": "2026-12-06", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://bastosfilipe.com/arc/dossiers/lire/Riemann_zeta_dans_la_bande_critique_v0_4/"}</script>
+</head>
+<body class="page">
+<a class="screen-reader-text" href="#content">Aller au contenu</a>
+<header class="top">
+<nav aria-label="Navigation principale" class="nav">
+<a class="brand" href="/">Filipe Bastos</a>
+<ul class="" id="menu-main-fr"><li><a href="/">Accueil</a></li><li><a href="/bibliotheque-des-documents/">Bibliothèque<span class="m-hide"> des documents</span></a></li><li><a href="/bio/">Bio</a></li><li><a href="/arc/">Corpus ARC</a></li><li><a href="/contradictions/">Contradictions</a></li></ul> <a class="search-link" href="/rechercher/" aria-label="Rechercher" title="Rechercher" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin-right:6px;color:inherit;border:1px solid currentColor;border-radius:3px;opacity:.75;vertical-align:middle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a><details class="lang"><summary aria-label="Langue">FR</summary><div class="lang-menu"><a data-l="fr" href="/" lang="fr">Français</a><a data-l="en" href="/en/" lang="en">English</a><a data-l="pt" href="/pt/" lang="pt">Português</a><span>Traduction automatique</span><a data-tl="es" href="#" lang="es">Español</a><a data-tl="it" href="#" lang="it">Italiano</a><a data-tl="de" href="#" lang="de">Deutsch</a><a data-tl="zh-CN" href="#" lang="zh">中文</a></div></details></nav>
+</header>
+<main id="content" data-pagefind-meta="title:La fonction zêta de Riemann dans la bande critique · Dossier">
+<div class="wrap page-shell d-page">
+<p style="font-size:.85rem;margin:0 0 6px"><a href="/bibliotheque-des-documents/">Bibliothèque des documents</a> / Dossier</p>
+<h1 class="entry-title">La fonction zêta de Riemann dans la bande critique</h1>
+<p class="d-sub">Ses zéros sont ceux d’une somme d’entiers de période 6, portée par les quatre classes des entiers</p>
+<p class="d-note"><b>Avant de lire : <a href="/arc/dossiers/lire/La_marche_v0_8/">La marche</a>.</b> Version texte du dossier, pour la lecture en ligne, la recherche et les moteurs de réponse. Le PDF fait foi : <a href="/arc/dossiers/Riemann_zeta_dans_la_bande_critique_v0_4.pdf">télécharger le PDF</a>. Version 0.4, 6 décembre 2026. Scripts des comptes : <a href="/arc/dossiers/verifier_trio_riemann.py">verifier_trio_riemann.py</a>, <a href="/arc/dossiers/verifier_robin.py">verifier_robin.py</a>. Lean : dépôt public <a href="https://github.com/fbastos-spec/bastos-arc-chantiers">fbastos-spec/bastos-arc-chantiers</a>, 84 modules compilés. Filipe Bastos · Corpus ARC · CC BY 4.0.</p>
+<p><strong>Résumé.</strong> Les entiers se rangent, sur chaque bloc de
+six, en quatre classes selon leur relation à 2 et à 3 : A (ni 2 ni 3 ne
+divisent n), B (2 seul), C (3 seul), D (2 et 3). Sur les entiers de 1 à
+6T, leurs effectifs sont exactement 2T, 2T, T, T, à toute échelle. Nous
+montrons, avec des énoncés compilés en Lean 4 (sans <code>sorry</code>,
+avec les seuls axiomes <code>propext</code>,
+<code>Classical.choice</code>, <code>Quot.sound</code>), que ce décompte
+porte à lui seul une somme d’entiers qui converge dans toute la bande
+critique. Les poids w = 1 sur A, B, C et w = −5 sur D se compensent sur
+chaque bloc, précisément parce que 2T + 2T + T = 5T. La série Σ w(n) n⁻ˢ
+converge pour tout s de partie réelle positive, et sa somme vaut (1 −
+6<sup>1−s</sup>) ζ(s). La classe A seule donne (1 − 2⁻ˢ)(1 − 3⁻ˢ) ζ(s).
+Dans la bande 0 &lt; Re s &lt; 1, ζ, la classe A et la somme compensée
+ont exactement les mêmes zéros. L’objet de cet article est ce décompte
+et la somme qu’il porte : les zéros de ζ dans la bande sont ceux d’une
+somme d’entiers qui converge sans prolongement. Les identités
+analytiques employées sont citées à leur adresse. L’article n’énonce
+rien sur l’emplacement des zéros dans la bande (section 7).</p>
+<p><strong>Statuts.</strong> <strong>[Lean]</strong> : énoncé compilé,
+avec le nom de la déclaration (dépôt
+<code>fbastos-spec/bastos-arc-chantiers</code>, dossiers
+<code>riemann/</code> et <code>figure/</code>). <strong>[F]</strong> :
+résultat de la littérature, avec son adresse. <strong>[C]</strong> :
+compte fait par script, avec sa borne. <strong>[Corpus]</strong> :
+énoncé lu sous les axiomes du corpus ARC ; il n’apparaît qu’à la section
+8.</p>
+<h2 id="le-théorème">1. Le théorème</h2>
+<p><strong>Théorème.</strong> Soit w(n) = 1 si 6 ∤ n et w(n) = −5 si 6 |
+n.</p>
+<ol type="i">
+<li><p>Pour tout s complexe avec Re s &gt; 0, la suite des sommes
+partielles de Σ w(n) n⁻ˢ converge.</p></li>
+<li><p>Si de plus s ≠ 1, sa limite est (1 − 6<sup>1−s</sup>)
+ζ(s).</p></li>
+<li><p>Pour 0 &lt; Re s &lt; 1, les trois conditions suivantes sont
+équivalentes : ζ(s) = 0 ; la fonction L de la classe A s’annule en s ;
+la limite de (i) est nulle.</p></li>
+</ol>
+<p>Déclarations : (i) est
+<code>Riemann42.compensated_series_converges</code> ; (ii) est
+<code>Riemann46.somme_compensee_tend_vers_zeta</code> ; (iii) est
+<code>Riemann47.bande_quatre_familles</code> avec
+<code>Riemann46.zeros_de_zeta_sont_zeros_du_tour_six</code>.</p>
+<h2 id="les-quatre-classes">2. Les quatre classes</h2>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Classe</th>
+<th style="text-align: left;">Places du bloc de six</th>
+<th style="text-align: left;">Définition</th>
+<th style="text-align: left;">Effectif sur 1…6T</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">1, 5</td>
+<td style="text-align: left;">ni 2 ni 3 ne divisent n</td>
+<td style="text-align: left;">2T</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">B</td>
+<td style="text-align: left;">2, 4</td>
+<td style="text-align: left;">2 divise n, 3 non</td>
+<td style="text-align: left;">2T</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">3 divise n, 2 non</td>
+<td style="text-align: left;">T</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">D</td>
+<td style="text-align: left;">6</td>
+<td style="text-align: left;">2 et 3 divisent n</td>
+<td style="text-align: left;">T</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Écriture des places.</strong> Les places du bloc sont notées
+de 1 à 6. La sixième est notée 6, là où le résidu écrit 0 : n = 6 ×
+(nombre de blocs fermés avant n) + place.</p>
+<p><strong>[Lean]
+(<code>Riemann52.the_axis_is_what_they_write_zero</code>,
+<code>four_families</code>,
+<code>one_turn_two_two_one_one</code>).</strong> Pour tout n ≥ 1, n est
+à la place 6 exactement quand n mod 6 = 0 ; tout n ≥ 1 est dans une
+classe et une seule ; chaque bloc pose, dans l’ordre, A, B, C, B, A, D.
+Ces énoncés sont compilés sans modulo dans les définitions et sans
+Mathlib (<code>Adresse.lean</code>).</p>
+<p><strong>[Lean]
+(<code>Riemann40.quatre_familles_par_tour</code>).</strong> Les
+effectifs sur les entiers de 1 à 6T sont (2T, 2T, T, T), pour tout T. Le
+compte sur T blocs est T fois le compte sur un bloc
+(<code>Riemann40.compte_par_tour</code>).</p>
+<p><strong>[Lean]
+(<code>Riemann40.familles_sont_les_orbites_du_miroir</code>).</strong>
+Sur les places 1 à 5 du bloc, la réflexion x ↦ 6 − x autour du centre 3
+échange 1 et 5, 2 et 4, et fixe 3 ; la place 6 est la clôture. Chaque
+classe est stable : {1, 5}, {2, 4}, {3}, {6}.</p>
+<p><strong>[Lean]
+(<code>Riemann40.puissance_de_dix_adresse_quatre</code>,
+<code>Riemann50.compte_jusqu_a_6T_plus_4</code>).</strong> Toute
+puissance positive de 10 s’écrit 6T + 4 ; sur les entiers de 1 à 6T + 4,
+les effectifs sont 2T + 1, 2T + 2, T + 1, T, donc 2T, 2T + 1, T, T sur
+les entiers de 4 à 10ᵏ : 33…32, 33…33, 16…66, 16…66, pour tout k.</p>
+<p><strong>[Lean] (<code>Riemann39.regles_du_pave</code>,
+<code>Riemann7.carres_au_meme_endroit</code>).</strong> Dans A, le
+produit de deux entiers de la place 5, ou de deux de la place 1, est en
+place 1 ; le produit croisé est en place 5. Le carré de tout élément de
+A vaut 1 à 24 près.</p>
+<p><strong>[C].</strong> Sur les entiers de 2 à 10⁶, les deux places de
+A ont le même effectif, 166 666 chacune (le 1 retiré en bas compense la
+place 999 997 du bloc ouvert en haut). Le surplus de premiers de l’une
+est donc exactement le surplus de non-premiers de l’autre : la place 5
+porte 39 265 premiers et la place 1 en porte 39 231 ; l’écart de 34
+revient en 127 435 non-premiers contre 127 401 (de même 6 à 10³, 5 à
+10⁴, 22 à 10⁵). Le mécanisme : les carrés des premiers de la place 5
+tombent en place 1 (93 des 192 puissances de premiers de la place 1
+jusqu’à 10⁶ ; la place 5 n’en garde que 15), et les produits de premiers
+distincts portent l’écart inverse (127 243 contre 127 386). L’avance de
+la place 5 est le biais de Tchebychev (1853) ; elle s’inverse pour la
+première fois à 608 981 813 029 (Bays et Hudson, 1978, [F]), dans leur
+compte, qui range le premier 2 avec la place 5. Sur les deux places de A
+seules, sans le 2, la place 1 passe devant un premier plus tôt, à 608
+981 813 017 : jusqu’à 608 981 812 000 l’avance de la place 5 vaut 8 et
+ne s’est jamais inversée ; elle revient à égalité en 608 981 812 993 ;
+en 608 981 813 017 la place 1 passe devant d’un premier, puis de deux en
+608 981 813 029 ([C] : crible segmenté jusqu’à 608 981 814 000, contrôlé
+sur les effectifs à 10⁶).</p>
+<h2 id="la-compensation-est-le-décompte">3. La compensation est le
+décompte</h2>
+<p><strong>[Lean]
+(<code>Riemann47.compensation_est_le_compte_des_familles</code>).</strong>
+Sur 1…6T, effectif(A) + effectif(B) + effectif(C) = 5 × effectif(D).</p>
+<p>C’est la seule propriété dont la convergence a besoin : poser le
+poids 1 sur A, B, C et −5 sur D fait de chaque bloc une somme nulle,
+parce que 2 + 2 + 1 = 5 × 1. Les autres compensations classiques se
+lisent dans la même base de quatre classes (identités de poids, vraies
+place par place) :</p>
+<ul>
+<li>bloc de 2 : A − B + C − D, la série alternée de la fonction η
+(Euler, 1749) ;</li>
+<li>bloc de 3 : A + B − 2C − 2D, de somme (1 − 3<sup>1−s</sup>) ζ(s),
+compilée à l’étape 6 ([Lean],
+<code>Riemann6.zeta_est_le_tour_compense</code>) ;</li>
+<li>bloc de 6 : A + B + C − 5D, de somme (1 − 6<sup>1−s</sup>) ζ(s)
+(sections 4 et 5).</li>
+</ul>
+<p>Ces trois sommes sont liées sans passer par aucun prolongement : sur
+chaque bloc fermé 1…6T et pour tout s, la somme du bloc de 6 égale celle
+du bloc de 2 plus 2<sup>1−s</sup> fois celle du bloc de 3 sur 1…3T, et
+aussi celle du bloc de 3 plus 3<sup>1−s</sup> fois celle du bloc de 2
+sur 1…2T (identités finies, vérifiées place par place sur A, B, C, D ;
+[C] : contrôlées numériquement). Les trois limites définissent donc une
+seule fonction sur Re s &gt; 0 privé de 1 ; le théorème d’identité ne
+sert qu’à dire que c’est la ζ de Mathlib.</p>
+<p>Toute clôture ne convient pas. Les poids (1, −1, −1, 1) sur (A, B, C,
+D) se referment aussi (2 − 2 − 1 + 1 = 0), mais leur facteur (1 −
+2<sup>1−s</sup>)(1 − 2 · 3⁻ˢ) s’annule en s = log 2 / log 3 ≈ 0,631,
+dans la bande, où ζ vaut −2,16. Fermer A par l’axe seul (A − 2D) donne
+le facteur 1 − 2⁻ˢ − 3⁻ˢ − 6⁻ˢ, qui s’annule dans la bande (0,5585 +
+10,4238i ; 0,3910 + 56,0294i). Les cinq places réunies face à l’axe
+réduisent le facteur à 1 − 6<sup>1−s</sup>, qui ne s’annule que sur Re s
+= 1 ([C] : zéros calculés). Ce n’est pas la seule clôture qui garde les
+zéros : les poids (1, 1, 2, −6) se referment aussi (2 + 2 + 2 − 6 = 0)
+et donnent le facteur 1 + 3⁻ˢ − 8 · 6⁻ˢ, qui s’annule si et seulement si
+6ˢ + 2ˢ = 8, impossible pour Re s &lt; 1 puisque |6ˢ + 2ˢ| ≤
+6<sup>Re s</sup> + 2<sup>Re s</sup> &lt; 8. Ce qui distingue la clôture
+des cinq places : c’est la seule, à un facteur près, qui donne le même
+poids aux cinq places ouvertes (5a + b = 0 impose b = −5a).</p>
+<h2 id="convergence-dans-tout-le-demi-plan-re-s-0">4. Convergence dans
+tout le demi-plan Re s &gt; 0</h2>
+<p><strong>[Lean] (<code>Riemann41.partial_sum_eq_mod</code>).</strong>
+La somme des poids jusqu’à N vaut N mod 6 : les sommes partielles des
+poids sont bornées par 5.</p>
+<p><strong>[Lean]
+(<code>Riemann42.compensated_series_converges</code>).</strong> Pour Re
+s &gt; 0, les sommes partielles de Σ w(n) n⁻ˢ convergent. La preuve est
+la sommation d’Abel de Mathlib
+(<code>tendsto_sum_mul_atTop_nhds_one_sub_integral₀</code>), avec des
+sommes partielles bornées. Aucune convergence absolue n’est employée,
+aucun prolongement non plus : c’est une somme d’entiers qui converge
+([F] : test de Dirichlet ; Abel, 1826).</p>
+<p><strong>[Lean]
+(<code>Riemann30.pas_de_somme_dans_la_bande</code>).</strong> La série
+simple Σ n⁻ˢ, elle, n’est sommable pour aucun s de la bande.</p>
+<h2 id="lidentification-de-la-somme">5. L’identification de la
+somme</h2>
+<p><strong>[Lean] (<code>Riemann43.tendsto_G</code>).</strong> La limite
+s’écrit G(s) = s ∫₁^∞ S(t) t<sup>−s−1</sup> dt, où S(t) est la somme des
+poids jusqu’à t.</p>
+<p><strong>[Lean] (<code>Riemann44.G_eq_LFunction_of_one_lt</code>,
+<code>Riemann45.compensated_series_tendsto_LFunction</code>).</strong>
+Pour Re s &gt; 1, G coïncide avec la série de Dirichlet des poids ; G
+est dérivable sur Re s &gt; 0 (transformée de Mellin d’une fonction
+bornée) ; le théorème d’identité étend l’égalité avec la fonction L des
+poids (définie dans Mathlib par les fonctions zêta de Hurwitz) à tout le
+demi-plan. Nous le disons nettement : la convergence de la section 4 se
+passe de tout prolongement ; l’identification de sa limite avec leur
+fonction passe par l’unicité du prolongement.</p>
+<p><strong>[Lean] (<code>Riemann46.tour6_est_zeta_compense</code>,
+<code>facteur_cloture_six</code>).</strong> Pour s ≠ 1, cette fonction L
+vaut (1 − 6<sup>1−s</sup>) ζ(s) ; elle est entière
+(<code>Riemann32.tour6_compense</code>) ; le facteur 1 − 6<sup>1−s</sup>
+ne s’annule que sur Re s = 1.</p>
+<h2 id="la-classe-a-porte-les-zéros">6. La classe A porte les zéros</h2>
+<p><strong>[Lean] (<code>Riemann47.trivial_est_rails</code>).</strong>
+Le caractère principal modulo 6 est l’indicatrice de A.</p>
+<p><strong>[Lean]
+(<code>Riemann47.rails_est_zeta_sans_fondateurs</code>).</strong> Pour s
+≠ 1, la fonction L de la classe A vaut (1 − 2⁻ˢ)(1 − 3⁻ˢ) ζ(s) ([F] :
+Euler, 1737 ; Mathlib
+<code>LFunctionTrivChar_eq_mul_riemannZeta</code>).</p>
+<p><strong>[Lean]
+(<code>Riemann47.fondateur_ne_s_annule_pas</code>).</strong> Pour Re s
+&gt; 0 et p &gt; 1, 1 − p⁻ˢ ≠ 0.</p>
+<p><strong>[Lean]
+(<code>Riemann47.zeros_de_zeta_sont_zeros_des_rails</code>,
+<code>bande_quatre_familles</code>).</strong> Pour 0 &lt; Re s &lt; 1,
+ζ(s) = 0 si et seulement si la fonction L de A s’annule, si et seulement
+si la somme compensée s’annule.</p>
+<p>Les classes B, C, D sont des copies dilatées de A : tout entier
+s’écrit de façon unique 2ᵃ 3ᵇ m avec m dans A ([F]), et leurs fonctions
+L valent 2⁻ˢ(1 − 3⁻ˢ)ζ(s), 3⁻ˢ(1 − 2⁻ˢ)ζ(s) et 6⁻ˢ ζ(s) ; leurs séries
+simples, elles, divergent dans la bande. Dans la bande, les quatre
+fonctions L ont les zéros de ζ.</p>
+<p><strong>[Lean] (<code>Riemann49.rails35_est_zeta</code>,
+<code>bande_rails_seuls</code>).</strong> Une somme portée par les seuls
+éléments de A suffit. Sur le bloc de 210 = 6 × 35, les 68 places de A
+pèsent 1 et les deux places de A multiples de 35 (35 et 175) pèsent −34
+; sa fonction L vaut (1 − 35<sup>1−s</sup>)(1 − 2⁻ˢ)(1 − 3⁻ˢ) ζ(s), et
+dans la bande elle a exactement les zéros de ζ. [C] : la même
+construction avec 5 (bloc de 30 ; 8 places à 1, les places 5 et 25 à −4)
+a un cumul borné par 3 en valeur absolue ; sa fonction est (1 −
+5<sup>1−s</sup>)(1 − 2⁻ˢ)(1 − 3⁻ˢ) ζ(s).</p>
+<h2 id="ce-qui-est-démontré-ce-qui-est-cité-ce-qui-nest-pas-énoncé">7.
+Ce qui est démontré, ce qui est cité, ce qui n’est pas énoncé</h2>
+<p>Démontré en Lean : sections 1 à 6, sauf les lignes marquées [F] ou
+[C]. Cité ([F]) : les dates et les résultats classiques. Compté ([C]) :
+les effectifs aux bornes indiquées, par le script joint.</p>
+<p>Cet article n’énonce pas que les zéros de la bande sont sur la droite
+½, et il n’énonce pas le contraire. [F] : Levent Alpöge a publié le 20
+novembre 2026 une preuve formelle de l’hypothèse de Riemann, certifiée
+le 21 novembre par Lean FRO et Mathlib Initiative. Cette preuve porte
+sur ζ prolongée. Le présent article porte sur ce qui précède le
+prolongement : une somme d’entiers qui converge dans la bande et y a les
+mêmes zéros.</p>
+<p>Un contre-monde est connu : les nombres premiers généralisés de
+Beurling, pour lesquels Diamond, Montgomery et Vorhauer (2006)
+construisent des zéros hors de la droite ½ avec une factorisation unique
+([F]). Leurs générateurs sont des réels quelconques ; leurs « entiers »
+n’avancent pas d’un pas à la fois et n’ont pas de bloc. Rien des
+sections 2 et 3 n’y vaut : le décompte (2T, 2T, T, T) est exact parce
+que les entiers sont n, n + 1, n + 2, … ([Lean],
+<code>Riemann48.la_ligne</code>, énoncé du 29 novembre 2026 : deux
+voisins de la suite 5, 7, 11, 13, 17, … somment à 6 × (rang + 2)). [C] :
+parmi les modules m de 2 à 300, la suite des entiers premiers à m
+n’avance sans osciller que lorsque les seuls premiers de m sont 2 et 3 ;
+dès que 5 entre (m = 30), les sommes de voisins oscillent. Le bloc de 6
+est le plus grand bloc de cette sorte.</p>
+<h2 id="conclusion-nous-leur-rendons-leur-tour">8. Conclusion : nous
+leur rendons leur tour</h2>
+<p><strong>[Corpus].</strong> La bande critique n’est pas un territoire
+où la somme des entiers s’arrête et où un prolongement prend le relais.
+C’est le lieu où le bloc de six, rendu à sa clôture, se referme : deux
+rails, la famille du 2, la famille du 3, et l’axe qui pèse pour les cinq
+autres. Écrites sur le tour de neuf, n = 9 × tours + adresse avec le 9
+gardé comme 9, ces quatre classes sont l’axe 3-6-9 : le centre 3, la
+clôture 6, et le 9 qui garde le tour. On avait écrit 9 comme 0 ; on
+avait retiré le tour (pièce <em>La marche</em>, v0.8, compilée dans
+<code>LaMarche.lean</code>). Rendu, il porte la bande. L’auteur (4
+décembre 2026) : « Ce travail a permis de révéler l’axe 3-6-9 ; il n’y a
+rien de trivial, c’est structurel. »</p>
+<p><strong>Reproductibilité.</strong> Dépôt
+<code>fbastos-spec/bastos-arc-chantiers</code>, branche
+<code>main</code>. Étapes 6, 7, 30, 32 et 39 à 51 compilées sur Lean
+4.32.0 et Mathlib 81a5d257 (base
+<code>yang-mills-group/OpenAI-YM-20261028</code>, révision 3456e5e) ;
+l’étape 52 se vérifie avec Lean seul. Seuls <code>propext</code>,
+<code>Classical.choice</code> et <code>Quot.sound</code> sont utilisés.
+Comptes ([C]) : script joint, <code>verifier_trio_riemann.py</code>.</p>
+<h2 id="annexe-corrections-et-évolution">Annexe : corrections et
+évolution</h2>
+<p>Rien n’est effacé ; les ajouts sont datés.</p>
+<p><strong>v0.4 (6 décembre 2026).</strong></p>
+<ol type="1">
+<li><em>Résumé.</em> La v0.3 écrivait que « les résultats analytiques
+sont classiques » et que l’emplacement des zéros « n’est pas traité ici
+: il est l’objet de la preuve d’Alpöge ». Le résumé dit maintenant ce
+que l’article établit ; la section 7 dit ce qu’il n’énonce pas, et sur
+quoi porte la preuve citée.</li>
+<li><em>Section 2.</em> L’écriture des places est dite : la sixième est
+notée 6. L’étape 52 compile que c’est la place où le résidu écrit 0, et
+pose les classes sans modulo.</li>
+<li><em>Section 4.</em> Ajout de l’étape 30 : la série simple n’est
+sommable nulle part dans la bande.</li>
+<li><em>Section 7.</em> La v0.3 rangeait « la validité de la preuve
+d’Alpöge » parmi les faits cités. Sont cités : sa publication et sa
+certification, avec leurs dates.</li>
+<li><em>Statuts.</em> Th devient [Lean] ; L devient [Corpus].</li>
+</ol>
+<p><strong>v0.3 (5 décembre 2026).</strong> Section 2 : l’inversion de
+Bays et Hudson (608 981 813 029) compte le premier 2 avec la place 5 ;
+sur les deux places de A seules, elle est à 608 981 813 017, recompté
+par crible. Section 3 : la clôture des cinq places n’est pas la seule à
+garder les zéros ; elle est la seule à poids égal sur les cinq places
+ouvertes ; contre-exemple (1, 1, 2, −6). Reproductibilité : la branche
+<code>etape-40</code> est fusionnée.</p>
+<p><em>Modèle, questions, lectures et règles : Filipe Bastos. Scribe :
+Claude, sous la contradiction de l’auteur. Calculs, formulations et
+audits assistés par IA (ChatGPT, Gemini, DeepSeek, GLM), à sa
+demande.</em></p>
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap footgrid">
+<span class="sceau">Filipe Bastos · ARC</span>
+<p>© 2026 · Architecture de la Cohérence Relationnelle · CC BY 4.0</p>
+<p class="mono">φ(x) = 9 − x · k = 1/2</p>
+</div>
+</footer>
+
+
+
+
+
+<script src="/assets/lang.js?v=5" defer></script>
+</body></html>
