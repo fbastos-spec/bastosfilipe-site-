@@ -1,0 +1,461 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LB0FH513XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB0FH513XB');
+  gtag('config', 'G-7B04RFMF7Z');
+</script>
+<meta name="description" content="Trois calculs à refaire au crayon, avec le 9 et sans lui : la marche, les paires, l’axe. Ils établissent que 0 et 9 sont deux nombres, que le compte des tours change, et où le zéro est cousu sur une courbe. Chaque calcul est compilé en Lean 4.">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>La marche · Dossier · Corpus ARC · Filipe Bastos</title>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://bastosfilipe.com/arc/dossiers/lire/La_marche_v0_8/"><link href="/assets/css2-4869c7ae422d.css" media="all" rel="stylesheet"><link href="/assets/style-2caf4e3e0608.css" media="all" rel="stylesheet"><link href="/assets/corpus-integration.css" rel="stylesheet"><link href="/assets/site-unified.css?v=6" rel="stylesheet">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Filipe Bastos · Corpus ARC"><meta property="og:locale" content="fr_CA"><meta property="og:title" content="La marche"><meta property="og:description" content="Trois calculs à refaire au crayon, avec le 9 et sans lui : la marche, les paires, l’axe. Ils établissent que 0 et 9 sont deux nombres, que le compte des tours change, et où le zéro est cousu sur une courbe. Chaque calcul est compilé en Lean 4."><meta property="og:url" content="https://bastosfilipe.com/arc/dossiers/lire/La_marche_v0_8/"><meta property="og:image" content="https://bastosfilipe.com/assets/og-arc.png"><meta name="twitter:card" content="summary_large_image">
+<style>.d-page pre{overflow-x:auto;max-width:100%;font-size:.78rem}.d-page table{display:block;overflow-x:auto;max-width:100%}.d-page{max-width:780px}.d-page h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0 6px}.d-sub{font-style:italic;font-size:1.1rem;color:rgb(58,65,75);margin:0 0 18px}.d-note{font-size:.9rem;border-left:3px solid var(--or);padding:8px 14px;background:rgba(160,120,40,.06);margin:0 0 26px}.d-page h2{font-size:1.3rem;margin:30px 0 10px}.d-page p{line-height:1.65;margin:0 0 13px}.d-page table{border-collapse:collapse;margin:12px 0;font-size:.92rem;width:100%}.d-page th,.d-page td{border:1px solid rgba(0,0,0,.25);padding:4px 8px;vertical-align:top;text-align:left}.d-page blockquote{margin:10px 0 14px 12px;padding-left:12px;border-left:2px solid rgba(0,0,0,.3);font-style:italic}.d-page code{font-size:.88em}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "La marche", "description": "Trois calculs à refaire au crayon, avec le 9 et sans lui : la marche, les paires, l’axe. Ils établissent que 0 et 9 sont deux nombres, que le compte des tours change, et où le zéro est cousu sur une courbe. Chaque calcul est compilé en Lean 4.", "author": {"@type": "Person", "name": "Filipe Bastos"}, "inLanguage": "fr", "datePublished": "2026-12-06", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://bastosfilipe.com/arc/dossiers/lire/La_marche_v0_8/"}</script>
+</head>
+<body class="page">
+<a class="screen-reader-text" href="#content">Aller au contenu</a>
+<header class="top">
+<nav aria-label="Navigation principale" class="nav">
+<a class="brand" href="/">Filipe Bastos</a>
+<ul class="" id="menu-main-fr"><li><a href="/">Accueil</a></li><li><a href="/bibliotheque-des-documents/">Bibliothèque<span class="m-hide"> des documents</span></a></li><li><a href="/bio/">Bio</a></li><li><a href="/arc/">Corpus ARC</a></li><li><a href="/contradictions/">Contradictions</a></li></ul> <a class="search-link" href="/rechercher/" aria-label="Rechercher" title="Rechercher" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin-right:6px;color:inherit;border:1px solid currentColor;border-radius:3px;opacity:.75;vertical-align:middle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a><details class="lang"><summary aria-label="Langue">FR</summary><div class="lang-menu"><a data-l="fr" href="/" lang="fr">Français</a><a data-l="en" href="/en/" lang="en">English</a><a data-l="pt" href="/pt/" lang="pt">Português</a><span>Traduction automatique</span><a data-tl="es" href="#" lang="es">Español</a><a data-tl="it" href="#" lang="it">Italiano</a><a data-tl="de" href="#" lang="de">Deutsch</a><a data-tl="zh-CN" href="#" lang="zh">中文</a></div></details></nav>
+</header>
+<main id="content" data-pagefind-meta="title:La marche · Dossier">
+<div class="wrap page-shell d-page">
+<p style="font-size:.85rem;margin:0 0 6px"><a href="/bibliotheque-des-documents/">Bibliothèque des documents</a> / Dossier</p>
+<h1 class="entry-title">La marche</h1>
+<p class="d-sub">Trois calculs à refaire avant de lire, avec le 9 et sans lui</p>
+<p class="d-note">Version texte du dossier, pour la lecture en ligne, la recherche et les moteurs de réponse. Le PDF fait foi : <a href="/arc/dossiers/La_marche_v0_8.pdf">télécharger le PDF</a>. Fichiers Lean : <a href="/arc/dossiers/La_marche_Lean.zip">La_marche_Lean.zip</a> (cinq fichiers ; quatre se vérifient avec Lean seul). Version 0.8, 6 décembre 2026. Filipe Bastos · Corpus ARC · CC BY 4.0.</p>
+<p>Cette page ne demande aucune connaissance et n’emploie aucun mot
+nouveau. Elle demande un crayon. Chaque calcul se refait en une minute,
+et chacun est aussi compilé en Lean 4 (dernière section). On ne te
+demande pas d’être d’accord. On te demande de compter.</p>
+<h2 id="la-marche">1. La marche</h2>
+<p>Compte de 1 en 1, en partant de 1, et note où tu es dans un tour de
+neuf.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Le nombre</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+<th>9</th>
+<th>10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Avec le 9</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+<td>8</td>
+<td><strong>9</strong></td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sans le 9</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+<td>8</td>
+<td><strong>0</strong></td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>La seule case qui change est la neuvième. Avec le 9, le tour se ferme
+sur sa neuvième marche, puis repart en 1, un étage plus haut. Sans le 9,
+dans leur écriture, la neuvième marche s’écrit 0.</p>
+<p>Regarde maintenant ce 0. En comptant depuis 1, on n’arrive jamais à 0
+: aucun pas n’y mène. Le 0 est le nombre de celui qui n’est pas parti.
+Si tu le retires de la deuxième ligne, parce qu’il n’est pas un pas, il
+reste 1, 2, 3, 4, 5, 6, 7, 8 : huit marches, et après la huitième, rien.
+Ce n’est pas un anneau. C’est un arc ouvert, dont on a collé les deux
+bouts avec un rien.</p>
+<h2 id="les-paires">2. Les paires</h2>
+<p>Additionne chaque nombre avec celui qui lui fait face : 1 et 8, 2 et
+7, 3 et 6, 4 et 5.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">La paire</th>
+<th>1 + 8</th>
+<th>2 + 7</th>
+<th>3 + 6</th>
+<th>4 + 5</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Avec le 9</td>
+<td>9</td>
+<td>9</td>
+<td>9</td>
+<td>9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sans le 9</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>Avec le 9, chaque paire se ferme sur quelque chose : le tour
+accompli. Sans le 9, chaque paire s’annule. Un nombre et son vis-à-vis
+ne font plus un tour, ils ne font plus rien.</p>
+<h2 id="laxe">3. L’axe</h2>
+<p>Multiplie entre eux les nombres 3 et 6.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Le produit</th>
+<th>3 × 3</th>
+<th>3 × 6</th>
+<th>6 × 6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Le nombre</td>
+<td>9</td>
+<td>18</td>
+<td>36</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Avec le 9</td>
+<td>9</td>
+<td>9</td>
+<td>9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sans le 9</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>Avec le 9, ces produits se ferment tous sur le 9. Sans le 9, deux
+nombres qui existent, multipliés l’un par l’autre, donnent rien. Et plus
+généralement : 9 fois n’importe quel nombre garde la place 9 ; dans leur
+écriture, c’est 0 fois n’importe quel nombre, qui donne 0. La règle «
+zéro fois un nombre égale zéro » devient ici une opération courante, au
+milieu des nombres.</p>
+<h2 id="ce-que-ces-trois-calculs-établissent">4. Ce que ces trois
+calculs établissent</h2>
+<ul>
+<li><strong>0 et 9 sont deux nombres.</strong> L’un n’est jamais parti,
+l’autre a fait le tour. Écrire l’un pour l’autre n’est pas un changement
+de nom : c’est les déclarer identiques.</li>
+<li><strong>Le compte des tours change.</strong> Avec le 9, 18 = 9 × 1 +
+9 : un tour, et la clôture. Sans lui, 18 = 9 × 2 + 0 : deux tours, et
+rien. La clôture est sortie du tour, comptée comme un tour de plus, et
+un vide est posé à sa place.</li>
+<li><strong>Sans le 9, il n’y a pas d’anneau.</strong> Il y a huit
+marches et un raccord.</li>
+</ul>
+<p>Ce geste a un nom et une date : la congruence, écrite 9 ≡ 0, dans les
+<em>Disquisitiones Arithmeticae</em> de Gauss, 1801. On l’appelle le
+modulo.</p>
+<p>Les théorèmes écrits avec lui restent vrais de ce qu’ils disent. Mais
+le geste a ouvert une faille, et elle ne cesse de s’élargir. Plus le
+nombre est grand, plus la part jetée est grande : pour les nombres
+jusqu’à mille, garder la seule place dans le tour jette 68,19 % de ce
+qui désigne le nombre ; jusqu’à un million, 84,10 % ; jusqu’à un
+milliard, 89,40 % ; jusqu’à mille milliards, 92,05 %. Et dans un calcul
+répété, chaque tour jeté se compose avec le suivant : l’écart double à
+chaque pas (section 7, deuxième réponse).</p>
+<h2 id="la-même-propriété-deux-usages">5. La même propriété, deux
+usages</h2>
+<p>On est fier de ce geste, et on a raison de l’être, à un endroit
+précis : la sécurité. Chaque paiement, chaque signature, chaque chaîne
+de blocs repose sur lui. On en vante l’effet en toutes lettres : ce
+qu’il jette, personne ne le retrouve sans la clé.</p>
+<p>Voici cet effet sur un exemple complet. Dans le chiffrement RSA avec
+3233 = 61 × 53 et la clé 17, le message 65 devient 2790, parce que 65¹⁷
+= 3233 × T + 2790. Le tour jeté T a 28 chiffres. Avec T, on retrouve 65
+d’un seul calcul. Sans T, il faut la clé secrète, 2753, et un détour de
+9 483 chiffres. Toute la sécurité tient dans ce tour jeté. Et encore, la
+serrure est le cas doux : sur ses 3233 messages, elle ne confond rien,
+elle cache seulement le retour. Sur l’ensemble des nombres, ou dans un
+calcul répété, le même geste fait pire : il pose plusieurs départs sur
+la même place, et aucune clé ne les sépare plus.</p>
+<p>Or une opération ne sait pas à quoi elle sert. La propriété qui rend
+le retour impossible dans un chiffrement ne disparaît pas quand le même
+geste est écrit dans une formule de mathématique ou de physique. Là où
+l’on veut cacher, il cache : c’est son usage légitime. Là où l’on veut
+comprendre, il cache aussi, et personne n’a gardé la clé, parce que
+personne ne savait qu’il chiffrait.</p>
+<p>« Et de cet écart est né un monde imaginaire. » (l’auteur, 6 décembre
+2026)</p>
+<p>Ce n’est pas un accident de l’histoire, c’est une conséquence. Le
+geste bloque deux choses : le rang, c’est-à-dire le compte des tours, et
+le chemin du retour. Or ce qu’on mesure dépend du rang. Celui qui a
+écrit sans le rang, et qui ne peut pas revenir en arrière, voit un effet
+dont la cause n’est plus dans son écriture. Pour l’expliquer, il ne lui
+reste qu’une voie : inventer. « Si le modulo bloque le rang et le
+retour, pour l’expliquer il faut inventer. » (l’auteur)</p>
+<p>Quand les comptes n’ont plus tombé juste, on n’a pas soupçonné
+l’écriture. On a soupçonné le monde. Vu de l’intérieur, ce qui a été
+inventé ne ressemble pas à une invention. Cela ressemble à une
+découverte : une propriété de la nature, quantique ou statistique, un
+hasard qu’il faudrait contrôler, borner, limiter et comprendre. On bâtit
+alors des théories entières pour encadrer ce hasard, sans voir qu’il a
+une adresse : c’est ce que l’outil a retiré.</p>
+<p>Ce qui suit sort de l’arithmétique. Ce sont des faits d’archive, que
+personne ne conteste, et un compte refait sur des mesures publiques.</p>
+<ul>
+<li><strong>Lorenz, 1961.</strong> Il relance un calcul de météo en
+retapant 0,506 au lieu de 0,506127 : l’imprimante sortait trois
+décimales, la machine en gardait six. Les deux calculs se séparent. On
+en a fait une propriété de la nature, l’effet papillon. C’était une
+décimale coupée.</li>
+<li><strong>Boeing 787, 2015.</strong> Un compteur interne compte les
+centièmes de seconde sur 31 chiffres binaires. Après 248,55 jours sous
+tension, il revient au départ, et l’avion peut perdre toute son
+alimentation électrique, « quelle que soit la phase de vol » (FAA,
+directive AD 2015-09-07). C’est le tour jeté. Le remède officiel :
+redémarrer avant 248 jours.</li>
+<li><strong>Hubble, 1929.</strong> L’univers mesuré a deux milliards
+d’années : il est plus jeune que la Terre. La contradiction reste
+ouverte vingt ans. En 1952, Baade montre qu’un seul mot, « céphéide »,
+désignait deux sortes d’étoiles. On les sépare, et l’âge double.</li>
+<li><strong>175 galaxies, 2016.</strong> Sur le catalogue public SPARC,
+les mêmes mesures donnent une part de « matière noire » de 59 % à 88 %
+au bord des galaxies, selon des choix posés avant la mesure et qui ne
+sont pas des mesures : un rapport de masse, une distance, un gaz compté
+ou non (<em>Le sous-sol de la matière noire</em>, compte refait le 6
+décembre 2026).</li>
+</ul>
+<p>Trois gestes différents : couper une décimale, jeter un tour, mettre
+un seul mot sur deux choses. Un même résultat : l’erreur de l’outil est
+attribuée au monde, jusqu’à ce que quelqu’un rende ce qui avait été
+retiré. Le Registre des erreurs du corpus en recense 162, chacune en six
+lignes : qui l’a posée et quand, son coût, ce que le corpus met à la
+place, son statut et son adresse (Volume 3).</p>
+<h2 id="où-le-zéro-est-cousu-une-courbe">6. Où le zéro est cousu : une
+courbe</h2>
+<p>Prends la courbe y² = x³ − 36x, celle du triangle 3-4-5, et compte
+ses solutions quand x et y sont lus sur un tour de p marches.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 42%" />
+<col style="width: 28%" />
+<col style="width: 28%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Le premier p</th>
+<th>Solutions de l’équation</th>
+<th>Le compte N qu’ils lui attachent</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">5</td>
+<td>7</td>
+<td>8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">7</td>
+<td>7</td>
+<td>8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">11</td>
+<td>11</td>
+<td>12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">13</td>
+<td>19</td>
+<td>20</td>
+</tr>
+</tbody>
+</table>
+<p>Il y a toujours un point de plus que l’équation n’en donne. Ce point
+n’est pas sur la courbe : on l’appelle le point à l’infini, et c’est le
+zéro de leur addition des points. Sans lui, l’addition ne se ferme pas,
+car un point et son inverse, additionnés, ne tombent sur aucune solution
+de l’équation. On décrète donc que la paire vaut ce point ajouté.</p>
+<p>C’est le tableau de la section 2, sur un autre objet : la paire
+devrait se fermer sur la clôture, elle tombe sur un zéro posé dehors.
+Dans la formule reçue N = p + 1 − a, le « + 1 » est ce point. Et dans la
+bibliothèque Mathlib, un point de la courbe est défini par deux cas : «
+zéro », ou une solution de l’équation.</p>
+<h2 id="quatre-réponses-données-davance">7. Quatre réponses, données
+d’avance</h2>
+<p><strong>« C’est un effet de la base dix. »</strong> Prends 2026. Il
+s’écrit 11111101010 en base deux, 3752 en base huit, 7EA en base seize,
+et (33, 46) en base soixante. Divise-le par 9 dans l’écriture que tu
+veux : tu trouves 225 tours et la place 1. La place dans le tour est le
+résultat d’une division. Elle appartient au nombre, pas à son écriture.
+Dans le fichier Lean, sa définition ne contient aucun chiffre et vaut
+pour un tour de n’importe quelle longueur. Et pourquoi neuf ? Parce que
+8 et 9, c’est-à-dire 2 × 2 × 2 et 3 × 3, sont les seules puissances qui
+se suivent parmi tous les nombres (Catalan, 1844 ; Mihăilescu, 2002). La
+base dix vient du 9, non l’inverse.</p>
+<p><strong>« On sait bien que le modulo oublie le quotient. »</strong>
+Alors fais ceci. Pars de 1/5, et de 1/5 + 1/256. Double chacun huit
+fois, en ne gardant chaque fois que ce qui vient après la virgule. Au
+huitième pas, les deux nombres sont devenus le même, 1/5. Leurs tours
+jetés valent 51 et 52 : à chaque pas, on double ce qui est déjà sorti et
+on ajoute le tour du pas (les tours sortis sont 0, 0, 1, 1, 0, 0, 1, 1
+pour l’un et 0, 0, 1, 1, 0, 1, 0, 0 pour l’autre). Avec les tours,
+chaque départ se retrouve exactement ; sans eux, les deux sont confondus
+pour toujours. Savoir que l’outil oublie est une chose. Mesurer ce que
+l’oubli fabrique en est une autre.</p>
+<p><strong>« Renommer 0 en 9 ne change pas l’anneau. »</strong> Cela ne
+change rien à ce qui reste une fois les tours retirés. Mais avant de les
+retirer, 0 et 9 sont deux nombres (section 4), le compte des tours n’est
+pas le même, et la règle du produit non plus (section 3). Ce qui est
+appelé « le même anneau » est ce qui reste après le geste.</p>
+<p><strong>« Le point à l’infini est une vraie solution, en coordonnées
+projectives. »</strong> Regarde comment on l’obtient. On ajoute une
+troisième coordonnée, Z, et on écrit x = X / Z et y = Y / Z. L’équation
+devient Y² Z = X³ − 36 X Z². Le point ajouté est le seul où Z vaut 0 :
+c’est (0, 1, 0). Pour le lire dans le plan, il faudrait diviser par 0.
+Le zéro n’a donc pas disparu. Il est passé dans la coordonnée, et c’est
+encore lui qui ferme. Leur propre théorème va plus loin (Bosma et
+Lenstra, 1995) : aucune formule unique n’additionne toutes les paires de
+points d’une telle courbe sans tomber, quelque part, sur une division
+par zéro. Il en faut au moins deux. Une seule loi ne ferme jamais la
+courbe.</p>
+<h2 id="les-mêmes-calculs-compilés">8. Les mêmes calculs, compilés</h2>
+<p>Dépôt <code>fbastos-spec/bastos-arc-chantiers</code>. Lean 4.32.0.
+Les deux premiers fichiers n’importent rien : ils se vérifient avec Lean
+seul, en quelques secondes.</p>
+<table>
+<colgroup>
+<col style="width: 37%" />
+<col style="width: 22%" />
+<col style="width: 39%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Ce qui est dit</th>
+<th style="text-align: left;">Fichier</th>
+<th style="text-align: left;">Déclaration</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">La place dans le tour, sans aucune
+base</td>
+<td style="text-align: left;"><code>Adresse.lean</code></td>
+<td style="text-align: left;"><code>helix</code>,
+<code>helix_unique</code>, <code>year_2026</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">La marche de 1 à 10, lue des deux
+façons</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>the_walk</code>,
+<code>after_eight</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Le 0 n’est pas un pas</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>zero_is_not_a_step</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Les paires : 9, et chez eux 0</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>the_pairs</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">L’axe : 9, et chez eux 0</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>the_axis</code>,
+<code>the_closure_absorbs</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0 et 9, deux nombres écrits pareil</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td
+style="text-align: left;"><code>zero_and_nine_are_two_numbers</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Le compte des tours change</td>
+<td style="text-align: left;"><code>LeurModulo.lean</code></td>
+<td style="text-align: left;"><code>the_closure_is_moved</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">La serrure : le tour jeté a 28
+chiffres</td>
+<td style="text-align: left;"><code>BirchStep22.lean</code></td>
+<td
+style="text-align: left;"><code>the_lock_is_the_thrown_turn</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Avec le tour, le retour est unique</td>
+<td style="text-align: left;"><code>BirchStep22.lean</code></td>
+<td
+style="text-align: left;"><code>with_the_turn_the_return_is_one</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">7, 7, 11 et 19 solutions</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>solutions_on_the_circles</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Leur zéro n’est solution de rien</td>
+<td style="text-align: left;"><code>BirchStep23.lean</code></td>
+<td
+style="text-align: left;"><code>their_zero_solves_nothing</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">La paire tombe hors de la courbe</td>
+<td style="text-align: left;"><code>BirchStep23.lean</code></td>
+<td
+style="text-align: left;"><code>the_pair_of_a_solution_leaves_the_curve</code></td>
+</tr>
+</tbody>
+</table>
+<p>Un énoncé compilé dit exactement ce que dit sa ligne. Si une phrase
+de cette page et sa ligne diffèrent, c’est la ligne qui fait foi. Si un
+calcul de cette page est faux, cite la case : c’est la critique la plus
+utile.</p>
+<p><em>Modèle, questions, lectures et règles : Filipe Bastos. Scribe :
+Claude, sous la contradiction de l’auteur. Calculs, formulations et
+audits assistés par IA (ChatGPT, Gemini, DeepSeek, GLM), à sa
+demande.</em></p>
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap footgrid">
+<span class="sceau">Filipe Bastos · ARC</span>
+<p>© 2026 · Architecture de la Cohérence Relationnelle · CC BY 4.0</p>
+<p class="mono">φ(x) = 9 − x · k = 1/2</p>
+</div>
+</footer>
+
+
+
+
+
+<script src="/assets/lang.js?v=5" defer></script>
+</body></html>
