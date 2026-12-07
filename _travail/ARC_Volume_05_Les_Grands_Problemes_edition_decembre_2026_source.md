@@ -94,6 +94,18 @@ L'exemple : deux enfants se donnent la main. On peut compter deux enfants. Mais 
 
 Ce que cela change pour ce volume tient en une phrase de l'auteur : « *On essaie de faire des mathématiques réelles avec une physique réelle, mais avec des outils comptables. On empile au lieu de suivre la chaîne.* » (7 décembre 2026). Les quatre questions qui suivent sont posées avec des outils qui empilent : une somme sans fermeture, des tours jetés, un champ fait de points. La règle de méthode de la section 0.0 en est la suite : rien ne se prouve par empilement ; tout se prouve par la contrainte de structure.
 
+**La boucle (ajout du 7 décembre 2026).** Pour empiler deux choses, il faut d'abord qu'elles soient interchangeables. Or le sens est ce qui n'est pas interchangeable, et l'outil commence par l'exiger. De là une boucle en trois temps, que l'on retrouve dans les quatre questions \[Corpus\] :
+
+1. on jette l'identité au nom du compte ;
+2. on demande au compte de la rendre ;
+3. le compte rend autre chose, et on lui donne un nom.
+
+« *On a jeté l'identité au nom du compte. Et ensuite on essaie, par le compte, de se trouver l'identité.* » (l'auteur, 7 décembre 2026)
+
+Ce que le compte rend, c'est la colonne de droite du tableau des trois marques, plus bas : les zéros d'une fonction sans somme, un zéro au centre, une bande vide, l'explosion d'un champ. Navier-Stokes est le cas le plus nu : la question nomme une identité, le fluide ; on la remplace par un champ où tous les points se valent ; on résout sur le champ, et l'on rend le verdict au nom du fluide.
+
+« *On a créé une nouvelle identité par le compte en cherchant les identités.* » (l'auteur, 7 décembre 2026)
+
 *Source : pièce* Les outils comptables *(v0.1, 7 décembre 2026, à paraître), qui s'appuie sur le Volume 1, É 1.1, et sur le Registre des erreurs, R.4 à R.7.*
 
 ## Une preuve
