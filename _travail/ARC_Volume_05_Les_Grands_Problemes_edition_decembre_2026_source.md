@@ -46,7 +46,7 @@ La quatrième, Navier-Stokes, se ferme autrement, parce que sa demande nomme le 
 
 La première édition, parue en octobre 2026 et complétée jusqu'en décembre, réunissait ce que j'avais écrit depuis mars, avec ses retraits et ses erratums. Elle reste en ligne, datée, telle quelle. Je ne l'efface pas : elle montre le chemin, et les chutes du chemin.
 
-Celle-ci est bâtie sur les mémoires de décembre. Elle s'ouvre sur quatre définitions, puis sur ce que veut dire résoudre une question, et donne ensuite les quatre lectures dans leur état du 7 décembre 2026. Chacune est vérifiée, pour ce qui se compte, par des énoncés compilés en Lean 4, dans un dépôt public que chacun peut recompiler. Chacune dit aussi ce qu'elle n'énonce pas.
+Celle-ci est bâtie sur les mémoires de décembre. Elle s'ouvre sur cinq définitions, puis sur ce que veut dire résoudre une question, et donne ensuite les quatre lectures dans leur état du 7 décembre 2026. Chacune est vérifiée, pour ce qui se compte, par des énoncés compilés en Lean 4, dans un dépôt public que chacun peut recompiler. Chacune dit aussi ce qu'elle n'énonce pas.
 
 Tout ici doit pouvoir s'expliquer à un enfant. Rien dans la science ne peut pas s'expliquer à un enfant ; on a complexifié la simplicité. Si un passage de ce volume résiste à cela, c'est le passage qui est à refaire, pas l'enfant.
 
@@ -68,9 +68,33 @@ Ce corpus n'est pas à moi, et je n'ai rien inventé. On n'est pas des preneurs 
 
 **Les corrections.** L'historique de chaque mémoire reste dans le mémoire. Rien n'y est effacé ; les ajouts sont datés.
 
-# Quatre définitions
+# Cinq définitions
 
-Quatre mots portent tout le volume. Ils sont définis ici une fois, lentement, avec un exemple qu'un enfant peut refaire.
+Cinq mots portent tout le volume. Ils sont définis ici une fois, lentement, avec un exemple qu'un enfant peut refaire. Le premier, l'addition, porte les quatre autres ; il a été ajouté le 7 décembre 2026, après la première mise en ligne de cette édition.
+
+## L'addition
+
+« *1 + 1 = 2 × 1, mais jamais 2.* » (l'auteur, 7 décembre 2026)
+
+C'est la première ligne de toute l'arithmétique reçue, et c'est par elle que ce volume commence. Poser un trait, puis un trait, et dire « deux », c'est faire deux gestes à la fois : fondre ce qui était le même trait à deux places, et ne pas compter ce qui les relie \[Corpus\]. Une fois la relation jetée à la première ligne, il ne reste que des unités à empiler et à balancer : un livre de comptes. Le livre est exact sur ce qu'il compte. Il ne sait pas suivre une chaîne.
+
+La même rencontre de 1 et 1 a trois sorties, et chacune perd un étage :
+
+- 1 ⊕ 1 = 3 : les deux gardés, leur relation comptée (*La Genèse*, §1) \[Corpus\] ;
+- 1 + 1 = 2 : les deux fondus, la relation non comptée (Peano, 1889) \[F\] ;
+- 1 + 1 ≡ 0 : les deux annulés, dans l'outil de Gauss réglé sur 2 (1801) \[F\].
+
+Leur propre texte garde la trace de ce qui manque \[F\]. Chez Peano (*Arithmetices principia*, 1889), 1 + 1 = 2 ne se démontre pas : il se pose, c'est la définition du 2. Chez Whitehead et Russell (*Principia Mathematica*), il se démontre, mais au bout de plusieurs centaines de pages : la proposition \*54.43 au tome I (1910), puis \*110.643 au tome II (1912, page 86), avec ce mot des auteurs, que la proposition est « occasionally useful ». Et l'énoncé exige que les deux classes n'aient rien en commun. Il faut donc poser une relation entre les deux 1 pour obtenir 2. Le tiers est dans l'hypothèse ; il n'est plus dans le résultat.
+
+« *Pour qu'il y ait réelle addition, fusion, il faut toujours un troisième tiers. Sinon la chaîne ne tient pas debout.* » (l'auteur, 7 décembre 2026)
+
+La matière, elle, n'empile pas \[F\]. Un proton pèse 1,007276 u, un neutron 1,008665 u ; la pile fait 2,015941 u. Le deutéron, qui est ce proton et ce neutron liés, pèse 2,013553 u. L'écart, 0,002388 u, n'est pas perdu : quand ils se lient, un photon de 2,22 MeV sort. Deux entrent ; la paire liée et un troisième terme sortent. Ce compte ne donne pas le nombre 3. Il établit que, dans la nature mesurée, deux termes liés ne pèsent jamais leur pile, et que la relation est un terme qui se pèse.
+
+L'exemple : deux enfants se donnent la main. On peut compter deux enfants. Mais il y a trois choses à voir : un enfant, un enfant, et la main donnée. Si l'on ne compte que deux, on a les enfants et on a perdu la ronde.
+
+Ce que cela change pour ce volume tient en une phrase de l'auteur : « *On essaie de faire des mathématiques réelles avec une physique réelle, mais avec des outils comptables. On empile au lieu de suivre la chaîne.* » (7 décembre 2026). Les quatre questions qui suivent sont posées avec des outils qui empilent : une somme sans fermeture, des tours jetés, un champ fait de points. La règle de méthode de la section 0.0 en est la suite : rien ne se prouve par empilement ; tout se prouve par la contrainte de structure.
+
+*Source : pièce* Les outils comptables *(v0.1, 7 décembre 2026, à paraître), qui s'appuie sur le Volume 1, É 1.1, et sur le Registre des erreurs, R.4 à R.7.*
 
 ## Une preuve
 
