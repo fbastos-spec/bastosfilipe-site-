@@ -73,6 +73,11 @@ d1 = sum(1 for n in range(7, N + 1) if n % 6 == 1 and not crible[n])
 d5 = sum(1 for n in range(5, N + 1) if n % 6 == 5 and not crible[n])
 ok("balance des rails à 10^6 : générateurs 39 265 / 39 231", (p5, p1) == (39265, 39231))
 ok("balance des rails à 10^6 : delfines 127 435 / 127 401, écart rendu", (d1, d5) == (127435, 127401) and p5 - p1 == d1 - d5)
+L = 999996
+t1 = sum(1 for n in range(1, L + 1) if n % 6 == 1); t5 = sum(1 for n in range(1, L + 1) if n % 6 == 5)
+d1f = sum(1 for n in range(7, L + 1) if n % 6 == 1 and not crible[n]); d5f = sum(1 for n in range(5, L + 1) if n % 6 == 5 and not crible[n])
+ok("au tour fermé 999 996 : 166 666 places par rail, delfines 127 434 / 127 401, écart 33 + le 1 = 34", (t1, t5, d1f, d5f) == (166666, 166666, 127434, 127401) and p5 - p1 == (d1f - d5f) + 1)
+ok("999 997 = 757 x 1 321, delfine du rail du 1", 999997 == 757 * 1321 and 999997 % 6 == 1)
 ok("le joint (6m-1)(6m+1) = 36m^2 - 1, d'adresse 8, jusqu'à m = 10^5",
    all((6*m-1)*(6*m+1) == 36*m*m - 1 and tours_adresse(36*m*m - 1)[1] == 8 for m in range(1, 100001)))
 ok("35 = 5 x 7 = 6 x 6 - 1", 35 == 5*7 == 6*6 - 1)
@@ -202,8 +207,12 @@ for _ in range(200):
     w = [sum(Bell2[i][j] * v[j] for j in range(4)) for i in range(4)]; nv = math.sqrt(sum(t*t for t in w)); v = [t / nv for t in w]
 ok("identité de Landau : la plus grande valeur propre du carré vaut 8 = 2^2 + 2^2, racine 2 racine 2", abs(nv - 8) < 1e-9 and abs(math.sqrt(8) - 2*math.sqrt(2)) < 1e-12)
 ok("gravité : vitesse d'échappement / vitesse d'orbite = racine 2", abs(math.sqrt(2*1) / math.sqrt(1) - math.sqrt(2)) < 1e-12)
-kep = [round(Tp*Tp / a**3, 4) for Tp, a in ((1, 1), (1.8808, 1.5237), (11.862, 5.2026), (29.4571, 9.5549))]
-ok("Kepler : T^2 / a^3 = 1,0000 ; 1,0000 ; 0,9992 ; 0,9947 (Terre, Mars, Jupiter, Saturne)", kep == [1.0, 1.0, 0.9992, 0.9947])
+# éléments moyens J2000 (Standish, JPL) : demi-grand axe a (UA) et longitude moyenne par siècle (degrés)
+kep = []
+for a_, L_ in ((1.00000261, 35999.37245), (1.52371034, 19140.30268), (5.20288700, 3034.74612), (9.53667594, 1222.49362)):
+    Tp = 36000 / L_
+    kep.append(round(Tp * Tp / a_**3, 4))
+ok("Kepler : T^2 / a^3 = 1,0000 ; 1,0000 ; 0,9991 ; 0,9998 (Terre, Mars, Jupiter, Saturne)", kep == [1.0, 1.0, 0.9991, 0.9998])
 
 print("12. Ajouts de la version 0.5")
 import datetime
@@ -256,4 +265,13 @@ while n27 != 1:
 ok("Collatz : le chemin de 27 compte 41 montées et 70 descentes, sommet 9 232", (up, down, haut) == (41, 70, 9232))
 ok("les deux briques sont étrangères : pgcd(9, 2^k) = 1", all(math.gcd(9, 2**k) == 1 for k in range(1, 64)))
 
+print("13. Ajouts de la version 0.7")
+ok("radium E : la face non lue vaut en moyenne 1,16 - 0,344 = 0,816 MeV", round(1.16 - 0.344, 3) == 0.816)
+def cercles_point_interne(c1, r1, c2, r2):
+    d = abs(c2 - c1); x = c1 + (c2 - c1) * r1 / (r1 + r2)
+    return abs(x - c1) > r1 and abs(x - c2) > r2
+ok("deux cercles séparés : le point de Monge intérieur n'est dans aucun des deux", all(cercles_point_interne(0, r1, d, r2) for r1 in (1, 2, 3) for r2 in (1, 2, 5) for d in (r1 + r2 + 0.5, r1 + r2 + 4)))
+ok("deux cercles qui se coupent : le même point est dans les deux", not cercles_point_interne(0, 2, 2, 2))
+import itertools
+ok("table jointe 1/4 (1 - AB cos t) : marges 1/2, même table dans les deux ordres", all(abs(sum(0.25*(1 - A*B*math.cos(t)) for B in (1, -1)) - 0.5) < 1e-12 for A in (1, -1) for t in (0.3, 1.1, 2.0)))
 print(f"\n{n_ok} contrôles, aucun échec.")
