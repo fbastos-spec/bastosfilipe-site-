@@ -149,7 +149,7 @@ ok("V33 cinq nouveaux : jonction 85 085, axe 7801/17017, distance 5,028 de chaqu
 ok("V34 rangs des extremes sur le tour entier : 1 et 33 sur 35 ; 18 et 366 sur 385 ; 1 838 et 3 166 sur 5 005 ; 666 031 et 950 583 sur 1 616 615",
    [sorted((t[5],t[6])) for t in T.values()]==[[1,33],[18,366],[1838,3166],[666031,950583]])
 
-# etage de sept nouveaux (version 0.5) : compte vectoriel
+# etage de sept nouveaux (version 0.5) : compte par composantes
 import numpy as _np
 _G=[5,7,11,13,17,19,23]; _M=prod(_G); _R=prod(g_-1 for g_ in _G)
 _k=_np.arange(1,_M+1,dtype=_np.int64); _a=_np.zeros(_M,dtype=bool); _b=_np.zeros(_M,dtype=bool)
