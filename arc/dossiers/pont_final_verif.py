@@ -1,4 +1,4 @@
-"""Le Pont final, v0.3 : vérification des comptes cités.
+"""Le Pont final, v0.5 : vérification des comptes cités.
 Python 3, bibliothèque standard seule. Chaque contrôle affiche OK ou ECHEC."""
 from fractions import Fraction as F
 import math, itertools, hashlib, random
@@ -204,5 +204,56 @@ ok("identité de Landau : la plus grande valeur propre du carré vaut 8 = 2^2 + 
 ok("gravité : vitesse d'échappement / vitesse d'orbite = racine 2", abs(math.sqrt(2*1) / math.sqrt(1) - math.sqrt(2)) < 1e-12)
 kep = [round(Tp*Tp / a**3, 4) for Tp, a in ((1, 1), (1.8808, 1.5237), (11.862, 5.2026), (29.4571, 9.5549))]
 ok("Kepler : T^2 / a^3 = 1,0000 ; 1,0000 ; 0,9992 ; 0,9947 (Terre, Mars, Jupiter, Saturne)", kep == [1.0, 1.0, 0.9992, 0.9947])
+
+print("12. Ajouts de la version 0.5")
+import datetime
+def sans_zero(n):
+    d = []
+    while n > 0:
+        t = (n - 1) // 9; d.append(n - 9 * t); n = t
+    return d[::-1]
+ok("2026 s'écrit 2 6 9 1 sans zéro : 2 x 729 + 6 x 81 + 9 x 9 + 1", sans_zero(2026) == [2, 6, 9, 1] and 2*729 + 6*81 + 9*9 + 1 == 2026)
+def base9(n):
+    d = []
+    while n: d.append(n % 9); n //= 9
+    return d[::-1]
+ok("la base neuf ordinaire écrit 2026 sous la forme 2 7 0 1", base9(2026) == [2, 7, 0, 1])
+ok("écriture sans zéro unique et réversible jusqu'à 10^5", all(sum(c * 9**i for i, c in enumerate(reversed(sans_zero(n)))) == n and 0 not in sans_zero(n) for n in range(1, 100001)))
+ok("à 10^18, le pli jette 94,70 %", round(100 * (1 - math.log2(9) / math.log2(10**18)), 2) == 94.70)
+ok("l'adresse ne dit ni la parité ni la primalité : 10, 19 et 28 ont l'adresse 1", {adr(n) for n in (10, 19, 28)} == {1} and 10 % 2 != 19 % 2 and premier(19) and not premier(28))
+ok("la divisibilité par 3 se lit sur l'adresse jusqu'à 10^5", all((n % 3 == 0) == (adr(n) in (3, 6, 9)) for n in range(1, 100001)))
+ok("Wieferich : 2^(p-1) = 1 + p x q avec q multiple de p pour 1093 et 3511, aucun autre sous 20 000",
+   [p for p in range(3, 20000, 2) if premier(p) and pow(2, p - 1, p * p) == 1] == [1093, 3511])
+ok("Erdős-Straus : 840 = 24 x 35, six classes qui sont les carrés de 1, 11, 13, 17, 19, 23", 840 == 24 * 35 and sorted(k * k % 840 for k in (1, 11, 13, 17, 19, 23)) == [1, 121, 169, 289, 361, 529])
+ok("rotation : 405° = un tour + 45° ; la vis avance de 9/8 de pas et non de 1/8", 405 == 360 + 45 and F(405, 360) == F(9, 8) and F(45, 360) == F(1, 8))
+ok("Therac-25 : une variable d'un octet revient à zéro au 256e passage", 2**8 == 256)
+ok("Boeing 787 : 2^31 centièmes de seconde font 248,55 jours", round(2**31 / 100 / 86400, 2) == 248.55)
+ok("Windows 98 : 2^32 millièmes de seconde font 49,71 jours", round(2**32 / 1000 / 86400, 2) == 49.71)
+ok("disques : 32 768 heures = 2^15", 2**15 == 32768)
+d0 = datetime.date(1980, 1, 6)
+ok("GPS : 1 024 semaines après le 6 janvier 1980, minuit du 21 au 22 août 1999 ; 2 048 semaines, minuit du 6 au 7 avril 2019",
+   d0 + datetime.timedelta(weeks=1024) == datetime.date(1999, 8, 22) and d0 + datetime.timedelta(weeks=2048) == datetime.date(2019, 4, 7))
+ok("an 2038 : 2^31 - 1 secondes après le 1er janvier 1970, le 19 janvier 2038 à 3 h 14 min 7 s",
+   datetime.datetime(1970, 1, 1) + datetime.timedelta(seconds=2**31 - 1) == datetime.datetime(2038, 1, 19, 3, 14, 7))
+ok("Deep Impact : 2^32 dixièmes de seconde après le 1er janvier 2000, le 11 août 2013",
+   (datetime.datetime(2000, 1, 1) + datetime.timedelta(seconds=2**32 / 10)).date() == datetime.date(2013, 8, 11))
+tq, rr = divmod(65**17, 3233)
+ok("chiffrement : 65^17 divisé par 3 233 laisse 2 790, le tour jeté a 28 chiffres, la clé 2 753 rend 65", rr == 2790 and len(str(tq)) == 28 and pow(2790, 2753, 3233) == 65)
+ok("Dhahran : 0,000000095 par dixième de seconde, 0,34 s après cent heures", round(0.000000095 * 10 * 3600 * 100, 2) == 0.34)
+ok("un tiers doublé quinze fois sans pli : 32 768/3", F(1, 3) * 2**15 == F(32768, 3))
+def v2(n):
+    k = 0
+    while n % 2 == 0: n //= 2; k += 1
+    return k
+impairs = range(1, 131072, 2)
+ok("Collatz : 65 536 impairs, 131 072 moitiés, deux par frappe", len(impairs) == 65536 and sum(v2(3*n + 1) for n in impairs) == 131072)
+ok("Collatz : la moitié reçoit une moitié, le quart deux, le huitième trois", [sum(1 for n in impairs if v2(3*n + 1) == k) for k in (1, 2, 3)] == [32768, 16384, 8192])
+n27, up, down, haut = 27, 0, 0, 27
+while n27 != 1:
+    if n27 % 2: n27 = 3 * n27 + 1; up += 1
+    else: n27 //= 2; down += 1
+    haut = max(haut, n27)
+ok("Collatz : le chemin de 27 compte 41 montées et 70 descentes, sommet 9 232", (up, down, haut) == (41, 70, 9232))
+ok("les deux briques sont étrangères : pgcd(9, 2^k) = 1", all(math.gcd(9, 2**k) == 1 for k in range(1, 64)))
 
 print(f"\n{n_ok} contrôles, aucun échec.")
