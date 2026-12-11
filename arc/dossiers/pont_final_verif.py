@@ -1,0 +1,208 @@
+"""Le Pont final, v0.3 : vérification des comptes cités.
+Python 3, bibliothèque standard seule. Chaque contrôle affiche OK ou ECHEC."""
+from fractions import Fraction as F
+import math, itertools, hashlib, random
+
+n_ok = 0
+def ok(nom, cond, detail=""):
+    global n_ok
+    print(("OK    " if cond else "ECHEC ") + nom + (f"  [{detail}]" if detail else ""))
+    assert cond, nom
+    n_ok += 1
+
+def tours_adresse(n):
+    t = (n - 1) // 9
+    return t, n - 9 * t
+
+print("1. Le calendrier des tours")
+ok("2026 = 9 x 225 + 1", tours_adresse(2026) == (225, 1))
+ok("1801 = 9 x 200 + 1", tours_adresse(1801) == (200, 1))
+ok("2026 - 1801 = 225 = 15 x 15", 2026 - 1801 == 225 == 15 * 15)
+ok("18 = 9 x 1 + 9 (le 9 gardé)", tours_adresse(18) == (1, 9))
+ok("écriture unique n = 9 x tours + adresse jusqu'à 10^5",
+   all(9 * tours_adresse(n)[0] + tours_adresse(n)[1] == n and 1 <= tours_adresse(n)[1] <= 9 for n in range(1, 100001)))
+
+print("2. Ce que le pli jette")
+bits_total, bits_adr = math.log2(10**6), math.log2(9)
+ok("pli : part jetée 84,10 %", round(100 * (1 - bits_adr / bits_total), 2) == 84.10, f"{bits_total:.2f} bits, {bits_adr:.2f} bits")
+ok("10, 19, 28 et 1 000 000 ont la même adresse 1 et des tours distincts",
+   {tours_adresse(n)[1] for n in (10, 19, 28, 10**6)} == {1} and len({tours_adresse(n)[0] for n in (10, 19, 28, 10**6)}) == 4)
+ok("écriture sans perte : a et b de même adresse par m s'écrivent a = b + m x t",
+   all((a - b) % m == 0 and a == b + m * ((a - b) // m) for m in (6, 9, 24) for b in range(1, 40) for a in range(b, 400, m)))
+
+print("3. La grille et les quatre familles")
+def premier(n):
+    if n < 2: return False
+    if n % 2 == 0: return n == 2
+    d = 3
+    while d * d <= n:
+        if n % d == 0: return False
+        d += 2
+    return True
+N = 10**6
+crible = bytearray([1]) * (N + 1); crible[0] = crible[1] = 0
+for i in range(2, int(N**0.5) + 1):
+    if crible[i]: crible[i*i::i] = bytearray(len(crible[i*i::i]))
+ok("axe stérile : aucun premier > 3 d'adresse 3, 6 ou 9 jusqu'à 10^6",
+   all(tours_adresse(p)[1] not in (3, 6, 9) for p in range(5, N + 1) if crible[p]))
+g = [n for n in range(5, 5000) if n % 6 in (1, 5)]
+ok("auto-génération : deux voisins de la grille somment sur un axe 6m",
+   all((g[i] + g[i+1]) % 6 == 0 and (g[i]+g[i+1]-1) % 6 == 5 for i in range(len(g) - 1)))
+ok("5 + 7 = 12 désigne (11, 13) ; 23 + 25 = 48 désigne (47, 49)", (5+7-1, 5+7+1) == (11, 13) and (23+25-1, 23+25+1) == (47, 49))
+def famille_delfine(n):
+    a = 1
+    while (6*a - 1)**2 <= n:
+        for e1 in (1, -1):
+            gq = 6*a + e1
+            if n % gq == 0 and n // gq > 1 and (n // gq) % 6 in (1, 5): return True
+        a += 1
+    return False
+ok("les quatre lignées 6ab ± a ± b épuisent les delfines jusqu'à 2 x 10^5",
+   all(famille_delfine(n) == (not premier(n)) for n in range(5, 200001) if n % 6 in (1, 5)))
+T = 1000
+fam = {"rails": 0, "deux": 0, "trois": 0, "axe": 0}
+for n in range(1, 6*T + 1):
+    r = n % 6
+    fam["rails" if r in (1, 5) else "deux" if r in (2, 4) else "trois" if r == 3 else "axe"] += 1
+ok("quatre familles sur T tours : 2T, 2T, T, T", (fam["rails"], fam["deux"], fam["trois"], fam["axe"]) == (2*T, 2*T, T, T))
+ok("rails + famille du 2 + famille du 3 = 5 x axe", fam["rails"] + fam["deux"] + fam["trois"] == 5 * fam["axe"])
+ok("miroir x -> 6 - x autour du centre 3 : {1,5}, {2,4}, {3}", sorted({frozenset({x, 6 - x}) for x in range(1, 6)}, key=min) == [frozenset({1,5}), frozenset({2,4}), frozenset({3})])
+p5 = sum(1 for p in range(5, N + 1) if crible[p] and p % 6 == 5)
+p1 = sum(1 for p in range(5, N + 1) if crible[p] and p % 6 == 1)
+d1 = sum(1 for n in range(7, N + 1) if n % 6 == 1 and not crible[n])
+d5 = sum(1 for n in range(5, N + 1) if n % 6 == 5 and not crible[n])
+ok("balance des rails à 10^6 : générateurs 39 265 / 39 231", (p5, p1) == (39265, 39231))
+ok("balance des rails à 10^6 : delfines 127 435 / 127 401, écart rendu", (d1, d5) == (127435, 127401) and p5 - p1 == d1 - d5)
+ok("le joint (6m-1)(6m+1) = 36m^2 - 1, d'adresse 8, jusqu'à m = 10^5",
+   all((6*m-1)*(6*m+1) == 36*m*m - 1 and tours_adresse(36*m*m - 1)[1] == 8 for m in range(1, 100001)))
+ok("35 = 5 x 7 = 6 x 6 - 1", 35 == 5*7 == 6*6 - 1)
+
+print("4. La table de multiplication lue par ses adresses")
+adr = lambda n: tours_adresse(n)[1]
+ok("tables x a et x (9 - a) miroirs, colonne par colonne", all(adr(a*k) + adr((9-a)*k) in (9, 18) for a in range(1, 9) for k in range(1, 10)))
+ok("12345678 + 87654321 = 99 999 999", 12345678 + 87654321 == 99999999)
+ok("48372615 + 51627384 = 99 999 999", 48372615 + 51627384 == 99999999)
+ok("99 999 999 = 3^2 x 11 x 73 x 101 x 137", 9 * 11 * 73 * 101 * 137 == 99999999)
+
+print("5. Les trois formules du chaos")
+e0 = F(1, 3) - F(3333, 10000)
+ok("formule I : 1/3 - 0,3333 = 1/30 000", e0 == F(1, 30000))
+ok("formule I : écart x 3^100 vers 1,7 x 10^43", abs(float(e0 * 3**100) - 1.7e43) < 0.1e43, f"{float(e0*3**100):.3e}")
+ok("formule I : seuil p / log10 3 = 33,5 pas pour p = 16", round(16 / math.log10(3), 1) == 33.5)
+x, y = F(1, 5), F(1, 5) + F(1, 256)
+for _ in range(8):
+    x, y = 2*x, 2*y
+    x, y = x - int(x), y - int(y)
+X, Y = F(1, 5) * 2**8, (F(1, 5) + F(1, 256)) * 2**8
+ok("formule II : après 8 pliages, même position 1/5", x == y == F(1, 5))
+ok("formule II : tours jetés 51 et 52", (int(X), int(Y)) == (51, 52))
+ok("formule II : sans le pli, l'écart vaut exactement 1", Y - X == 1)
+f2 = lambda z: 2*z - int(2*z)
+ok("formule II : 1/5 et 7/10 ont la même image 2/5", f2(F(1, 5)) == f2(F(7, 10)) == F(2, 5))
+ok("formule III : seuil 52 bits de mantisse, p / log2 2 = 52", 52 / math.log2(2) == 52)
+ok("Lorenz, 1961 : 0,506 coupe 0,506127 de 0,000127", F(506127, 10**6) - F(506, 1000) == F(127, 10**6))
+ok("5 fait 7 pas et 7 fait 5 pas : rencontre à 35", 5 * 7 == 7 * 5 == 35)
+H = lambda q: -sum(v * math.log2(v) for v in q if v > 0)
+ok("regroupement : 3 états sur 1, entropie des cases 0,81 bit", round(H([3/4, 1/4]), 2) == 0.81)
+
+print("6. Le second temps : les noms")
+mn, mp, me = 939.56542052, 938.27208816, 0.51099895
+Q = mn - mp - me
+ok("clôture du neutron Q = 0,782 MeV", round(Q, 3) == 0.782)
+ok("paire de complément x + (Q - x) = Q", all(abs(x_ + (Q - x_) - Q) < 1e-12 for x_ in (0.1, 0.3, 0.7)))
+ok("positronium : spins opposés 1/2 - 1/2 = 0, deux dépôts de 511 keV ; parallèles 1/2 + 1/2 = 1",
+   F(1, 2) - F(1, 2) == 0 and F(1, 2) + F(1, 2) == 1 and 2 * 511 == 1022)
+mont = lambda u: 1 - (math.sin(math.pi*u) / (math.pi*u))**2
+ok("Montgomery : 0 à la distance 0, 1 à chaque battement entier", mont(1e-9) < 1e-12 and all(abs(mont(u) - 1) < 1e-12 for u in (1, 2, 3)))
+ok("le demi du centre : 4,5 / 9 = 1/2", F(9, 2) / 9 == F(1, 2))
+ok("Ellis et Wooster, 1927 : 0,344 MeV de chaleur moyenne, moins du tiers de la pointe 1,16 MeV", 0.344 / 1.16 < 1/3, f"{0.344/1.16:.3f}")
+Npas = 200000; num = den = 0.0; best = (0.0, 0.0)
+for i in range(1, Npas):
+    Tc = Q * i / Npas; En = Tc + me; pc = math.sqrt(En*En - me*me); w = pc * En * (Q - Tc)**2
+    num += w * Tc; den += w
+    if w > best[0]: best = (w, Tc)
+ok("spectre permis du neutron, sans correction coulombienne : électron 38,7 % de Q en moyenne, pic à 31,6 %",
+   round(100 * num / den / Q, 1) == 38.7 and round(100 * best[1] / Q, 1) == 31.6)
+ok("eau : 15,999 / 2,016 = 7,94 parts d'oxygène pour 1 d'hydrogène", round(15.999 / 2.016, 2) == 7.94)
+ok("frères Wright : 0,005 corrigé vers 0,0033, soit les deux tiers", abs(0.0033 / 0.005 - 0.66) < 1e-9)
+ok("corde : 694 - 496 = 198 = 2 x 99, axe 595", 694 - 496 == 198 == 2 * 99 and F(694 + 496, 2) == 595)
+ok("durée de vie du neutron : 888 s en faisceau, 877,8 s en piège, écart 10,2 s", round(888 - 877.8, 1) == 10.2)
+
+print("7. Les machines qui écrivent")
+ok("abstention : 24 % justes, 75 % d'erreurs, 1 % d'abstention", 24 + 75 + 1 == 100)
+ok("abstention : 22 % justes, 26 % d'erreurs, 52 % d'abstention", 22 + 26 + 52 == 100)
+ok("au classement par exactitude seule, le modèle qui devine passe devant (24 > 22) avec près de trois fois plus d'erreurs", 24 > 22 and 2.8 < 75 / 26 < 2.9)
+ok("date devinée : une chance sur 365 contre zéro pour l'aveu", F(1, 365) > 0)
+ok("une erreur pénalisée d'un point : parler ne paie qu'au-dessus de 1/2 de confiance",
+   all((p - (1 - p) > 0) == (p > F(1, 2)) for p in (F(k, 100) for k in range(0, 101))))
+occ = len({int.from_bytes(hashlib.sha256(f"texte {i}".encode()).digest(), "big") % 512 for i in range(1000)})
+ok("tiroirs : mille textes pliés dans 512 cases en confondent forcément", occ <= 512 < 1000, f"{occ} cases occupées dans cet essai")
+rg = random.Random(2026); mu, sd = 0.0, 1.0; traj = {0: sd}
+for gen in range(1, 101):
+    xs = [rg.gauss(mu, sd) for _ in range(10)]
+    mu = sum(xs) / 10; sd = math.sqrt(sum((v - mu)**2 for v in xs) / 10)
+    if gen in (25, 50, 100): traj[gen] = sd
+ok("récursion : cent générations apprises chacune sur dix sorties de la précédente, l'écart-type s'effondre",
+   traj[0] > traj[25] > traj[50] > traj[100] and traj[100] < 1e-4, ", ".join(f"g{k}: {v:.2g}" for k, v in traj.items()))
+suite = [7]
+for _ in range(4): suite.append(3 * suite[-1])
+ok("3n sans son + 1 : 7, 21, 63, 189, 567, toujours impair", suite == [7, 21, 63, 189, 567] and all(v % 2 == 1 for v in suite))
+h1 = hashlib.sha256(b"bloc 1").digest(); h2 = hashlib.sha256(b"bloc 2").digest()
+ok("hachage : même bloc, même empreinte", hashlib.sha256(b"bloc 1").digest() == h1)
+chg = bin(int.from_bytes(h1, "big") ^ int.from_bytes(h2, "big")).count("1")
+ok("hachage : un caractère changé, environ la moitié des 256 bits changent", 96 <= chg <= 160, f"{chg} bits dans cet essai")
+c1 = hashlib.sha256(b"genese").digest(); c2 = hashlib.sha256(c1 + b"bloc 2").digest()
+ok("chaîne : modifier le bloc passé casse la soudure avec le suivant", hashlib.sha256(hashlib.sha256(b"genesE").digest() + b"bloc 2").digest() != c2)
+
+print("8. Le climat (comptes de La mesure et la peur)")
+ok("CO2 2025 : 426,8 ppm, environ 153 % du niveau de 1750", round(426.8 / 279 * 100) == 153)
+ok("rythme de la hausse triplé : 0,8 puis 2,4 ppm par an", round(2.4 / 0.8, 9) == 3)
+ok("niveau de la mer : 4,75 mm/an contre 2,65 mm/an, rapport 1,79", round(4.75 / 2.65, 2) == 1.79)
+ok("température 2025 : 1,43 ± 0,13 °C", 1.43 - 0.13 < 1.5 <= 1.43 + 0.13)
+wC, wG, wM = round(4.5 - 1.5, 1), round(4.0 - 2.5, 1), round(5.6 - 1.8, 1)
+ok("sensibilité : largeur 3,0 °C en 1979 ; 1,5 °C à l'évaluation de 2021 ; 3,8 °C dans les modèles CMIP6", (wC, wG, wM) == (3.0, 1.5, 3.8))
+ok("l'évaluation s'est resserrée de moitié, les modèles se sont élargis au-delà de 1979", wG == wC / 2 and wM > wC)
+ok("enquête de 2021 : 32 + 27 = 59 % ; 59 + 25 = 84 %", 32 + 27 == 59 and 59 + 25 == 84)
+ok("projections 1970-2007 : 14 sur 17 justes sur la température mondiale", round(14 / 17 * 100) == 82)
+
+print("9. La cité")
+ok("registres croisés : 3 240 paires, 1 296 incomparables, 40 %",
+   (lambda P: (len(P), sum(1 for (a, b), (c, d) in P if (a - c) * (b - d) < 0)))(list(itertools.combinations([(a, b) for a in range(1, 10) for b in range(1, 10)], 2))) == (3240, 1296) and F(1296, 3240) == F(2, 5))
+ok("n termes : n(n-1)/2 relations, n(n+1)/2 en tout ; 2 font 3, 3 font 6, 4 font 10",
+   [(k*(k-1)//2, k*(k+1)//2) for k in (2, 3, 4)] == [(1, 3), (3, 6), (6, 10)])
+ok("aucune position de 1 à 8 n'est son propre inverse ; le centre 4,5 n'est pas une position", all(9 - k != k for k in range(1, 9)) and F(9, 2).denominator == 2)
+
+print("10. La figure")
+r, R = 1, math.sqrt(2)
+ok("figure : r^2 / R^2 = 1/2, le disque égale l'anneau", abs(r**2 / R**2 - 0.5) < 1e-12 and abs(math.pi*r**2 - (math.pi*R**2 - math.pi*r**2)) < 1e-12)
+ok("figure : seul le carré donne cos^2(pi/n) = 1/2 de 3 à 12", [n for n in range(3, 13) if abs(math.cos(math.pi/n)**2 - 0.5) < 1e-12] == [4])
+ok("triangle : un quart ; hexagone : trois quarts", abs(math.cos(math.pi/3)**2 - 0.25) < 1e-12 and abs(math.cos(math.pi/6)**2 - 0.75) < 1e-12)
+ok("cascade : huit aires 1, 1/2, ..., somme 255/128", sum(F(1, 2**k) for k in range(8)) == F(255, 128))
+ok("paires d'inversion : écarts 7, 5, 3, 1, somme 16", [9 - 2*k for k in range(1, 5)] == [7, 5, 3, 1] and sum([7, 5, 3, 1]) == 16)
+ok("Ménon : le carré sur la diagonale du carré de côté 2 a l'aire 8", abs((2*math.sqrt(2))**2 - 8) < 1e-12)
+
+print("11. Tsirelson et les nombres purs")
+E = lambda a, b: -math.cos(math.radians(a - b))
+S = lambda a, a2, b, b2: E(a, b) - E(a, b2) + E(a2, b) + E(a2, b2)
+ok("singulet : |S| = 2 racine 2 aux réglages 0, 90, 45, 135", abs(abs(S(0, 90, 45, 135)) - 2*math.sqrt(2)) < 1e-12)
+best = max(abs(S(0, a2, b, b2)) for a2 in range(0, 180, 3) for b in range(0, 180, 3) for b2 in range(0, 180, 3))
+ok("aucun réglage ne dépasse 2 racine 2 (pas de 3 degrés)", best <= 2*math.sqrt(2) + 1e-9, f"{best:.6f}")
+ok("trois plafonds 2, 2 racine 2, 4 en raison racine 2", abs(2*math.sqrt(2) / 2 - math.sqrt(2)) < 1e-12 and abs(4 / (2*math.sqrt(2)) - math.sqrt(2)) < 1e-12)
+ok("2 racine 2 / 4 = r / R", abs(2*math.sqrt(2) / 4 - r / R) < 1e-12)
+ok("S = 4 x 1/2 x racine 2", abs(4 * 0.5 * math.sqrt(2) - 2*math.sqrt(2)) < 1e-12)
+ok("densité plate 1/2 : la réponse rend exactement la projection", all(abs(2*(0.5 + 0.5*c) - 1 - c) < 1e-12 for c in (-0.7, 0, 0.3, 1)))
+s = 1 / math.sqrt(2); Zm = [[1, 0], [0, -1]]; Xm = [[0, 1], [1, 0]]
+kron = lambda A, B: [[A[i][j] * B[k][l] for j in range(2) for l in range(2)] for i in range(2) for k in range(2)]
+lin = lambda A, B, c: [[A[i][j] + c * B[i][j] for j in range(len(A))] for i in range(len(A))]
+B1 = [[s * (Zm[i][j] + Xm[i][j]) for j in range(2)] for i in range(2)]; B2 = [[s * (Zm[i][j] - Xm[i][j]) for j in range(2)] for i in range(2)]
+Bell = lin(kron(Zm, lin(B1, B2, 1)), kron(Xm, lin(B1, B2, -1)), 1)
+Bell2 = [[sum(Bell[i][k] * Bell[k][j] for k in range(4)) for j in range(4)] for i in range(4)]
+v = [1, 0.3, 0.2, 0.9]
+for _ in range(200):
+    w = [sum(Bell2[i][j] * v[j] for j in range(4)) for i in range(4)]; nv = math.sqrt(sum(t*t for t in w)); v = [t / nv for t in w]
+ok("identité de Landau : la plus grande valeur propre du carré vaut 8 = 2^2 + 2^2, racine 2 racine 2", abs(nv - 8) < 1e-9 and abs(math.sqrt(8) - 2*math.sqrt(2)) < 1e-12)
+ok("gravité : vitesse d'échappement / vitesse d'orbite = racine 2", abs(math.sqrt(2*1) / math.sqrt(1) - math.sqrt(2)) < 1e-12)
+kep = [round(Tp*Tp / a**3, 4) for Tp, a in ((1, 1), (1.8808, 1.5237), (11.862, 5.2026), (29.4571, 9.5549))]
+ok("Kepler : T^2 / a^3 = 1,0000 ; 1,0000 ; 0,9992 ; 0,9947 (Terre, Mars, Jupiter, Saturne)", kep == [1.0, 1.0, 0.9992, 0.9947])
+
+print(f"\n{n_ok} contrôles, aucun échec.")
