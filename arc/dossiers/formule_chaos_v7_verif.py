@@ -1,4 +1,4 @@
-# La formule du chaos v6 : verification (R10). Bibliotheque standard seulement.
+# La formule du chaos v7 : verification (R10). Bibliotheque standard seulement.
 import sys, math
 from fractions import Fraction as F
 src=open(sys.argv[1],encoding='utf-8').read()
@@ -23,4 +23,12 @@ x0=F(1,3); x=x0; w=0
 for n in range(8): x=2*x; w=w*2+int(x); x=x-int(x)
 c("les tours gardes rendent le depart : x0 = (x8 + w8)/2^8", (x+w)/256==x0)
 c("seuil : n = p/log10 f et p/log2 f sont la meme formule", abs(16/math.log10(2)-(16*math.log2(10))/math.log2(2))<1e-9)
+def premier_pas(p):
+    g=F(1,3)-F(10**p//3,10**p); n=0
+    while g*3**n<1: n+=1
+    return g,n
+c("graine du tiers coupe a p chiffres : 1/(3 x 10^p)", all(premier_pas(p)[0]==F(1,3*10**p) for p in (4,8,16,32)))
+c("formule I : l'unite est atteinte aux pas 10, 18, 35, 69 pour 4, 8, 16, 32 chiffres", [premier_pas(p)[1] for p in (4,8,16,32)]==[10,18,35,69])
+c("seuil exact 1 + p/log10 3 : 34,53 pour p = 16, premier pas entier 35", abs(1+16/math.log10(3)-34.53)<0.01 and math.ceil(1+16/math.log10(3))==35)
+c("P1 : pente 1/log10 3 = 2,096 pas par chiffre, decalage 1 = log3(1/(eps0 x 10^p))", round(1/math.log10(3),3)==2.096 and all(abs(math.log(3*10**p,3)-(1+p/math.log10(3)))<1e-9 for p in (4,8,16,32)))
 print("VERDICT :", "TOUTES LES VERIFICATIONS PASSENT" if ok else "AU MOINS UN ECHEC")

@@ -93,7 +93,7 @@ print("5. Les trois formules du chaos")
 e0 = F(1, 3) - F(3333, 10000)
 ok("formule I : 1/3 - 0,3333 = 1/30 000", e0 == F(1, 30000))
 ok("formule I : écart x 3^100 vers 1,7 x 10^43", abs(float(e0 * 3**100) - 1.7e43) < 0.1e43, f"{float(e0*3**100):.3e}")
-ok("formule I : seuil p / log10 3 = 33,5 pas pour p = 16", round(16 / math.log10(3), 1) == 33.5)
+ok("formule I : seuil 1 + p / log10 3 = 34,5 pour p = 16, l'unité atteinte au pas 35", round(1 + 16 / math.log10(3), 1) == 34.5 and min(n for n in range(100) if F(1, 3 * 10**16) * 3**n >= 1) == 35)
 x, y = F(1, 5), F(1, 5) + F(1, 256)
 for _ in range(8):
     x, y = 2*x, 2*y
