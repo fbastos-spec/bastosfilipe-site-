@@ -15,3 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Plans du site et llms
         run: python3 _travail/controle_plans.py
+      # Ajout du 13 décembre 2026 : chaque page de lecture porte ses balises Google Scholar,
+      # et ses métadonnées (JSON-LD, og:title) portent son propre titre, pas celui d'une autre pièce.
+      - name: Balises Scholar des pages de lecture
+        run: python3 _travail/pages/balises_scholar.py --controle

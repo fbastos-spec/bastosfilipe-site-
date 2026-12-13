@@ -75,4 +75,13 @@ Depuis cette date :
 - tout nouveau document et toute nouvelle version entrent dans les deux plans et dans les trois llms dans le même commit que la page ;
 - le workflow `Contrôle des plans` refait cette vérification à chaque publication : une croix rouge sur un commit veut dire que les plans sont cassés et qu'il faut réparer avant toute autre chose.
 
+## Règle permanente, ajoutée le 13 décembre 2026 : baliser chaque page de lecture pour Google Scholar
+
+Jusqu'au 13 décembre 2026, seules les douze pages de volume portaient les balises `citation_*` que lit Google Scholar ; les 69 pages de lecture des dossiers n'en avaient jamais eu. Onze d'entre elles portaient en outre, dans leur bloc JSON-LD, le titre et le résumé d'une autre pièce (« Ce que Riemann cherchait » ou « Yang-Mills : le sablier »), et deux le portaient aussi dans `og:title` : fautes de copie du scribe à la création des pages.
+
+Depuis cette date :
+
+- après avoir créé ou remplacé une page de lecture, lancer `python3 _travail/pages/balises_scholar.py` depuis la racine du dépôt : il pose les six balises (titre, auteur, date, langue, PDF, page) et corrige un JSON-LD ou un `og:title` qui porterait le titre d'une autre pièce ; le titre de référence est celui de la balise `<title>` ;
+- le workflow `Contrôle des plans` lance le même script en mode `--controle` à chaque publication.
+
 *Corpus ARC, Filipe Bastos, CC BY 4.0. Paquet préparé le 26 octobre 2026. Toute question va à Filipe.*
