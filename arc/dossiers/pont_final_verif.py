@@ -1,4 +1,4 @@
-"""Le Pont final, v0.5 : vérification des comptes cités.
+"""Le Pont final, v0.10 : vérification des comptes cités.
 Python 3, bibliothèque standard seule. Chaque contrôle affiche OK ou ECHEC."""
 from fractions import Fraction as F
 import math, itertools, hashlib, random
@@ -274,4 +274,8 @@ ok("deux cercles séparés : le point de Monge intérieur n'est dans aucun des d
 ok("deux cercles qui se coupent : le même point est dans les deux", not cercles_point_interne(0, 2, 2, 2))
 import itertools
 ok("table jointe 1/4 (1 - AB cos t) : marges 1/2, même table dans les deux ordres", all(abs(sum(0.25*(1 - A*B*math.cos(t)) for B in (1, -1)) - 0.5) < 1e-12 for A in (1, -1) for t in (0.3, 1.1, 2.0)))
+# Version 0.10 : deux outils, deux corruptions
+ok("neutron : 888 s en faisceau, 877,8 s en piège, écart de 10,2 s", round(888 - 877.8, 1) == 10.2)
+ok("rayon du proton : 0,88 fm électronique, 0,84 fm muonique, écart de 0,04 fm, soit 4,5 %", round(0.88 - 0.84, 2) == 0.04 and round(100 * 0.04 / 0.88, 1) == 4.5)
+ok("répulsion de Dyson : composantes du réel, du complexe, du quaternion = 1, 2, 4", [len(("re",)), len(("re", "im")), len(("re", "i", "j", "k"))] == [1, 2, 4])
 print(f"\n{n_ok} contrôles, aucun échec.")
