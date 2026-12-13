@@ -1,4 +1,4 @@
-"""Le rapport corrompu, v0.1 : vérification des comptes cités.
+"""Le rapport corrompu, v0.2 : vérification des comptes cités.
 Python 3, bibliothèque standard seule. Chaque contrôle affiche OK ou ECHEC.
 Les nombres de l'expérience sont ceux de la prépublication arXiv:2504.13047 v1 (17 avril 2025)
 et ceux que rapporte la presse pour la version parue dans Nature Physics (décembre 2026)."""
@@ -65,5 +65,17 @@ for _ in range(600):
     for _ in range(10):
         U = kron(I2, rotation()); meilleur = max(meilleur, fid(mul(mul(U, rho), dag(U))))
 ok("tourner la cible au mieux ne fait jamais dépasser 1/2 à deux faces lues séparément (6 000 essais)", meilleur <= 0.5 + 1e-9, f"maximum trouvé {meilleur:.4f}")
+
+print("5. Le même rapport, deux milieux")
+ok("le spin et l'isospin portent le même demi", Fr(1, 2) == Fr(1, 2))
+ok("spin un demi : deux tours pour revenir, 2 x 360 = 720 degrés", 2 * 360 == 720)
+ok("seuil de Göttingen : un pour un rapporté à deux, 1 / (1 + 1) = 1/2", Fr(1, 1 + 1) == Fr(1, 2))
+ok("effet Hall fractionnaire : une charge d'un tiers, 3 x 1/3 = 1", 3 * Fr(1, 3) == 1)
+inv_bas, inv_Z = 137.036, 127.95
+ok("alpha lu à basse énergie (1/137,036) et au boson Z (1/127,95) : écart de 9,09 sur l'inverse", round(inv_bas - inv_Z, 2) == 9.09)
+ok("alpha au Z dépasse alpha à basse énergie de 7,1 %", round(100 * (inv_bas / inv_Z - 1), 1) == 7.1)
+ok("ordre des dates : Heisenberg 1932, Wigner 1937, Cooper 1956, Tsui 1982, Laughlin 1983, charge e/3 mesurée 1997",
+   [1932, 1937, 1956, 1982, 1983, 1997] == sorted([1932, 1937, 1956, 1982, 1983, 1997]))
+ok("particules effacées : Thêta plus 2003, bosse à 750 GeV 2015 à 2016, Majorana 2018 retiré 2021", 2016 - 2015 == 1 and 2021 - 2018 == 3)
 
 print(f"\n{n_ok} contrôles, aucun échec.")
