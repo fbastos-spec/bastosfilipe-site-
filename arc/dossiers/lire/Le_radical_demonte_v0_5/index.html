@@ -1,0 +1,597 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LB0FH513XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB0FH513XB');
+  gtag('config', 'G-7B04RFMF7Z');
+</script>
+<meta name="description" content="La conjecture abc refaite pas à pas : d’où vient le polynôme, la condition « premiers entre eux », l’origine a + b + c = 0, le radical comme compte de zéros qui jette les tours. c dépasse le radical exactement quand les tours jetés dépassent a × b ; la pyramide de Pascal fabrique l’inégalité. Gardés, les tours rendent a + b = c entier.">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>Le radical démonté · Dossier · Corpus ARC · Filipe Bastos</title>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://bastosfilipe.com/arc/dossiers/lire/Le_radical_demonte_v0_5/">
+<meta name="citation_title" content="Le radical démonté">
+<meta name="citation_author" content="Bastos, Filipe">
+<meta name="citation_publication_date" content="2026/12/09">
+<meta name="citation_language" content="fr">
+<meta name="citation_pdf_url" content="https://bastosfilipe.com/arc/dossiers/Le_radical_demonte_v0_5.pdf">
+<meta name="citation_abstract_html_url" content="https://bastosfilipe.com/arc/dossiers/lire/Le_radical_demonte_v0_5/"><link href="/assets/css2-4869c7ae422d.css" media="all" rel="stylesheet"><link href="/assets/style-2caf4e3e0608.css" media="all" rel="stylesheet"><link href="/assets/corpus-integration.css" rel="stylesheet"><link href="/assets/site-unified.css?v=6" rel="stylesheet">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Filipe Bastos · Corpus ARC"><meta property="og:locale" content="fr_CA"><meta property="og:title" content="Le radical démonté"><meta property="og:description" content="La conjecture abc refaite pas à pas : d’où vient le polynôme, la condition « premiers entre eux », l’origine a + b + c = 0, le radical comme compte de zéros qui jette les tours. c dépasse le radical exactement quand les tours jetés dépassent a × b ; la pyramide de Pascal fabrique l’inégalité. Gardés, les tours rendent a + b = c entier."><meta property="og:url" content="https://bastosfilipe.com/arc/dossiers/lire/Le_radical_demonte_v0_5/"><meta property="og:image" content="https://bastosfilipe.com/assets/og-arc.png"><meta name="twitter:card" content="summary_large_image">
+<style>.d-page pre{overflow-x:auto;max-width:100%;font-size:.78rem}.d-page table{display:block;overflow-x:auto;max-width:100%}.d-page{max-width:780px}.d-page h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0 6px}.d-sub{font-style:italic;font-size:1.1rem;color:rgb(58,65,75);margin:0 0 18px}.d-note{font-size:.9rem;border-left:3px solid var(--or);padding:8px 14px;background:rgba(160,120,40,.06);margin:0 0 26px}.d-page h2{font-size:1.3rem;margin:30px 0 10px}.d-page p{line-height:1.65;margin:0 0 13px}.d-page table{border-collapse:collapse;margin:12px 0;font-size:.92rem;width:100%}.d-page th,.d-page td{border:1px solid rgba(0,0,0,.25);padding:4px 8px;vertical-align:top;text-align:left}.d-page blockquote{margin:10px 0 14px 12px;padding-left:12px;border-left:2px solid rgba(0,0,0,.3);font-style:italic}.d-page code{font-size:.88em}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Le radical démonté", "description": "La conjecture abc refaite pas à pas : d’où vient le polynôme, la condition « premiers entre eux », l’origine a + b + c = 0, le radical comme compte de zéros qui jette les tours. c dépasse le radical exactement quand les tours jetés dépassent a × b ; la pyramide de Pascal fabrique l’inégalité. Gardés, les tours rendent a + b = c entier.", "author": {"@type": "Person", "name": "Filipe Bastos"}, "inLanguage": "fr", "datePublished": "2026-12-09", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://bastosfilipe.com/arc/dossiers/lire/Le_radical_demonte_v0_5/"}</script>
+</head>
+<body class="page">
+<a class="screen-reader-text" href="#content">Aller au contenu</a>
+<header class="top">
+<nav aria-label="Navigation principale" class="nav">
+<a class="brand" href="/">Filipe Bastos</a>
+<ul class="" id="menu-main-fr"><li><a href="/">Accueil</a></li><li><a href="/bibliotheque-des-documents/">Bibliothèque<span class="m-hide"> des documents</span></a></li><li><a href="/bio/">Bio</a></li><li><a href="/arc/">Corpus ARC</a></li><li><a href="/contradictions/">Contradictions</a></li></ul> <a class="search-link" href="/rechercher/" aria-label="Rechercher" title="Rechercher" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin-right:6px;color:inherit;border:1px solid currentColor;border-radius:3px;opacity:.75;vertical-align:middle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a><details class="lang"><summary aria-label="Langue">FR</summary><div class="lang-menu"><a data-l="fr" href="/" lang="fr">Français</a><a data-l="en" href="/en/" lang="en">English</a><a data-l="pt" href="/pt/" lang="pt">Português</a><span>Traduction automatique</span><a data-tl="es" href="#" lang="es">Español</a><a data-tl="it" href="#" lang="it">Italiano</a><a data-tl="de" href="#" lang="de">Deutsch</a><a data-tl="zh-CN" href="#" lang="zh">中文</a></div></details></nav>
+</header>
+<main id="content" data-pagefind-meta="title:Le radical démonté · Dossier">
+<div class="wrap page-shell d-page">
+<p style="font-size:.85rem;margin:0 0 6px"><a href="/bibliotheque-des-documents/">Bibliothèque des documents</a> / Dossier</p>
+<h1 class="entry-title">Le radical démonté</h1>
+<p class="d-sub">La conjecture abc, étape par étape</p>
+<p class="d-note">Version texte du dossier, pour la lecture en ligne, la recherche et les moteurs de réponse. Le PDF fait foi : <a href="/arc/dossiers/Le_radical_demonte_v0_5.pdf">télécharger le PDF</a>. Version 0.5, 9 décembre 2026. Filipe Bastos · Corpus ARC · CC BY 4.0.</p>
+<h2 id="avant-les-étapes">Avant les étapes</h2>
+<p><strong>Ce que fait cette pièce.</strong> Elle refait, pas à pas, le
+chemin de la conjecture abc : ce qu’est un polynôme et d’où il vient,
+d’où vient la question, pourquoi elle est posée, ce qu’est un radical,
+ce qu’il apporte, pourquoi et de quelle façon il a été bâti. Pour chaque
+objet elle dit ce qu’il garde et ce qu’il jette. Puis elle montre ce
+qu’on lit quand le nombre est écrit avec son poids et ses tours.</p>
+<p><strong>Statuts.</strong> <strong>[F]</strong> : fait reçu, daté,
+avec sa source. <strong>[Th]</strong> : démontré dans la pièce, ligne
+par ligne. <strong>[C]</strong> : compté par script, avec sa borne.
+<strong>[Lean]</strong> : compilé en Lean 4. <strong>[Corpus]</strong> :
+lu sous les axiomes du corpus, avec son adresse. Une ligne sans statut
+relie des lignes qui en ont un.</p>
+<p><strong>L’énoncé [F].</strong> On prend trois entiers positifs a, b,
+c, sans facteur premier commun, avec a + b = c. Le radical d’un entier
+est le produit de ses facteurs premiers distincts, chacun pris une fois
+: le radical de 72 = 2³ × 3² est 6. La conjecture dit : pour tout ε &gt;
+0, il n’y a qu’un nombre fini de tels triples où c dépasse le radical de
+abc élevé à la puissance 1 + ε. Une forme équivalente le dit sans ε : le
+radical de abc vaut au moins c à la puissance 1 − o(1). Elle est posée
+par Joseph Oesterlé et David Masser en 1985.</p>
+<p><strong>L’annonce [F].</strong> Le 7 décembre 2026, Levent Alpöge a
+annoncé, avec un collègue non nommé et l’aide de Claude, une preuve de
+la conjecture abc et d’autres résultats. Les 41 fichiers Lean rendus
+publics donnent les énoncés ; au 8 décembre, chaque théorème s’y termine
+par <code>sorry</code>, la marque d’une preuve absente. Rien n’en est
+vérifié à cette date.</p>
+<h2 id="étape-0-doù-vient-le-polynôme">Étape 0 · D’où vient le
+polynôme</h2>
+<p>Le corpus a déjà tracé ce chemin, en détail : <em>Le Chaos
+Fabriqué</em>, Partie I, chapitre 5, « Viète, la lettre qui remplace la
+position » (Volume 3, chapitre 22), et la lignée des gestes datés
+(Volume 6, chapitre 1). Cette étape en reprend ce qui sert à abc, dans
+l’ordre des dates.</p>
+<p><strong>Vers 300 avant notre ère, Euclide : le geste et le
+nom.</strong> [Lean] Le procédé d’Euclide (<em>Éléments</em>, VII.1 et
+VII.2), retrancher tant qu’il demeure davantage, donne l’adresse d’un
+nombre sur le cercle de 9 : ce qui demeure, de 1 à 9, le 9 gardé comme
+9, et le nombre de retraits, ses tours (<code>Adresse.lean</code>,
+<code>helix</code>, <code>helix_unique</code>). Le procédé finit sur
+l’unité, jamais sur 0 (étape 1). [F] Au livre X, Euclide appelle une
+somme de deux lignes « faite de deux noms » (ἐκ δύο ὀνομάτων) ; le latin
+<em>binomium</em>, puis <em>polynomium</em>, en viennent. Ces deux
+lignes ne se fondent pas en une : la somme garde ses deux noms.</p>
+<p><strong>Vers 820, al-Khwārizmī : la balance.</strong> [F] Son livre
+s’intitule <em>al-jabr wa al-muqābala</em>. <em>Al-jabr</em> fait passer
+une quantité en défaut d’un côté de l’équation à l’autre ;
+<em>al-muqābala</em>, la mise en balance, réduit les quantités de même
+sorte qui se trouvent des deux côtés. Il n’emploie aucun symbole :
+l’inconnue est <em>shay’</em>, « la chose », son carré <em>māl</em>, «
+le bien », la première puissance <em>jidhr</em>, « la racine », l’unité
+le <em>dirham</em>. L’équation a deux plateaux, et la racine est le côté
+d’un carré. Traduit en latin par Robert de Chester en 1145, ce livre
+demeure le manuel des universités d’Europe jusqu’au XVIᵉ siècle ;
+<em>jidhr</em> y devient <em>radix</em>.</p>
+<p><strong>1202, Fibonacci : l’adresse rangée en contrôle.</strong> [F]
+La preuve par neuf, qui lit l’adresse d’un nombre sur le cercle de 9,
+est dans le <em>Liber abaci</em> et chez les teneurs de livres. Elle y
+sert à vérifier un calcul, puis on la laisse. [Corpus] La 1-9, qui
+s’équilibre partout par ses paires 1-8, 2-7, 3-6, 4-5 et son centre 4,5
+vide (<code>Birch15.four_pairs_of_inversions</code>,
+<code>Riemann3.empty_centre</code>, [Lean]), est prise pour une astuce
+de comptable, non pour une structure.</p>
+<p><strong>1591, Viète : la lettre à la place du nombre.</strong> [F]
+Dans <em>In artem analyticem isagoge</em>, les consonnes désignent les
+connues, les voyelles les inconnues ; le calcul sur les lettres
+(<em>logistice speciosa</em>) est distingué du calcul sur les nombres
+(<em>logistice numerosa</em>). Les puissances s’écrivent par un mot, A
+<em>quadratus</em>, A <em>cubus</em>, et une quantité à plusieurs
+membres est dite <em>polynomia magnitudo</em>. [Corpus] Une lettre n’a
+ni adresse, ni tours, ni rang. Le degré donné à la lettre lui rend un
+poids que le nombre avait par lui-même : ses tours (<em>1 + 1 = 3. Point
+final.</em>, 2.6 : une puissance est une répétition du même).</p>
+<p><strong>1631 et 1637, Harriot et Descartes : un plateau écrit
+0.</strong> [F] Harriot construit ses équations en multipliant des
+binômes, et tire un second degré de (a − b)(a + c) = 0. Descartes, dans
+<em>La Géométrie</em>, recommande de mettre tous les termes d’un seul
+côté et de les égaler à 0, pour faciliter la résolution. La raison est
+une recette : si un produit vaut 0, l’un de ses facteurs vaut 0 ;
+trouver la chose devient défaire la pile en facteurs, pour tous les cas
+d’un coup. La « racine » n’est plus le côté d’un carré : c’est la valeur
+où la pile vaut 0.</p>
+<p><strong>[Corpus] Ce que le chemin a gardé et jeté.</strong> La
+balance d’al-Khwārizmī avait deux plateaux, et la 1-9 s’équilibrait par
+ses paires. La recette a gardé la portée et jeté la lecture : le second
+plateau, écrit 0 ; l’adresse, laissée au contrôle ; les tours, remis à
+la lettre sous le nom de degré. <em>Le Chaos Fabriqué</em> le dit : il
+faut pouvoir écrire les deux, la formule pour la portée, la position
+pour le reçu.</p>
+<h2 id="étape-1-la-condition-premiers-entre-eux">Étape 1 · La condition
+: « premiers entre eux »</h2>
+<p><strong>[F] Euclide, <em>Éléments</em>, VII.1.</strong> Deux nombres
+étant posés, on retranche sans cesse le plus petit du plus grand. Si ce
+qui demeure ne mesure jamais le précédent jusqu’à ce qu’il demeure
+<strong>une unité</strong>, les deux nombres sont premiers entre eux. Le
+procédé finit sur l’unité. Il ne finit jamais sur « rien » : Euclide n’a
+pas de 0.</p>
+<p><strong>[F] Le procédé enseigné sous son nom.</strong> L’algorithme
+dit « d’Euclide » divise, garde ce qui demeure, et s’arrête quand il
+obtient <strong>0</strong>. Qui a récrit le procédé pour le faire finir
+sur 0 n’est pas établi : la case est vide dans la feuille de travail sur
+Euclide (état 2, 8 décembre 2026).</p>
+<p><strong>[C] Sur leur triple 5 + 27 = 32.</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Euclide, VII.1</th>
+<th style="text-align: left;">Le procédé enseigné</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">27 − 5 − 5 − 5 − 5 − 5 = 2</td>
+<td style="text-align: left;">27 = 5 × 5 + 2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">5 − 2 − 2 = 1</td>
+<td style="text-align: left;">5 = 2 × 2 + 1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">il demeure une unité : fin</td>
+<td style="text-align: left;">2 = 2 × 1 + 0 : fin</td>
+</tr>
+</tbody>
+</table>
+<p>La condition de leur énoncé est celle d’Euclide, avec un pas de plus
+qui écrit 0.</p>
+<p><strong>[Corpus] (<em>1 + 1 = 3. Point final.</em>, 4.3).</strong>
+Les <em>Principia</em> exigent déjà que les deux classes n’aient rien en
+commun avant de poser la somme. Le tiers est dans l’hypothèse ; il n’est
+plus dans le résultat. Dans abc, ce tiers est le pgcd de a et b, posé
+égal à 1, puis absent de l’énoncé.</p>
+<h2 id="étape-2-lorigine-a-b-c-0">Étape 2 · L’origine : a + b + c =
+0</h2>
+<p><strong>[F]</strong> La conjecture abc est la transposition aux
+entiers d’un théorème sur les polynômes. Stothers l’a démontré en 1981,
+Mason l’a retrouvé en 1983. Dans ce théorème, les trois polynômes sont
+pris sans facteur commun et posés pour que <strong>a + b + c =
+0</strong>. Oesterlé et Masser, en 1985, ont cherché son analogue pour
+les entiers. La question a une seconde source : Oesterlé cherchait à
+comprendre la conjecture de Szpiro sur les courbes elliptiques, qui
+borne le discriminant d’une courbe par une puissance de son conducteur,
+le nombre bâti sur les premiers où la courbe se dégrade. abc est la
+forme qui réunit les deux.</p>
+<p>La somme d’origine est fermée sur 0. Pour qu’elle le soit, l’un des
+trois termes doit porter un signe moins : c est écrit comme l’opposé de
+a + b. Sur les entiers, on revient ensuite à a + b = c. L’égalité
+d’arrivée garde la forme ; le cadre d’où elle sort est celui du 0.</p>
+<h2 id="étape-3-le-radical-un-compte-de-zéros">Étape 3 · Le radical : un
+compte de zéros</h2>
+<p><strong>[F] Dans les polynômes.</strong> Le radical d’un polynôme est
+le produit de ses facteurs du premier degré distincts. Son degré est le
+nombre de <strong>zéros distincts</strong> du polynôme. Le théorème de
+Stothers et Mason borne le degré de a, b et c par ce compte de
+zéros.</p>
+<p><strong>[F] Le nom.</strong> En algèbre, le radical d’un idéal réunit
+les éléments dont une puissance tombe dans l’idéal. C’est l’objet qui,
+chez Hilbert, correspond aux polynômes qui s’annulent sur un ensemble
+donné.</p>
+<p><strong>[F] Sur les entiers.</strong> Le radical de n garde chaque
+facteur premier une fois et jette les exposants. 72 = 2³ × 3² a pour
+radical 6 ; 9 = 3² a pour radical 3 ; 8 = 2³ a pour radical 2.</p>
+<p><strong>[Corpus] (<em>Le Produit d’Euler, lu par ARC</em>, v0.2 ;
+<em>La marche</em>, v0.8).</strong> L’exposant d’un premier est le
+nombre de fois que ce premier est employé : ses tours. Le produit
+d’Euler les garde tous. Le radical les jette et garde le premier seul.
+C’est le geste de 1801 que <em>La marche</em> fait refaire : garder
+l’adresse, jeter les tours.</p>
+<p><strong>Ce qu’il apporte.</strong> Le radical est l’outil qui fait
+passer le théorème des polynômes aux entiers. Au degré d’un polynôme
+répond la taille d’un entier ; au nombre de ses zéros distincts répond
+le produit de ses premiers distincts. Il rend les deux mondes
+comparables. Il le fait en jetant les exposants : c’est le prix de la
+traduction.</p>
+<p><strong>[Lean] (<code>Adresse.helix</code>,
+<code>helix_unique</code>).</strong> Le nombre porte déjà les deux : n =
+9 × tours + adresse, d’une seule façon. Et ses premiers distincts sont
+déjà dans n avec leurs tours (<em>Le Produit d’Euler, lu par ARC</em>,
+v0.2). Pour lire les premiers distincts, il n’y a rien à retirer : il
+suffit de ne pas jeter les tours.</p>
+<p><strong>La preuve des polynômes, pas à pas, et ce qu’elle devient sur
+les entiers.</strong> [F] La preuve courte du théorème de Stothers et
+Mason passe par le wronskien W(A, B) = A·B′ − A′·B, où ′ est la dérivée
+(N. Snyder, 2000). Elle a sept pas. Pour chacun, on dit s’il passe aux
+entiers. [C] Les comptes portent sur les 341 890 triples sans facteur
+commun dont c est inférieur à 1 500 ; sur les entiers, la dérivée prise
+est la dérivée arithmétique (p′ = 1 pour tout premier p, et (mn)′ = m′n
++ mn′).</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Pas dans les polynômes</th>
+<th style="text-align: left;">Sur les entiers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1. A + B = C, sans facteur commun</td>
+<td style="text-align: left;">passe</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2. On dérive : A′ + B′ = C′</td>
+<td style="text-align: left;"><strong>coupé</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3. Donc W(A, B) = W(A, C)</td>
+<td style="text-align: left;"><strong>coupé</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4. W n’est pas nul</td>
+<td style="text-align: left;">passe (W nul 2 fois)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">5. Les tours de chaque terme divisent
+W</td>
+<td style="text-align: left;">passe pour a et b, <strong>perdu pour
+c</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">6. Dériver baisse le degré d’exactement
+1</td>
+<td style="text-align: left;"><strong>coupé</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">7. Chaque zéro pèse 1 dans le radical</td>
+<td style="text-align: left;"><strong>coupé</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Pas 2. [Th]</strong> Sur les entiers, aucune dérivée n’est à
+la fois additive et de Leibniz : D(1) = D(1 × 1) = 2 D(1) donne D(1) =
+0, puis D(n) = D(1 + … + 1) = 0 pour tout n. La dérivée arithmétique
+garde Leibniz et perd l’addition dès la première somme : (1 + 1)′ = 2′ =
+1, alors que 1′ + 1′ = 0.</li>
+<li><strong>Pas 3. [Th, C]</strong> Avec Δ = c′ − a′ − b′, on a W(a, c)
+= W(a, b) + a·Δ (développer). Les deux diffèrent dans 341 740
+triples.</li>
+<li><strong>Pas 5. [Th, C]</strong> Si p à la puissance e divise n, p à
+la puissance e − 1 divise n′ (Leibniz). Donc les tours jetés de a et de
+b divisent W(a, b) : 341 888 cas sur 341 888 où W n’est pas nul. Ceux de
+c ne passent pas, à cause du pas 3 : quand c porte des tours, ils ne
+divisent pas W(a, b) dans 78 099 cas sur 99 897.</li>
+<li><strong>Pas 6. [C]</strong> Pour n jusqu’à 10 000, n′ n’est plus
+petit que n que 6 822 fois, et n′ ÷ n monte jusqu’à 6,5. Il n’y a pas de
+baisse fixe.</li>
+<li><strong>Pas 7. [F]</strong> Dans les polynômes sur les complexes,
+chaque facteur premier est du premier degré : chaque zéro distinct pèse
+1. Sur les entiers, chaque premier pèse sa taille, et aucun prolongement
+ne les ramène tous à 1.</li>
+</ul>
+<p>Ce qui passe aux entiers donne T(a) × T(b) ≤ |W(a, b)| : une borne où
+c n’apparaît plus. La conclusion des polynômes, « c est sous le radical
+», ne passe pas (étape 5).</p>
+<p>Le radical est donc un compte de zéros, venu des polynômes, posé sur
+les premiers. Il apporte la comparaison et il jette les tours. Il est
+bâti pour pallier ce qu’on ne savait plus lire dans le nombre
+entier.</p>
+<h2 id="étape-4-ce-que-leur-question-mesure">Étape 4 · Ce que leur
+question mesure</h2>
+<p>Appelons T le produit des tours jetés : pour chaque premier de abc,
+ce premier à la puissance (exposant − 1).</p>
+<p><strong>[C] L’identité.</strong> a × b × c = radical(abc) × T, pour
+tout triple. Il suit, en une ligne : c dépasse le radical
+<strong>exactement quand T dépasse a × b</strong>. (c &gt; radical
+équivaut à a × b × c &gt; radical × a × b, soit radical × T &gt; radical
+× a × b.) Contrôlé sur les 341 890 triples dont c est inférieur à 1 500
+: aucun écart.</p>
+<p><strong>[C] Les huit triples où c dépasse le radical, pour c
+inférieur à 200.</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">a + b = c</th>
+<th style="text-align: right;">radical</th>
+<th style="text-align: right;">tours jetés T</th>
+<th style="text-align: right;">a × b</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1 + 8 = 9</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">5 + 27 = 32</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">144</td>
+<td style="text-align: right;">135</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1 + 48 = 49</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">48</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1 + 63 = 64</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">96</td>
+<td style="text-align: right;">63</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1 + 80 = 81</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">216</td>
+<td style="text-align: right;">80</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">32 + 49 = 81</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">3 024</td>
+<td style="text-align: right;">1 568</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">4 + 121 = 125</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">550</td>
+<td style="text-align: right;">484</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">3 + 125 = 128</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">1 600</td>
+<td style="text-align: right;">375</td>
+</tr>
+</tbody>
+</table>
+<p>Leur question ne porte donc que sur une chose : la taille de ce que
+le radical a jeté.</p>
+<h2 id="étape-5-la-pyramide-fabrique-linégalité">Étape 5 · La pyramide
+fabrique l’inégalité</h2>
+<p><strong>[F] Le triangle.</strong> Pascal publie le <em>Traité du
+triangle arithmétique</em> en 1665 (rédigé en 1654) : la ligne n du
+triangle donne les nombres C(n, k) qui développent une puissance, (x +
+1)ⁿ = Σ C(n, k) xᵏ. 11⁴ = 14 641 est la ligne 4 écrite telle quelle : 1,
+4, 6, 4, 1.</p>
+<p><strong>[Th] Théorème (la pyramide pose les tours).</strong> Pour
+tout x ≥ 2 et tout j ≥ 0, x à la puissance j + 1 divise (x + 1) à la
+puissance xʲ, moins 1.</p>
+<p><em>Preuve.</em> Posons n = xʲ. Par le triangle, (x + 1)ⁿ − 1 = n·x +
+C(n, 2)·x² + … + xⁿ. Le premier terme vaut xʲ⁺¹. Pour k ≥ 2, k·C(n, k) =
+n·C(n − 1, k − 1), donc C(n, k)·xᵏ = xʲ⁺¹ × xᵏ⁻¹·C(n − 1, k − 1) / k. Ce
+quotient est entier : pour un premier p qui divise k, ou bien p divise
+x, et alors p porte au moins k − 1 tours dans xᵏ⁻¹, plus qu’il n’en
+porte dans k (car 2ᵏ⁻¹ ≥ k) ; ou bien p ne divise pas x, donc pas n, et
+l’égalité k·C(n, k) = n·C(n − 1, k − 1) met tous ses tours de k dans C(n
+− 1, k − 1). Chaque terme est donc un multiple de xʲ⁺¹. Fin de la
+preuve. [C] Vérifié pour x de 2 à 12 et j de 1 à 3 : aucun écart.</p>
+<p><strong>[Th] Conséquence.</strong> Prenons a = 1, c = (x + 1) à la
+puissance xʲ, b = c − 1 : le triple est sans facteur commun. Le radical
+de b garde au plus rad(x) des tours que le théorème y a posés, et le
+radical de c vaut au plus x + 1. Il suit : c divisé par le radical
+dépasse xʲ⁺¹ / (rad(x) × (x + 1)), sans borne quand j monte. Pour chaque
+x, la pyramide donne une infinité de triples où c dépasse le radical.
+C’est ce qui oblige leur énoncé à porter un ε : sans lui, il est
+faux.</p>
+<h2 id="étape-6-la-famille-du-2-et-où-naît-linégalité">Étape 6 · La
+famille du 2, et où naît l’inégalité</h2>
+<p><strong>[Th] La famille du 2.</strong> C’est le cas x = 2 de l’étape
+5 : 3 = 2 + 1. Pour k = 1, 2, 3…, posons a = 1, c = 3 à la puissance 2ᵏ,
+et b = c − 1. Le nombre b se défait en (3 − 1)(3 + 1)(3² + 1)…(3 à la
+puissance 2ᵏ⁻¹, plus 1) : le premier facteur porte 2, le second 4, et
+chacun des k − 1 suivants est le double d’un impair, parce qu’un carré
+impair s’écrit 8m + 1, donc ce carré plus 1 vaut 2 × (4m + 1). b porte
+donc 2 à la puissance k + 2, pour tout k ([C] : vérifié de k = 1 à 6).
+Le radical de abc est 3 fois celui de b, et celui de b ne garde qu’un
+seul 2. Il suit que c divisé par le radical dépasse 2ᵏ⁺¹ / 3, sans
+borne.</p>
+<p><strong>[C]</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">k</th>
+<th style="text-align: left;">a + b = c</th>
+<th style="text-align: right;">c ÷ radical</th>
+<th style="text-align: left;">2 dans b</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">1 + 8 = 9</td>
+<td style="text-align: right;">1,50</td>
+<td style="text-align: left;">2³</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">1 + 80 = 81</td>
+<td style="text-align: right;">2,70</td>
+<td style="text-align: left;">2⁴</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">1 + 6 560 = 6 561</td>
+<td style="text-align: right;">5,33</td>
+<td style="text-align: left;">2⁵</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">1 + 43 046 720 = 43 046 721</td>
+<td style="text-align: right;">10,67</td>
+<td style="text-align: left;">2⁶</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: left;">1 + 1 853 020 188 851 840 = 1 853 020 188
+851 841</td>
+<td style="text-align: right;">21,33</td>
+<td style="text-align: left;">2⁷</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: left;">c à 31 chiffres</td>
+<td style="text-align: right;">42,67</td>
+<td style="text-align: left;">2⁸</td>
+</tr>
+</tbody>
+</table>
+<p>Sans le ε, leur énoncé est faux : il y a une infinité de triples où c
+dépasse le radical, et le dépassement double à chaque pas. Ce qui le
+fait doubler est un tour de 2 de plus dans b, que le radical jette.</p>
+<p><strong>[C] Sur le tour de 9.</strong> Dans toute cette famille, a =
+1, c est une puissance de 9, donc d’adresse 9, et b = c − 1 est
+d’adresse 8. C’est la même rencontre à chaque étage : 1, une adresse 8,
+une adresse 9. (Pour tout m, 9m s’écrit 9 × (m − 1) + 9 et 9m − 1
+s’écrit 9 × (m − 1) + 8 : c’est <code>address_of</code>, [Lean],
+<code>Adresse.lean</code>.)</p>
+<p><strong>[C] Où naît l’inégalité.</strong> Parmi les 234 triples sans
+facteur commun où c dépasse le radical, pour c jusqu’à 30 000 : 177
+portent au moins deux tours sur le 3, donc un terme d’adresse 9 ; 54
+portent leurs tours sur le 2 ; 3 seulement portent leurs tours ailleurs,
+et ce sont des lignes du triangle : 11⁴ = 14 641, dans 98 + 14 641 = 14
+739 et 2 166 + 14 641 = 16 807 ; et 7⁵ = 16 807 = Σ C(5, k)·6ᵏ, dans ce
+même triple et dans 3 + 16 807 = 16 810. Le cas 4 + 121 = 125 porte 2²
+et 5³, et 5 = 2 + 3. Pour c jusqu’à 6 000, la triade d’adresses la plus
+fréquente parmi ces triples est 1, 8, 9 (13 fois sur 87, contre 2,8 % de
+tous les triples), et un terme d’adresse 9 se trouve dans 71 % d’entre
+eux, contre 25 % de tous les triples.</p>
+<p><strong>[Corpus] (<em>1 + 1 = 3. Point final.</em>, 1.3).</strong> «
+Somme 9 et écart 7 : c’est 1 et 8, sans autre possibilité. » Leur
+première exception et leur famille infinie sont cette paire, fermée sur
+9, reprise de tour en tour.</p>
+<h2 id="étape-7-ce-quon-lit-quand-on-garde-les-tours">Étape 7 · Ce qu’on
+lit quand on garde les tours</h2>
+<p>Le corpus écrit chaque nombre n = 9 × tours + adresse, l’adresse de 1
+à 9, le 9 gardé comme 9, et trouve l’adresse par le geste d’Euclide :
+retrancher la clôture tant qu’il demeure plus que la clôture
+(<code>Adresse.lean</code>, [Lean]).</p>
+<p><strong>[C] L’adresse de c est transférée.</strong> Pour tout triple
+a + b = c, l’adresse de c est l’adresse de (adresse de a + adresse de
+b). Si les deux adresses font 9 ou moins, l’adresse de c est leur somme
+et les tours s’additionnent. Si elles passent 9, l’adresse de c est leur
+somme moins 9, et c gagne exactement un tour : 9 + 1 = 10 repart à 1, un
+tour plus haut. Contrôlé sur les 1 367 693 triples sans facteur commun
+dont c est inférieur à 3 000 : aucun écart. Le dernier cas est passé 739
+625 fois.</p>
+<p><strong>Lean.</strong> Ces trois énoncés sont écrits comme une étape,
+<code>figure/LaSomme.lean</code> (<code>sum_within</code>,
+<code>sum_beyond</code>, <code>address_transferred</code>,
+<code>their_triples</code>), sur le seul fichier
+<code>Adresse.lean</code>, sans Mathlib. <strong>Ils ne sont pas encore
+compilés.</strong> Leur statut est [C] jusqu’au journal du noyau.</p>
+<p>Rien n’entre dans l’adresse de c qui n’était dans celles de a et de
+b. Ce que c a de plus est fait de tours, jamais d’adresse.</p>
+<p><strong>[Corpus].</strong> Le troisième terme d’une rencontre n’est
+pas un total : il est « un 1 », marqué par les deux (<em>1 + 1 = 3.
+Point final.</em>, 3.3 ; Volume 1, chapitre 2, É 2.1 à 2.3 : « 1 + 2 = 3
+en montée, 3 − 2 = 1 en retour »). Le tiers libéré « paie sur le budget
+de la paire » (Volume 3, chapitre 23). Leur c n’est pas ce troisième
+terme : c’est la pile (<em>1 + 1 = 3. Point final.</em>, 2.4). La pile
+peut dépasser ; le troisième, non.</p>
+<h2 id="ce-que-cette-pièce-ne-prétend-pas">Ce que cette pièce ne prétend
+pas</h2>
+<ul>
+<li>Elle ne démontre pas la conjecture abc et ne la réfute pas.
+L’inégalité avec ε n’est pas touchée.</li>
+<li>Elle ne dit d’aucune ligne d’Oesterlé, de Masser, de Stothers ou de
+Mason qu’elle est fausse.</li>
+<li>Elle ne juge pas l’annonce du 7 décembre, dont les preuves ne sont
+pas publiées.</li>
+</ul>
+<p><strong>Deux registres.</strong> La question est posée dans le
+registre de la taille : elle compare c au produit des premiers
+distincts. Pour y entrer, il a fallu ranger l’adresse en contrôle,
+mettre la lettre à la place du nombre et ramener la balance à un seul
+plateau (étape 0), une condition qui finit sur 0 (étape 1), une somme
+d’origine fermée sur 0 (étape 2), un radical qui compte des zéros et
+jette les tours (étape 3) ; un pas de la preuve des polynômes coupé à
+chaque passage aux entiers (étape 3) ; puis un ε, parce que les tours
+que la pyramide pose, et que le radical jette, reviennent sans fin
+(étapes 4 à 6). Chaque outil pallie le précédent.</p>
+<p>Dans le registre du nombre entier, écrit avec son poids et ses tours,
+a + b = c est entier : l’adresse de c est celle de a et de b réunies,
+rien n’est ajouté, et ce que c a de plus est un tour (étape 7). On a
+coupé les tours, on a fait un trou, et la question a été posée sur le
+trou.</p>
+<h2 id="sources">Sources</h2>
+<p>J. Oesterlé, <em>Nouvelles approches du « théorème » de Fermat</em>,
+Séminaire Bourbaki, 1988 ; D. Masser, <em>Open problems</em>, 1985. W.
+W. Stothers, 1981 ; R. C. Mason, <em>Diophantine Equations over Function
+Fields</em>, 1984 (énoncé de 1983). Euclide, <em>Éléments</em>, X (les
+lignes « de deux noms »). Al-Khwārizmī, <em>Kitāb al-jabr wa
+al-muqābala</em>, vers 820 ; trad. Robert de Chester, 1145. F. Viète,
+<em>In artem analyticem isagoge</em>, Tours, 1591. R. Descartes, <em>La
+Géométrie</em>, 1637. A. Girard, <em>Invention nouvelle en
+l’algèbre</em>, 1629 ; T. Harriot, <em>Artis analyticae praxis</em>,
+1631 (posthume). Fibonacci, <em>Liber abaci</em>, 1202. Euclide,
+<em>Éléments</em>, VII.1 et VII.2 (trad. Heath). B. Pascal, <em>Traité
+du triangle arithmétique</em>, 1665. N. Snyder, « An alternate proof of
+Mason’s theorem », <em>Elemente der Mathematik</em> 55, 2000. Sur le
+radical d’un polynôme et le degré : A. Granville et T. Tucker, <em>It’s
+as easy as abc</em>, 2002 ; arXiv:1409.2974. Sur le radical d’un idéal :
+<em>Encyclopedia of Mathematics</em>, « Radical of an ideal ». Sur
+l’annonce du 7 décembre 2026 : relevés publics du 8 décembre 2026
+(examen hébergé à Waterloo, 41 fichiers, 7 424 lignes).</p>
+<p>Corpus ARC : Volume 3, chapitre 22 (<em>Le Chaos Fabriqué</em>,
+Partie I, chapitre 5) ; Volume 6, chapitre 1 ; Volume 1, chapitre 2 ;
+Volume 3, chapitre 23 ; <em>1 + 1 = 3. Point final.</em> v1.9 (1.3, 2.4,
+3.3, 4.3) ; <em>Le Produit d’Euler, lu par ARC</em> v0.2 ; <em>La
+marche</em> v0.8 ; feuille de travail sur Euclide, état 2 ;
+<code>Adresse.lean</code> ; <code>LaSomme.lean</code> (non compilé).</p>
+<p>Comptes : script joint, refait le 9 décembre 2026.</p>
+<h2 id="corrections-et-évolution">Corrections et évolution</h2>
+<ul>
+<li>v0.5 (9 décembre 2026) : statut [Th] ajouté ; étape 3, la preuve de
+Stothers et Mason pas à pas avec ses coupures sur les entiers ; nouvelle
+étape 5, la pyramide ; la famille du 2 démontrée pour tout k ; compte
+des 234 triples jusqu’à 30 000 ; étapes renumérotées.</li>
+</ul>
+<p><em>Modèle, questions, lectures et règles : Filipe Bastos. Scribe :
+Claude, sous la contradiction de l’auteur. Calculs, formulations et
+audits assistés par IA (ChatGPT, Gemini, DeepSeek, GLM), à sa
+demande.</em></p>
+
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap footgrid">
+<span class="sceau">Filipe Bastos · ARC</span>
+<p>© 2026 · Architecture de la Cohérence Relationnelle · CC BY 4.0</p>
+<p class="mono">φ(x) = 9 − x · k = 1/2</p>
+</div>
+</footer>
+
+
+
+
+
+<script src="/assets/lang.js?v=5" defer></script>
+</body></html>
