@@ -1,0 +1,50 @@
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{needspace}
+\frenchspacing
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0pt plus .5pt}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\brokenpenalty=10000
+\finalhyphendemerits=20000
+\flushbottom
+\emergencystretch=1.5em
+% titres
+\titleformat{\chapter}[display]{\normalfont\centering}{}{0pt}{\LARGE\itshape}
+\titlespacing*{\chapter}{0pt}{3\baselineskip}{3\baselineskip plus 2\baselineskip}
+\titleformat{\section}{\normalfont\centering\scshape\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{2\baselineskip plus 1\baselineskip minus .5\baselineskip}{1\baselineskip plus .25\baselineskip}
+\titleformat{\part}[display]{\normalfont\centering}{}{0pt}{\Large\scshape}
+% hauts de page
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[R]{\small\thepage}
+\fancyhead[L]{\small\itshape\nouppercase{\leftmark}}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}}
+% citations
+\renewenvironment{quote}{\list{}{\leftmargin=1.5em\rightmargin=1.5em\topsep=\baselineskip\parsep=.5\baselineskip}\item\relax\itshape}{\endlist}
+% premier paragraphe sans retrait après un titre
+\makeatletter\let\@afterindenttrue\@afterindentfalse\makeatother
+\newcommand{\nombres}[1]{\par\medskip{\centering #1\par}\medskip\noindent\ignorespaces}
+\let\sectionorig\section
+\renewcommand{\section}{\Needspace*{6\baselineskip}\sectionorig}
+
+\usepackage{titletoc}
+\titlecontents{part}[0em]{\addvspace{1.1\baselineskip}\centering\scshape}{}{}{}[\addvspace{.3\baselineskip}]
+\titlecontents{chapter}[0em]{}{}{}{\titlerule*[.7pc]{.}\contentspage}
+\newcommand{\partie}[1]{\clearpage\thispagestyle{empty}\vspace*{\fill}\begin{center}{\Large\scshape #1}\end{center}\vspace*{\fill}\vspace*{3\baselineskip}\addcontentsline{toc}{part}{#1}\clearpage}
+\renewcommand{\maketitle}{\begin{titlepage}\centering\vspace*{.18\textheight}
+{\fontsize{26}{32}\selectfont\itshape Les Souliers troués\par}
+\vspace{1.2\baselineskip}
+{\large\scshape le quantique au papier crayon\par}
+\vspace{4\baselineskip}
+{\large Filipe Bastos\par}
+\vfill
+{\small Corpus ARC\par version 0.8 · 18 décembre 2026\par Licence CC BY 4.0\par}
+\end{titlepage}}
