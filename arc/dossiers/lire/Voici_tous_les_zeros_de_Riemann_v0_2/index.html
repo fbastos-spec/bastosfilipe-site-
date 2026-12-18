@@ -1,0 +1,3127 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LB0FH513XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB0FH513XB');
+  gtag('config', 'G-7B04RFMF7Z');
+</script>
+<meta name="description" content="Trois familles de zéros sous la lettre ζ : sous zéro, faits par la méthode d&#x27;Euler de 1749 ; à l&#x27;outil, faits par la clôture, où elle veut ; et les manqués, que tous les outils voient. Les 1 000 premiers, sortis par quatre sommes d&#x27;entiers sans prolongement.">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>Voici tous les zéros de Riemann · Dossier · Corpus ARC · Filipe Bastos</title>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://bastosfilipe.com/arc/dossiers/lire/Voici_tous_les_zeros_de_Riemann_v0_2/">
+<meta name="citation_title" content="Voici tous les zéros de Riemann">
+<meta name="citation_author" content="Bastos, Filipe">
+<meta name="citation_publication_date" content="2026/12/18">
+<meta name="citation_language" content="fr">
+<meta name="citation_pdf_url" content="https://bastosfilipe.com/arc/dossiers/Voici_tous_les_zeros_de_Riemann_v0_2.pdf">
+<meta name="citation_abstract_html_url" content="https://bastosfilipe.com/arc/dossiers/lire/Voici_tous_les_zeros_de_Riemann_v0_2/"><link href="/assets/css2-4869c7ae422d.css" media="all" rel="stylesheet"><link href="/assets/style-2caf4e3e0608.css" media="all" rel="stylesheet"><link href="/assets/corpus-integration.css" rel="stylesheet"><link href="/assets/site-unified.css?v=6" rel="stylesheet">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Filipe Bastos · Corpus ARC"><meta property="og:locale" content="fr_CA"><meta property="og:title" content="Voici tous les zéros de Riemann"><meta property="og:description" content="Trois familles de zéros sous la lettre ζ : sous zéro, faits par la méthode d&#x27;Euler de 1749 ; à l&#x27;outil, faits par la clôture, où elle veut ; et les manqués, que tous les outils voient. Les 1 000 premiers, sortis par quatre sommes d&#x27;entiers sans prolongement."><meta property="og:url" content="https://bastosfilipe.com/arc/dossiers/lire/Voici_tous_les_zeros_de_Riemann_v0_2/"><meta property="og:image" content="https://bastosfilipe.com/assets/og-arc.png"><meta name="twitter:card" content="summary_large_image">
+<style>.d-page pre{overflow-x:auto;max-width:100%;font-size:.78rem}.d-page table{display:block;overflow-x:auto;max-width:100%}.d-page{max-width:780px}.d-page h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0 6px}.d-sub{font-style:italic;font-size:1.1rem;color:rgb(58,65,75);margin:0 0 18px}.d-note{font-size:.9rem;border-left:3px solid var(--or);padding:8px 14px;background:rgba(160,120,40,.06);margin:0 0 26px}.d-page h2{font-size:1.3rem;margin:30px 0 10px}.d-page p{line-height:1.65;margin:0 0 13px}.d-page table{border-collapse:collapse;margin:12px 0;font-size:.92rem;width:100%}.d-page th,.d-page td{border:1px solid rgba(0,0,0,.25);padding:4px 8px;vertical-align:top;text-align:left}.d-page blockquote{margin:10px 0 14px 12px;padding-left:12px;border-left:2px solid rgba(0,0,0,.3);font-style:italic}.d-page code{font-size:.88em}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Voici tous les zéros de Riemann", "description": "Trois familles de zéros sous la lettre ζ : sous zéro, faits par la méthode d&#x27;Euler de 1749 ; à l&#x27;outil, faits par la clôture, où elle veut ; et les manqués, que tous les outils voient. Les 1 000 premiers, sortis par quatre sommes d&#x27;entiers sans prolongement.", "author": {"@type": "Person", "name": "Filipe Bastos"}, "inLanguage": "fr", "datePublished": "2026-12-18", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://bastosfilipe.com/arc/dossiers/lire/Voici_tous_les_zeros_de_Riemann_v0_2/"}</script>
+</head>
+<body class="page">
+<a class="screen-reader-text" href="#content">Aller au contenu</a>
+<header class="top">
+<nav aria-label="Navigation principale" class="nav">
+<a class="brand" href="/">Filipe Bastos</a>
+<ul class="" id="menu-main-fr"><li><a href="/">Accueil</a></li><li><a href="/bibliotheque-des-documents/">Bibliothèque<span class="m-hide"> des documents</span></a></li><li><a href="/bio/">Bio</a></li><li><a href="/arc/">Corpus ARC</a></li><li><a href="/contradictions/">Contradictions</a></li></ul> <a class="search-link" href="/rechercher/" aria-label="Rechercher" title="Rechercher" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin-right:6px;color:inherit;border:1px solid currentColor;border-radius:3px;opacity:.75;vertical-align:middle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a><details class="lang"><summary aria-label="Langue">FR</summary><div class="lang-menu"><a data-l="fr" href="/" lang="fr">Français</a><a data-l="en" href="/en/" lang="en">English</a><a data-l="pt" href="/pt/" lang="pt">Português</a><span>Traduction automatique</span><a data-tl="es" href="#" lang="es">Español</a><a data-tl="it" href="#" lang="it">Italiano</a><a data-tl="de" href="#" lang="de">Deutsch</a><a data-tl="zh-CN" href="#" lang="zh">中文</a></div></details></nav>
+</header>
+<main id="content" data-pagefind-meta="title:Voici tous les zéros de Riemann · Dossier">
+<div class="wrap page-shell d-page">
+<p style="font-size:.85rem;margin:0 0 6px"><a href="/bibliotheque-des-documents/">Bibliothèque des documents</a> / Dossier</p>
+<h1 class="entry-title">Voici tous les zéros de Riemann</h1>
+<p class="d-sub">Ce que fait la formule d&#x27;Euler, ce que fait le modulo, et d&#x27;où sort chaque zéro</p>
+<p class="d-note">Version texte du dossier, pour la lecture en ligne, la recherche et les moteurs de réponse. Le PDF fait foi : <a href="/arc/dossiers/Voici_tous_les_zeros_de_Riemann_v0_2.pdf">télécharger le PDF</a>. Version 0.2, 18 décembre 2026. Lean : dépôt public <a href="https://github.com/fbastos-spec/bastos-arc-chantiers">fbastos-spec/bastos-arc-chantiers</a>. Filipe Bastos · Corpus ARC · CC BY 4.0.</p>
+<p><strong>Thèse.</strong> Les zéros de Riemann sont de deux sortes, et
+chacune a sa source. Les zéros sous zéro, aux places paires 2, 4, 6…,
+sont faits par la formule d’Euler : sa méthode de 1749 cherche une
+annulation et la trouve à chaque demi-tour. Les zéros de la bande sont
+ceux que les deux outils, le modulo de Gauss et la somme d’Euler, voient
+tous les deux et qu’aucun des deux n’arrive à annuler : les manqués.
+Entre les deux, chaque outil fabrique ses propres zéros, autant qu’on
+veut, où l’on veut : sur la droite 1, ou dans la bande elle-même, hors
+de ½. Les manqués, eux, ne bougent jamais. On n’a donc pas besoin de
+poursuivre le prolongement : il suffit de démonter la formule mot par
+mot pour voir d’où sort chaque zéro, puis de les sortir un à un par une
+somme d’entiers. Cette pièce le fait, et donne les 1 000 premiers,
+sortis par quatre outils différents.</p>
+<p>« Le 0 du demi, c’est le 6, c’est Gauss. Les 0 triviaux, c’est la
+corruption d’Euler : c’est sa formule qui les crée, à chaque fois, à
+chaque boucle sa formule cherche une annulation. » (l’auteur, 18
+décembre 2026)</p>
+<p><strong>Statuts.</strong> <strong>[Lean]</strong> : compilé en Lean
+4, sans <code>sorry</code>, avec les seuls axiomes standards (dépôt
+<code>fbastos-spec/bastos-arc-chantiers</code>). <strong>[Th]</strong> :
+démontré dans la pièce, ligne par ligne. <strong>[C]</strong> : compté
+par script, avec sa borne. <strong>[F]</strong> : fait reçu, daté, avec
+sa source. <strong>[Corpus]</strong> : lu sous les axiomes du corpus,
+avec son adresse. <strong>[A]</strong> : énoncé de l’auteur, daté. Les
+mots de l’auteur sont entre guillemets.</p>
+<h2 id="ce-que-la-pièce-demande-au-calcul">0. Ce que la pièce demande au
+calcul</h2>
+<p><strong>[A] (l’auteur, 18 décembre 2026).</strong> « Quand je dis
+vérifié : fais sortir de son calcul, de son monde. Sinon c’est de
+l’autovérification, ça s’annule, comme lui sait bien le faire. »</p>
+<p>C’est la règle de cette pièce. Un calcul qui ne sort pas de son monde
+se vérifie lui-même. Il tient dans son monde (« aucun théorème n’est
+faux dans son monde, même illusoire », l’auteur, 4 décembre 2026), mais
+il ne dit rien de ce qui est dehors. L’axiome du 5 décembre 2026 dit la
+même chose du côté de la preuve : une preuve doit passer tout paradigme
+; si elle ne vaut que dans le cadre qui l’a écrite, elle certifie ce
+cadre et rien d’autre (<em>L’énigme de Riemann fabriquée par
+l’outil</em>, 0.0).</p>
+<p>Les zéros de Riemann ont été calculés par trillions (Odlyzko,
+Gourdon, Platt, [F]). La question de leur emplacement a reçu une preuve,
+certifiée en Lean le 21 novembre 2026 (Alpöge, [F]). Ce qui manquait,
+c’est leur nature : d’où ils sortent, et pourquoi. Pour le dire, il faut
+sortir du monde de la formule. Cette pièce sort de deux façons : elle
+refait chaque formule par ses propres gestes pour voir ce qu’ils
+fabriquent (sections 1 et 2), puis elle change d’outil et regarde ce qui
+reste (sections 3 et 4).</p>
+<h2 id="euler-ce-que-dit-sa-formule-mot-par-mot">1. Euler : ce que dit
+sa formule, mot par mot</h2>
+<p>Le corpus lit Euler sur deux colonnes : celle où il compte, gardée
+entière, et celle où il laisse filer, enveloppée (Registre des Erreurs,
+R.157 ; Volume 6, chapitre 14). Les trois gestes ci-dessous sont dans la
+seconde colonne.</p>
+<h2 id="bâle-1735-le-cercle-mis-dans-une-somme">1.1 Bâle (1735) : le
+cercle mis dans une somme</h2>
+<p><strong>[F]</strong> Euler trouve en 1735 que 1 + 1/4 + 1/9 + 1/16 +
+… vaut π²/6. Son geste : il écrit sin x / x comme un produit sans fin
+sur ses zéros, (1 − x²/π²)(1 − x²/4π²)(1 − x²/9π²)…, comme s’il
+s’agissait d’un polynôme, puis il compare les termes en x² des deux
+côtés. D’un côté, le développement de sin x / x donne 1/6 ; de l’autre,
+le produit donne la somme des 1/(n²π²). Le produit sans fin sur les
+zéros n’a été justifié qu’en 1876, par Weierstrass. Euler, en 1735, a
+vérifié la valeur par le calcul numérique : il tombe sur 1,644934. C’est
+le même monde qui se vérifie lui-même (section 0).</p>
+<p><strong>[C]</strong> Le 1/6 est le 1/3! du développement de sin x /
+x. Sur le carré bâti sur le quart de tour, (π/2)², la somme de Bâle se
+partage en fractions exactes : les impairs font la moitié du carré, les
+pairs un sixième, la somme entière les deux tiers (Volume 6, É 14.11 bis
+; refait ici, annexe B).</p>
+<p><strong>[Corpus]</strong> Le cercle sort d’une somme parce qu’Euler
+l’y a mis : sa règle a été de lire une mesure, π, comme la limite d’une
+file sans fin d’entiers. Or π est une mesure réelle et exacte, le cercle
+déplié sur la règle (<em>π n’est pas irrationnel, la mesure oui</em>,
+v0.12, 10.1 ter). Le 6 du dénominateur est le cercle de six, φ(9) = 6
+(Volume 6, É 14.11).</p>
+<h2 id="le-produit-1737-les-entiers-et-les-premiers-un-seul-objet">1.2
+Le produit (1737) : les entiers et les premiers, un seul objet</h2>
+<p><strong>[F]</strong> En 1737, Euler écrit :</p>
+<p><span class="math display">\[1 + \frac{1}{2^s} + \frac{1}{3^s} +
+\frac{1}{4^s} + \dots \;=\; \frac{1}{1 - 2^{-s}} \cdot \frac{1}{1 -
+3^{-s}} \cdot \frac{1}{1 - 5^{-s}} \cdots\]</span></p>
+<p>À gauche, un terme par entier ; à droite, un facteur par premier.
+Chaque facteur déplie les puissances d’un premier, 1 + 1/p<sup>s</sup> +
+1/p<sup>2s</sup> + …, et en multipliant tous les facteurs, chaque entier
+sort une fois et une seule, par sa décomposition. C’est un compte : sur
+ce point, Euler est dans la colonne qui compte.</p>
+<p><strong>[Lean]</strong> Ce compte n’existe que pour Re s &gt; 1, et
+là il ne s’annule jamais (étape 30 ; Volume 5, [3.2]). En aucun zéro de
+la bande, ni la somme ni le produit ne valent zéro : la somme y diverge,
+le produit ne peut pas s’y annuler (Volume 5, [3.3], [3.4], [3.6]).</p>
+<p><strong>[Corpus]</strong> La formule d’Euler ne contient donc aucun
+zéro. Tous les zéros que la lettre ζ portera viendront des gestes qu’on
+fera pour la sortir de son domaine. Ce sont ces gestes qu’il faut
+démonter.</p>
+<h2 id="le-mémoire-de-1749-la-méthode-qui-cherche-une-annulation">1.3 Le
+mémoire de 1749 : la méthode qui cherche une annulation</h2>
+<p><strong>[F]</strong> En 1749, Euler écrit un mémoire publié en 1768 à
+Berlin, <em>Remarques sur un beau rapport entre les séries des
+puissances tant directes que réciproques</em> (E352). Il y donne des
+valeurs à des sommes qui n’en ont pas, comme 1 − 2 + 3 − 4 + …, et pose
+une relation entre la somme des puissances directes et celle des
+puissances réciproques. Cette relation est l’équation fonctionnelle que
+Riemann reprend en 1859 (relevé par André Weil ; E352, Opera Omnia I.15,
+p. 70 à 90 ; voir arXiv 1710.03982, <em>Looking backward: from Euler to
+Riemann</em>). Elle porte un facteur trigonométrique, un sinus ou un
+cosinus du demi-tour.</p>
+<p>Sa méthode est toujours la même : il pose un x, il somme 1 −
+2<sup>m</sup> x + 3<sup>m</sup> x² − 4<sup>m</sup> x³ + …, qui a une
+forme close, puis il pousse x vers 1. On refait sa méthode :</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Somme d’Euler</th>
+<th style="text-align: left;">Forme close avant x → 1</th>
+<th style="text-align: left;">Valeur qu’il donne</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1 − 2 + 3 − 4 + …</td>
+<td style="text-align: left;">1/(1 + x)²</td>
+<td style="text-align: left;">1/4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1 − 4 + 9 − 16 + …</td>
+<td style="text-align: left;">(1 − x)/(1 + x)³</td>
+<td style="text-align: left;"><strong>0</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1 − 8 + 27 − 64 + …</td>
+<td style="text-align: left;">(1 − 4x + x²)/(1 + x)⁴</td>
+<td style="text-align: left;">1/8 sous zéro</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1 − 16 + 81 − 256 + …</td>
+<td style="text-align: left;">(1 − x)(1 − 10x + x²)/(1 + x)⁵</td>
+<td style="text-align: left;"><strong>0</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1 − 64 + 729 − …</td>
+<td style="text-align: left;">(1 − x)(…)/(1 + x)⁷</td>
+<td style="text-align: left;"><strong>0</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>[C]</strong> Contrôle numérique de la deuxième ligne : la
+somme 1 − 4x + 9x² − 16x³ + … vaut 0,01458 à x = 0,9 ; 0,00127 à 0,99 ;
+0,000125 à 0,999. Elle s’en va sur 0 parce que la forme close porte le
+facteur (1 − x) (annexe B).</p>
+<p><strong>[Corpus]</strong> Voilà les zéros sous zéro, écrits de la
+main d’Euler en 1749. À chaque puissance paire, la forme close porte le
+facteur (1 − x), et la méthode, en poussant x vers 1, tue la somme. Ce
+n’est pas la somme des carrés alternés qui vaut 0 : elle grandit sans
+fin, 1, 3 sous zéro, 6, 10 sous zéro, 15… C’est la méthode qui fabrique
+le 0. Dans la langue reçue, ces zéros sont ceux de ζ aux places 2, 4, 6…
+sous zéro, les « zéros triviaux » ; ils sont ceux du facteur sin(πs/2)
+de l’équation fonctionnelle (Volume 5, [3.8], porte iv) :</p>
+<p><span class="math display">\[\zeta(s) = 2^s \pi^{s-1}
+\sin\!\left(\frac{\pi s}{2}\right) \Gamma(1-s)\,
+\zeta(1-s).\]</span></p>
+<p><strong>[C]</strong> Aux places 2, 4, 6, 8 sous zéro, ζ et sin(πs/2)
+s’annulent ensemble ; aux places 1 et 3, rien ne s’annule (annexe B). Un
+sinus passe par zéro à chaque demi-tour. Posé sur les entiers, il tombe
+à zéro une place sur deux : <strong>à chaque boucle, la formule trouve
+son annulation</strong>. Le mot de l’auteur se lit au chiffre près.</p>
+<p><strong>1.3 bis (ajout du 18 décembre 2026, v0.2). La règle du
+facteur (1 − x), pour toutes les puissances paires.</strong></p>
+<p><strong>[C]</strong> Refaite de la puissance 1 à la puissance 12 : la
+forme close de la méthode d’Euler porte le facteur (1 − x) à chaque
+puissance paire, et jamais à une puissance impaire (annexe B).</p>
+<p><strong>[Th]</strong> C’est une règle, pas une suite de cas. Chaque
+ligne s’obtient de la précédente par le même geste : multiplier par x,
+puis dériver. En partant de 1/(1 + x), le numérateur de la ligne m est,
+au signe près, le polynôme eulérien de degré m − 1 pris en −x ([F] : ces
+polynômes portent le nom d’Euler). Ce polynôme se lit pareil dans les
+deux sens : ses coefficients sont les mêmes de gauche à droite et de
+droite à gauche. Pour une puissance paire, son degré m − 1 est impair ;
+lu en −1, il vaut donc l’opposé de lui-même, c’est-à-dire 0. Le
+numérateur s’annule en x = 1 : il porte (1 − x). La méthode tue la somme
+à chaque puissance paire, sans exception.</p>
+<p><strong>1.3 ter (ajout du 18 décembre 2026, v0.2). Le tour de 2 est
+déjà la série de 1749, et il s’arrête au bord.</strong></p>
+<p><strong>[Corpus]</strong> La série qu’Euler plie en 1749, 1 −
+2<sup>m</sup> + 3<sup>m</sup> − 4<sup>m</sup> + …, porte les poids un en
+plus, un en moins : c’est le tour de 2, celui de la section 3.1. Refermé
+sur chaque paire de places, ce tour suffit pour aller dans toute la
+bande : sa somme converge pour toute partie réelle de s plus grande que
+0, sans autre geste (section 2.2 pour le tour de 6 ; même chose pour le
+tour de 2, Volume 5, [3.8] porte iii).</p>
+<p><strong>[Th]</strong> Sous zéro, aucune clôture ne suffit plus. Pour
+une partie réelle de s inférieure ou égale à 0, chaque terme pèse au
+moins son poids : les termes ne diminuent plus, et une somme dont les
+termes ne diminuent pas ne converge pas, quelle que soit la façon de
+refermer les tours. C’est là qu’Euler a dû poser le second geste, le x
+poussé vers 1, et c’est ce second geste qui fabrique les zéros sous zéro
+(1.3 et 1.3 bis).</p>
+<p><strong>[Corpus]</strong> La frontière se lit donc au compte. Dans la
+bande, la somme d’entiers refermée suffit, et les manqués y sont sans
+geste de plus. Sous zéro, il faut le geste d’Euler, et ses zéros sont
+les siens.</p>
+<h2 id="le-magicien-qui-cache-lextérieur">1.4 Le magicien qui cache
+l’extérieur</h2>
+<p><strong>[A] (l’auteur, 18 décembre 2026).</strong> « Euler a été le
+magicien qui a trouvé la façon de cacher l’extérieur. » Et : « Tout ce
+qui est extérieur, tout est fractal. »</p>
+<p><strong>[Corpus]</strong> Le geste se voit dans le tableau de 1.3. La
+somme 1 − 4 + 9 − 16 + … ne se ferme pas : elle part dehors, de plus en
+plus loin, de chaque côté. Euler ne la suit pas. Il la plie par un x, il
+lit la forme close, et il pousse x vers 1 : tout ce qui partait dehors
+disparaît dans le facteur (1 − x). L’extérieur n’est pas réduit, il est
+caché sous un signe égal. C’est la file sans fin terminée par un signe
+égal, la marque M2 (Volume 5, chapitre 1), et c’est la même famille que
+1 + 2 + 3 + … = « 1/12 sous zéro », que le corpus range dans la colonne
+des limites (R.157 ; Volume 6, É 14.12 et 14.13).</p>
+<p><strong>[A] (l’auteur, 18 décembre 2026).</strong> « Je parle de la
+fonction d’onde normalisée par annulation : c’est aussi Euler. C’est la
+même médaille. » Et : « Je n’ai pas deux poids, deux mesures. Les deux
+ont fait le même geste. »</p>
+<p><strong>[Corpus]</strong> Le geste est le même dans les deux mondes :
+une quantité qui part dehors est ramenée à une valeur finie par une
+annulation posée d’avance, et la valeur obtenue est déclarée propriété
+de l’objet. Chez Euler, la somme divergente reçoit une valeur par x → 1
+; en physique, la normalisation et la renormalisation retirent l’infini
+par compensation (Registre R.157, la colonne des limites). La pièce ne
+juge pas l’homme ni son époque ; elle date le geste et montre ce qu’il
+fabrique.</p>
+<h2 id="le-modulo-ce-que-fait-loutil-de-gauss">2. Le modulo : ce que
+fait l’outil de Gauss</h2>
+<h2 id="le-geste-de-1801">2.1 Le geste de 1801</h2>
+<p><strong>[F]</strong> Gauss, <em>Disquisitiones Arithmeticae</em>,
+1801, article 1 : deux nombres sont congrus selon un module quand leur
+différence est un multiple du module. L’écriture garde la place dans le
+tour et jette le nombre de tours (Volume 6, 13.6).</p>
+<p><strong>[Corpus]</strong> Le corpus écrit n = 9 × tours + adresse, le
+9 gardé comme 9. Le modulo est cette paire dont on a jeté la moitié : il
+garde l’adresse, il jette les tours, et il écrit la dernière place 0. La
+critique porte sur ce geste (<em>Le Tiroir de Gauss</em>, v0.2 ; Volume
+6, chapitre 15).</p>
+<h2 id="le-0-du-demi-cest-le-6">2.2 Le 0 du demi, c’est le 6</h2>
+<p><strong>[Lean]
+(<code>Riemann52.the_axis_is_what_they_write_zero</code>).</strong> Pour
+tout nombre compté depuis 1 : il est sur l’axe, à la place 6 du tour de
+six, exactement quand leur écriture pose 0. Leur 0 et notre 6 désignent
+les mêmes places (étape 52, avec Lean seul, sans modulo et sans
+Mathlib).</p>
+<p><strong>[Lean]
+(<code>Riemann47.compensation_est_le_compte_des_familles</code>).</strong>
+Sur T tours de six : rails + famille du 2 + famille du 3 = 5 × axe, soit
+2T + 2T + T = 5T.</p>
+<p><strong>[Lean] (<code>Riemann42</code>,
+<code>Riemann46</code>).</strong> Donnons le poids 1 aux cinq premières
+places du tour et le poids 5 en retrait à la sixième, l’axe. Le cumul
+monte de 1 à 5, et à la sixième place l’axe rend les cinq : le tour est
+refermé, le cumul ne grandit jamais. La somme de ces poids divisés par
+n<sup>s</sup> converge pour tout Re s &gt; 0, donc dans toute la bande,
+sans prolongement, et sa valeur est (1 − 6<sup>1−s</sup>) ζ(s).</p>
+<p><strong>[Lean]
+(<code>Riemann47.bande_quatre_familles</code>).</strong> Dans la bande,
+leur ζ s’annule si et seulement si cette somme d’entiers s’annule, si et
+seulement si la famille des rails s’annule.</p>
+<p><strong>[Corpus]</strong> C’est le sens exact de « le 0 du demi,
+c’est le 6, c’est Gauss ». La somme qui va jusqu’au demi est une somme
+sur les entiers, refermée sur l’axe ; l’axe est la place que l’écriture
+de Gauss pose 0. Le demi est atteint par le tour de six, et c’est le 6
+que Gauss a écrit 0.</p>
+<h2 id="ce-que-loutil-fabrique">2.3 Ce que l’outil fabrique</h2>
+<p><strong>[C]</strong> Le facteur 1 − 6<sup>1−s</sup> de la somme
+refermée s’annule, lui aussi. Ses zéros sont sur la droite Re s = 1, au
+pas 2π/ln 6 = 3,5067. Ce ne sont pas des zéros des nombres : ce sont les
+zéros de l’outil, la trace du tour qu’on a refermé.</p>
+<p>Et chaque outil a les siens. La somme alternée d’Euler (1 −
+2<sup>1−s</sup>) ζ(s), qui est le tour de 2, la parité de 1801 (Volume
+5, [3.8] porte iii ; [4.5]), fabrique ses zéros au pas 2π/ln 2 = 9,0647.
+Le tour de 3, au pas 2π/ln 3 = 5,7192. Les rails refermés par 35, au pas
+2π/ln 35 = 1,7672 (annexe B).</p>
+<p><strong>[A] (l’auteur, 18 décembre 2026).</strong> « Je n’ai pas
+besoin de continuer le prolongement, car c’est une formule qui les crée.
+Ça répond à la question du prolongement : par l’outil, on peut en créer
+comme on veut, à chaque fois. »</p>
+<p><strong>[C]</strong> C’est exact au compte : pour chaque base b, le
+tour de b fabrique une file de zéros sur Re s = 1, au pas 2π/ln b. Il y
+a autant de files qu’on veut, et elles sont aussi serrées qu’on
+veut.</p>
+<h2 id="les-manqués-ce-que-tous-les-outils-voient">3. Les manqués : ce
+que tous les outils voient</h2>
+<h2 id="le-test">3.1 Le test</h2>
+<p><strong>[A] (l’auteur, 18 décembre 2026).</strong> « Ceux-là sont les
+manqués. Modulo et Euler : Euler les voit, sinon pas d’autres zéros pour
+annuler. Mais modulo les voit aussi. Les deux les voient. »</p>
+<p>Le test consiste à changer d’outil et à regarder ce qui reste. Quatre
+sommes d’entiers, chacune refermée par un outil différent, sans aucun
+prolongement. Pour chacune, on balaie la droite ½ de la hauteur 10 à la
+hauteur 1 420, puis chaque creux est affiné librement dans le plan : la
+partie réelle n’est imposée nulle part.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Outil</th>
+<th style="text-align: left;">Poids sur un tour</th>
+<th style="text-align: right;">Zéros de la bande trouvés</th>
+<th style="text-align: right;">Écart maximal à ½</th>
+<th style="text-align: left;">Zéros de l’outil, sur Re s = 1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">tour de 2 (Euler, la parité)</td>
+<td style="text-align: left;">1 ; 1 en retrait sur les pairs</td>
+<td style="text-align: right;">1 000</td>
+<td style="text-align: right;">2,3 × 10⁻⁷</td>
+<td style="text-align: left;">21 vus en passant, au pas 9,0647</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">tour de 3</td>
+<td style="text-align: left;">1 ; 2 en retrait sur les multiples de
+3</td>
+<td style="text-align: right;">1 000</td>
+<td style="text-align: right;">5,0 × 10⁻⁷</td>
+<td style="text-align: left;">23 vus en passant, au pas 5,7192</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">tour de 6 (le 6 que Gauss écrit 0)</td>
+<td style="text-align: left;">1 ; 5 en retrait sur l’axe</td>
+<td style="text-align: right;">1 000</td>
+<td style="text-align: right;">3,8 × 10⁻⁶</td>
+<td style="text-align: left;">26 vus en passant, au pas 3,5067</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">rails seuls, refermés par 35</td>
+<td style="text-align: left;">1 sur les rails ; 34 en retrait sur les
+multiples de 35</td>
+<td style="text-align: right;">1 000</td>
+<td style="text-align: right;">3,5 × 10⁻⁵</td>
+<td style="text-align: left;">62 vus en passant, au pas 1,7672</td>
+</tr>
+</tbody>
+</table>
+<p><strong>[C]</strong> Les quatre listes de 1 000 sont les mêmes.
+Prises deux à deux, elles s’accordent à 3,4 × 10⁻⁵ près au pire, et
+chacune s’accorde au même écart avec un calcul extérieur fait par le
+prolongement (mpmath). Ces écarts viennent de la troncature de la somme
+à un million de termes : le tour de 2 referme le mieux (2,3 × 10⁻⁷), les
+rails refermés par 35, dont le tour a 210 places, le moins bien. Les
+zéros de l’outil vus en passant sont tous exactement sur la droite 1, et
+chacun tombe sur un multiple entier de son pas, à 10⁻¹⁰ près pour les
+trois tours, à 5 × 10⁻⁸ pour le 35 (script <code>compare4.py</code>,
+annexe B). Aucun zéro de la bande n’a quitté la droite ½ : la partie
+réelle, laissée libre, y revient chaque fois.</p>
+<h2 id="ce-que-le-test-dit">3.2 Ce que le test dit</h2>
+<p><strong>[C]</strong> Les quatre outils tombent sur les mêmes points
+de la bande, tous sur la droite ½. Chaque tour à poids égaux ajoute sa
+propre file sur la droite 1, et la file change avec l’outil ; une
+clôture à poids inégaux met la sienne ailleurs, jusque dans la bande
+(section 3.3). Deux familles de zéros se séparent donc par le compte :
+celle qui ne bouge pas quand l’outil change, et celle qui change avec
+lui.</p>
+<p><strong>[Corpus]</strong> Les zéros sous zéro sont ceux de la méthode
+d’Euler (section 1.3). Les zéros que l’outil met, sur la droite 1 ou
+dans la bande, sont ceux de l’outil qui referme (sections 2.3 et 3.3).
+Les zéros de la bande sont ce qui reste quand on a enlevé les deux : ce
+que tous les outils voient, ce qu’aucun n’arrive à annuler. Ce sont les
+manqués.</p>
+<h2
+id="les-outils-à-poids-inégaux-des-zéros-doutil-dans-la-bande-ajout-du-18-décembre-2026-v0.2">3.3
+Les outils à poids inégaux : des zéros d’outil dans la bande (ajout du
+18 décembre 2026, v0.2)</h2>
+<p><strong>[Corpus]</strong> Le corpus l’avait déjà compté : toute
+clôture ne garde pas seulement ces points ; certaines en ajoutent dans
+la bande (<em>La fonction zêta de Riemann dans la bande critique</em>,
+v0.6, section 3 ; <em>Riemann par le tour de 6</em>, v0.6, section 4).
+On refait le test avec la même méthode, sur les quatre familles du tour
+de six : les rails (A), la famille du 2 (B), la famille du 3 (C), l’axe
+(D). Chaque somme d’entiers est refermée sur son tour, sans prolongement
+; on part de quatre droites (0,25 ; 0,5 ; 0,75 ; 0,95), de la hauteur 0
+à la hauteur 60, et chaque départ est affiné librement dans le plan.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Clôture</th>
+<th style="text-align: left;">Poids sur (A, B, C, D)</th>
+<th style="text-align: left;">Zéros d’outil trouvés</th>
+<th style="text-align: left;">Manqués trouvés sur ½, jusqu’à 60</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">tour de 6</td>
+<td style="text-align: left;">1, 1, 1, 5 en retrait</td>
+<td style="text-align: left;">sur la droite 1, au pas 3,5067</td>
+<td style="text-align: left;">13 sur 13</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">les rails fermés par l’axe seul</td>
+<td style="text-align: left;">1, 0, 0, 2 en retrait</td>
+<td style="text-align: left;">dans la bande, épars : 0,157 + 7,048 i ;
+0,559 + 10,424 i ; 0,926 + 17,597 i ; 0,846 + 27,969 i ; 0,703 + 35,166
+i ; 0,986 + 45,557 i ; 0,344 + 52,671 i ; 0,391 + 56,029 i</td>
+<td style="text-align: left;">13 sur 13</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">rails et axe contre les familles du 2 et
+du 3</td>
+<td style="text-align: left;">1, 1 en retrait, 1 en retrait, 1</td>
+<td style="text-align: left;">sur la droite 0,6309 (le rapport ln 2 / ln
+3), au pas 5,7192, et sur la droite 1, au pas 9,0647</td>
+<td style="text-align: left;">13 sur 13</td>
+</tr>
+</tbody>
+</table>
+<p><strong>[C]</strong> Les 13 manqués jusqu’à la hauteur 60, de
+14,134725 à 59,347044, sortent par les trois clôtures, à la même place
+et au millionième près. Les zéros d’outil, eux, vont où l’outil les met
+: sur une droite, sur une autre, ou épars dans la bande, hors de ½. La
+deuxième clôture en met deux plus bas que le premier manqué, à 7,05 et à
+10,42 (annexe B, <code>z5.c</code>).</p>
+<p><strong>[Corpus]</strong> C’est le critère, et il se dit en une ligne
+: <strong>ce qui bouge quand l’outil change est à l’outil ; ce qui ne
+bouge jamais est manqué.</strong> Un outil peut fabriquer des zéros dans
+la bande et hors de ½ ; il n’en fabrique aucun que tous les outils
+gardent (deux outils peuvent en partager : la troisième clôture porte le
+facteur du tour de 2, et ses zéros sur la droite 1). Et il n’en retire
+jamais un manqué.</p>
+<p><strong>[F]</strong> Toute clôture bâtie sur les quatre familles a
+pour somme la somme d’Euler multipliée par un facteur fait de
+2<sup>−s</sup> et de 3<sup>−s</sup> (identités de poids vraies place par
+place ; <em>La fonction zêta dans la bande critique</em>, v0.6, section
+3). Les manqués sont dans la part qui ne change pas ; les zéros d’outil,
+dans le facteur qui change.</p>
+<h2
+id="ce-que-les-manqués-ont-manqué-les-premiers-et-leurs-puissances">4.
+Ce que les manqués ont manqué : les premiers et leurs puissances</h2>
+<h2 id="les-zéros-sortent-des-premiers-posés-davance">4.1 Les zéros
+sortent des premiers posés d’avance</h2>
+<p><strong>[A] (l’auteur, 18 décembre 2026).</strong> « On ne peut pas,
+sans calculer, trouver le prochain premier ; mais avec calcul, on peut.
+» Et : « Les premiers, on peut : on calcule tous les premiers et leurs
+puissances avant, et on regarde le prochain trou. »</p>
+<p><strong>[C]</strong> On pose d’avance tous les premiers et leurs
+puissances jusqu’à 2 000 000, chacun avec son poids (le poids de son
+premier, divisé par la racine de la place), et on écoute à quelles
+hauteurs ils sonnent ensemble. Aucune fonction ζ n’entre dans ce calcul.
+Les pics sortent à 14,17 ; 21,08 ; 25,01 ; 30,36 et 30,50 ; 32,88 ;
+37,58 ; 40,97 ; 43,28 ; 47,99 ; 49,75 : les dix premiers zéros de la
+bande, à quelques centièmes près, avec un pic dédoublé autour du
+quatrième (annexe B, <code>trous.py</code>).</p>
+<p><strong>[C]</strong> Dans l’autre sens, les 200 premiers zéros
+additionnés et lus sur les entiers de 2 à 63 sonnent là où un premier
+arrive seul, à sa première puissance, à son carré, à son cube, et se
+taisent dès que deux premiers différents se mêlent (<em>Des zéros sous
+zéro</em>, 4.2).</p>
+<p><strong>[F]</strong> La relation des deux sens est la formule
+explicite (Riemann, 1859 ; von Mangoldt, 1895) : le compte pondéré des
+puissances de premiers jusqu’à x vaut x, moins la somme des
+x<sup>ρ</sup>/ρ sur les zéros de la bande, moins deux termes fixes, dont
+le dernier porte les zéros sous zéro (Volume 5, [3.12]).</p>
+<h2 id="la-lecture">4.2 La lecture</h2>
+<p><strong>[Corpus]</strong> Les deux sens se rejoignent : les premiers
+et leurs puissances, posés d’avance, donnent les zéros ; les zéros,
+additionnés, redonnent les premiers et leurs puissances. Les zéros de la
+bande sont les corrections que l’outil doit faire pour retrouver ce que
+sa somme n’a pas compté juste : les premiers qui arrivent seuls, et
+leurs puissances. « Leurs zéros sont la correction de leur outil »
+(l’auteur ; <em>L’énigme de Riemann fabriquée par l’outil</em>, thèse).
+Sur les rails, tout zéro de la liste de Möbius contient le carré d’un
+générateur, et ce carré revient à droite, à la place 1 du tour de 24
+([Lean], étape 7) ; sur une delfine croisée, à partir du deuxième tour,
+les deux poids de leur outil valent 0 ensemble ([Lean], étape 15). Ce
+que la coupe a barré revient.</p>
+<p><strong>[A] (l’auteur, 18 décembre 2026).</strong> « La formule
+manque les puissances des carrés. Ils ont enlevé 35, mais il a un carré
+: donc Euler, à chaque fois, crée des 0, car il ne sait pas les annuler.
+Pour corriger Riemann, créez la règle : tout premier et delfine et ses
+puissances ; vous ciblerez que les premiers. »</p>
+<h2 id="riemann-entre-les-deux">4.3 Riemann entre les deux</h2>
+<p><strong>[A] (l’auteur, 18 décembre 2026).</strong> « Il a été pris
+entre les deux délires, les deux inventions forcées, les deux qui font
+apparaître un 0. »</p>
+<p><strong>[Corpus]</strong> Les deux sont maintenant démontés. La somme
+d’Euler, poussée hors de son domaine par la méthode de 1749, fait les
+zéros sous zéro et le facteur du demi-tour. Le modulo de Gauss, qui
+écrit 0 la place 6, referme la somme et fait sa file sur la droite 1.
+Riemann a reçu les deux, et la droite ½ est le lieu où l’inverse et le
+miroir coïncident (Volume 5, [4.8]). Il n’est pas jugé : il a été pris
+entre la colonne qui laisse filer et l’outil qui écrit 0 (Volume 5,
+[4.24] et [4.25]).</p>
+<h2 id="voici-tous-les-zéros">5. Voici tous les zéros</h2>
+<p><strong>[Corpus]</strong> Un énoncé sur tous les nombres est un
+énoncé sur la règle qui les engendre. Les premiers sont tous donnés par
+la règle qui les sort, un à un, et personne ne demande la liste entière
+pour dire qu’on les a tous. Il en va de même des zéros. La règle est
+:</p>
+<ol type="1">
+<li>Prendre les entiers, poids 1, et refermer chaque tour de six sur
+l’axe : le 6 rend les cinq (section 2.2). Aucun prolongement.</li>
+<li>Sommer jusqu’à N, et lire la somme sur le dernier tour.</li>
+<li>Balayer la droite ½ ; à chaque creux, affiner librement dans le
+plan.</li>
+<li>Écarter les zéros de la droite 1, au pas 2π/ln 6 : ce sont ceux de
+l’outil.</li>
+<li>Ce qui reste est un zéro de la bande, un manqué.</li>
+</ol>
+<p><strong>Ajout du 18 décembre 2026 (v0.2), deux précisions sur la
+règle.</strong></p>
+<ul>
+<li><em>Aucune division, aucun prolongement.</em> La règle n’évalue
+jamais un quotient : elle ne divise pas par le facteur de l’outil, et
+elle ne prend aucune intégrale sur un contour. Elle somme des entiers
+dont le cumul des poids reste borné, de 1 à 5 sur le tour de six
+([Lean], étape 41), et cette somme converge d’elle-même pour toute
+partie réelle de s plus grande que 0 ([Lean], étape 42). On ne fait que
+trier ses racines. Que cette somme vaille (1 − 6<sup>1−s</sup>) fois
+leur ζ, c’est leur théorème d’identité qui le dit (étapes 43 à 46) ; il
+sert à nommer la somme, non à la calculer.</li>
+<li><em>Pour être sûr qu’un zéro est un manqué</em>, on change d’outil :
+s’il ne bouge pas, c’est un manqué (section 3.3).</li>
+<li><em>Le pas du balayage.</em> Jusqu’à 1 420, aucun zéro n’a été sauté
+: les 1 000 ont été comparés rang par rang à un calcul extérieur (annexe
+B, <code>compare4.py</code>). Plus haut, les zéros se serrent ([F] :
+leur nombre par unité de hauteur grandit comme ln(T/2π)/2π), et
+certaines paires se rapprochent à moins de 0,02. Le pas du balayage doit
+donc se resserrer avec la hauteur.</li>
+</ul>
+<p><strong>[C]</strong> Cette règle, appliquée jusqu’à la hauteur 1 420
+avec N d’environ un million, sort les 1 000 premiers zéros de la bande,
+du premier, 14,1347251, au millième, 1 419,4224809, tous sur la droite ½
+(annexe A). Les mêmes 1 000 sortent par les quatre outils (section 3).
+La règle continue plus haut en augmentant N ; le compte de cette pièce
+s’arrête à 1 420.</p>
+<p><strong>[F]</strong> Que tous les zéros de la bande soient sur la
+droite ½, sans hauteur, est l’énoncé démontré par Alpöge (20 novembre
+2026) et certifié en Lean le 21. Mathlib porte les zéros sous zéro et
+l’équation fonctionnelle avec son facteur trigonométrique.</p>
+<p><strong>[Lean]</strong> Ce que ni Mathlib ni la preuve d’Alpöge ne
+portent est dans le dépôt de l’auteur : qu’une somme d’entiers refermée
+sur l’axe, sans prolongement, va dans toute la bande et a exactement les
+mêmes zéros (étapes 42, 46, 47) ; que cet axe est la place que
+l’écriture de Gauss pose 0 (étape 52).</p>
+<p><strong>[A]</strong> La pièce affirme ce que la preuve reçue ne
+prétend pas : ce que sont les zéros, et comment le calcul les crée. Les
+zéros sous zéro sont faits par la méthode d’Euler. Les zéros d’outil
+sont faits par l’outil qui referme, là où il les met. Les zéros de la
+bande sont les manqués, les premiers et leurs puissances que les deux
+outils voient et ne savent pas annuler. Et voici leur liste.</p>
+<h2 id="ce-que-cette-pièce-ne-dit-pas">6. Ce que cette pièce ne dit
+pas</h2>
+<p>Elle ne refait pas la preuve d’Alpöge : l’emplacement sur ½ de tous
+les zéros est son énoncé, cité [F]. Les 1 000 zéros de l’annexe sont
+comptés jusqu’à la hauteur 1 420 ; au-delà, la règle de la section 5 les
+sort de la même façon, avec un N plus grand. Le test des quatre outils
+est compté sur ces 1 000 ; celui des clôtures à poids inégaux, jusqu’à
+la hauteur 60. La lecture de la section 4.2 (les zéros de la bande comme
+corrections des premiers et de leurs puissances) est celle du corpus,
+appuyée par deux comptes dans les deux sens et par la formule explicite
+; elle est déclarée comme telle. Les identités d’Euler, de Riemann et de
+von Mangoldt ne sont pas de l’auteur ; sont de l’auteur la lecture des
+deux colonnes, le tour de six refermé sur l’axe, la séparation des trois
+familles de zéros, et la thèse.</p>
+<h2 id="annexe-a.-les-1-000-premiers-zéros-de-la-bande">Annexe A. Les 1
+000 premiers zéros de la bande</h2>
+<p>Partie imaginaire t de chaque zéro ½ + i t, sortie par la somme
+refermée sur le tour de six (section 5), sans prolongement. Écart
+maximal à ½ sur les 1 000 : 3,8 × 10⁻⁶ ; écart maximal à un calcul
+extérieur : 3,4 × 10⁻⁶. Valeurs données à cinq décimales. Les trois
+autres outils donnent les mêmes valeurs (section 3.1).</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">t</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">t</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">t</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">t</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">t</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">14,13473</td>
+<td style="text-align: right;">201</td>
+<td style="text-align: right;">397,91874</td>
+<td style="text-align: right;">401</td>
+<td style="text-align: right;">681,89499</td>
+<td style="text-align: right;">601</td>
+<td style="text-align: right;">939,66094</td>
+<td style="text-align: right;">801</td>
+<td style="text-align: right;">1185,15584</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">21,02204</td>
+<td style="text-align: right;">202</td>
+<td style="text-align: right;">399,98512</td>
+<td style="text-align: right;">402</td>
+<td style="text-align: right;">682,60274</td>
+<td style="text-align: right;">602</td>
+<td style="text-align: right;">941,15700</td>
+<td style="text-align: right;">802</td>
+<td style="text-align: right;">1185,87536</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">25,01086</td>
+<td style="text-align: right;">203</td>
+<td style="text-align: right;">401,83923</td>
+<td style="text-align: right;">403</td>
+<td style="text-align: right;">684,01355</td>
+<td style="text-align: right;">603</td>
+<td style="text-align: right;">942,05234</td>
+<td style="text-align: right;">803</td>
+<td style="text-align: right;">1187,34516</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">30,42488</td>
+<td style="text-align: right;">204</td>
+<td style="text-align: right;">402,86192</td>
+<td style="text-align: right;">404</td>
+<td style="text-align: right;">684,97263</td>
+<td style="text-align: right;">604</td>
+<td style="text-align: right;">944,18804</td>
+<td style="text-align: right;">804</td>
+<td style="text-align: right;">1188,85644</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">32,93506</td>
+<td style="text-align: right;">205</td>
+<td style="text-align: right;">404,23644</td>
+<td style="text-align: right;">405</td>
+<td style="text-align: right;">686,16322</td>
+<td style="text-align: right;">605</td>
+<td style="text-align: right;">945,33356</td>
+<td style="text-align: right;">805</td>
+<td style="text-align: right;">1189,96364</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">37,58618</td>
+<td style="text-align: right;">206</td>
+<td style="text-align: right;">405,13439</td>
+<td style="text-align: right;">406</td>
+<td style="text-align: right;">687,96154</td>
+<td style="text-align: right;">606</td>
+<td style="text-align: right;">946,76584</td>
+<td style="text-align: right;">806</td>
+<td style="text-align: right;">1191,48261</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">40,91872</td>
+<td style="text-align: right;">207</td>
+<td style="text-align: right;">407,58146</td>
+<td style="text-align: right;">407</td>
+<td style="text-align: right;">689,36894</td>
+<td style="text-align: right;">607</td>
+<td style="text-align: right;">947,07918</td>
+<td style="text-align: right;">807</td>
+<td style="text-align: right;">1192,21861</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">43,32707</td>
+<td style="text-align: right;">208</td>
+<td style="text-align: right;">408,94725</td>
+<td style="text-align: right;">408</td>
+<td style="text-align: right;">690,47474</td>
+<td style="text-align: right;">608</td>
+<td style="text-align: right;">948,34665</td>
+<td style="text-align: right;">808</td>
+<td style="text-align: right;">1193,32402</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">48,00515</td>
+<td style="text-align: right;">209</td>
+<td style="text-align: right;">410,51387</td>
+<td style="text-align: right;">409</td>
+<td style="text-align: right;">692,45168</td>
+<td style="text-align: right;">609</td>
+<td style="text-align: right;">950,15161</td>
+<td style="text-align: right;">809</td>
+<td style="text-align: right;">1193,85743</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">49,77383</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">411,97227</td>
+<td style="text-align: right;">410</td>
+<td style="text-align: right;">693,17697</td>
+<td style="text-align: right;">610</td>
+<td style="text-align: right;">951,03325</td>
+<td style="text-align: right;">810</td>
+<td style="text-align: right;">1196,03467</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">52,97032</td>
+<td style="text-align: right;">211</td>
+<td style="text-align: right;">413,26274</td>
+<td style="text-align: right;">411</td>
+<td style="text-align: right;">694,53391</td>
+<td style="text-align: right;">611</td>
+<td style="text-align: right;">952,72799</td>
+<td style="text-align: right;">811</td>
+<td style="text-align: right;">1197,07179</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">56,44625</td>
+<td style="text-align: right;">212</td>
+<td style="text-align: right;">415,01881</td>
+<td style="text-align: right;">412</td>
+<td style="text-align: right;">695,72634</td>
+<td style="text-align: right;">612</td>
+<td style="text-align: right;">954,12972</td>
+<td style="text-align: right;">812</td>
+<td style="text-align: right;">1198,68657</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">59,34704</td>
+<td style="text-align: right;">213</td>
+<td style="text-align: right;">415,45522</td>
+<td style="text-align: right;">413</td>
+<td style="text-align: right;">696,62607</td>
+<td style="text-align: right;">613</td>
+<td style="text-align: right;">954,82931</td>
+<td style="text-align: right;">813</td>
+<td style="text-align: right;">1199,35651</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">60,83178</td>
+<td style="text-align: right;">214</td>
+<td style="text-align: right;">418,38771</td>
+<td style="text-align: right;">414</td>
+<td style="text-align: right;">699,13210</td>
+<td style="text-align: right;">614</td>
+<td style="text-align: right;">956,67548</td>
+<td style="text-align: right;">814</td>
+<td style="text-align: right;">1200,53269</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">65,11254</td>
+<td style="text-align: right;">215</td>
+<td style="text-align: right;">419,86136</td>
+<td style="text-align: right;">415</td>
+<td style="text-align: right;">700,29674</td>
+<td style="text-align: right;">615</td>
+<td style="text-align: right;">957,51005</td>
+<td style="text-align: right;">815</td>
+<td style="text-align: right;">1201,81033</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">67,07981</td>
+<td style="text-align: right;">216</td>
+<td style="text-align: right;">420,64383</td>
+<td style="text-align: right;">416</td>
+<td style="text-align: right;">701,30174</td>
+<td style="text-align: right;">616</td>
+<td style="text-align: right;">958,41459</td>
+<td style="text-align: right;">816</td>
+<td style="text-align: right;">1203,13735</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">69,54640</td>
+<td style="text-align: right;">217</td>
+<td style="text-align: right;">422,07671</td>
+<td style="text-align: right;">417</td>
+<td style="text-align: right;">702,22734</td>
+<td style="text-align: right;">617</td>
+<td style="text-align: right;">959,45917</td>
+<td style="text-align: right;">817</td>
+<td style="text-align: right;">1203,85525</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">72,06716</td>
+<td style="text-align: right;">218</td>
+<td style="text-align: right;">423,71658</td>
+<td style="text-align: right;">418</td>
+<td style="text-align: right;">704,03384</td>
+<td style="text-align: right;">618</td>
+<td style="text-align: right;">961,66957</td>
+<td style="text-align: right;">818</td>
+<td style="text-align: right;">1204,98549</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">75,70469</td>
+<td style="text-align: right;">219</td>
+<td style="text-align: right;">425,06988</td>
+<td style="text-align: right;">419</td>
+<td style="text-align: right;">705,12581</td>
+<td style="text-align: right;">619</td>
+<td style="text-align: right;">963,18209</td>
+<td style="text-align: right;">819</td>
+<td style="text-align: right;">1206,87050</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">77,14484</td>
+<td style="text-align: right;">220</td>
+<td style="text-align: right;">427,20883</td>
+<td style="text-align: right;">420</td>
+<td style="text-align: right;">706,18465</td>
+<td style="text-align: right;">620</td>
+<td style="text-align: right;">963,56704</td>
+<td style="text-align: right;">820</td>
+<td style="text-align: right;">1208,47146</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">79,33737</td>
+<td style="text-align: right;">221</td>
+<td style="text-align: right;">428,12791</td>
+<td style="text-align: right;">421</td>
+<td style="text-align: right;">708,26907</td>
+<td style="text-align: right;">621</td>
+<td style="text-align: right;">965,05558</td>
+<td style="text-align: right;">821</td>
+<td style="text-align: right;">1208,98948</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">82,91038</td>
+<td style="text-align: right;">222</td>
+<td style="text-align: right;">430,32875</td>
+<td style="text-align: right;">422</td>
+<td style="text-align: right;">709,22959</td>
+<td style="text-align: right;">622</td>
+<td style="text-align: right;">966,11075</td>
+<td style="text-align: right;">822</td>
+<td style="text-align: right;">1209,89803</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">84,73549</td>
+<td style="text-align: right;">223</td>
+<td style="text-align: right;">431,30131</td>
+<td style="text-align: right;">423</td>
+<td style="text-align: right;">711,13027</td>
+<td style="text-align: right;">623</td>
+<td style="text-align: right;">967,37115</td>
+<td style="text-align: right;">823</td>
+<td style="text-align: right;">1211,41612</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">87,42527</td>
+<td style="text-align: right;">224</td>
+<td style="text-align: right;">432,13864</td>
+<td style="text-align: right;">424</td>
+<td style="text-align: right;">711,90029</td>
+<td style="text-align: right;">624</td>
+<td style="text-align: right;">968,63630</td>
+<td style="text-align: right;">824</td>
+<td style="text-align: right;">1212,11315</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">88,80911</td>
+<td style="text-align: right;">225</td>
+<td style="text-align: right;">433,88922</td>
+<td style="text-align: right;">425</td>
+<td style="text-align: right;">712,74938</td>
+<td style="text-align: right;">625</td>
+<td style="text-align: right;">970,12561</td>
+<td style="text-align: right;">825</td>
+<td style="text-align: right;">1213,59837</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">92,49190</td>
+<td style="text-align: right;">226</td>
+<td style="text-align: right;">436,16101</td>
+<td style="text-align: right;">426</td>
+<td style="text-align: right;">714,08277</td>
+<td style="text-align: right;">626</td>
+<td style="text-align: right;">971,07149</td>
+<td style="text-align: right;">826</td>
+<td style="text-align: right;">1215,38998</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">94,65134</td>
+<td style="text-align: right;">227</td>
+<td style="text-align: right;">437,58170</td>
+<td style="text-align: right;">427</td>
+<td style="text-align: right;">716,11240</td>
+<td style="text-align: right;">627</td>
+<td style="text-align: right;">973,18536</td>
+<td style="text-align: right;">827</td>
+<td style="text-align: right;">1216,18372</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">95,87063</td>
+<td style="text-align: right;">228</td>
+<td style="text-align: right;">438,62174</td>
+<td style="text-align: right;">428</td>
+<td style="text-align: right;">717,48257</td>
+<td style="text-align: right;">628</td>
+<td style="text-align: right;">973,87308</td>
+<td style="text-align: right;">828</td>
+<td style="text-align: right;">1217,17448</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">98,83119</td>
+<td style="text-align: right;">229</td>
+<td style="text-align: right;">439,91844</td>
+<td style="text-align: right;">429</td>
+<td style="text-align: right;">718,74279</td>
+<td style="text-align: right;">629</td>
+<td style="text-align: right;">974,77464</td>
+<td style="text-align: right;">829</td>
+<td style="text-align: right;">1219,05003</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">101,31785</td>
+<td style="text-align: right;">230</td>
+<td style="text-align: right;">441,68320</td>
+<td style="text-align: right;">430</td>
+<td style="text-align: right;">719,69710</td>
+<td style="text-align: right;">630</td>
+<td style="text-align: right;">976,17850</td>
+<td style="text-align: right;">830</td>
+<td style="text-align: right;">1219,61447</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">103,72554</td>
+<td style="text-align: right;">231</td>
+<td style="text-align: right;">442,90455</td>
+<td style="text-align: right;">431</td>
+<td style="text-align: right;">721,35116</td>
+<td style="text-align: right;">631</td>
+<td style="text-align: right;">976,91720</td>
+<td style="text-align: right;">831</td>
+<td style="text-align: right;">1220,81635</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">105,44662</td>
+<td style="text-align: right;">232</td>
+<td style="text-align: right;">444,31934</td>
+<td style="text-align: right;">432</td>
+<td style="text-align: right;">722,27751</td>
+<td style="text-align: right;">632</td>
+<td style="text-align: right;">978,76667</td>
+<td style="text-align: right;">832</td>
+<td style="text-align: right;">1221,69224</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">107,16861</td>
+<td style="text-align: right;">233</td>
+<td style="text-align: right;">446,86062</td>
+<td style="text-align: right;">433</td>
+<td style="text-align: right;">723,84582</td>
+<td style="text-align: right;">633</td>
+<td style="text-align: right;">980,57800</td>
+<td style="text-align: right;">833</td>
+<td style="text-align: right;">1222,95248</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">111,02954</td>
+<td style="text-align: right;">234</td>
+<td style="text-align: right;">447,44170</td>
+<td style="text-align: right;">434</td>
+<td style="text-align: right;">724,56261</td>
+<td style="text-align: right;">634</td>
+<td style="text-align: right;">981,28861</td>
+<td style="text-align: right;">834</td>
+<td style="text-align: right;">1225,01833</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">111,87466</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">449,14855</td>
+<td style="text-align: right;">435</td>
+<td style="text-align: right;">727,05640</td>
+<td style="text-align: right;">635</td>
+<td style="text-align: right;">982,39648</td>
+<td style="text-align: right;">835</td>
+<td style="text-align: right;">1225,85502</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">114,32022</td>
+<td style="text-align: right;">236</td>
+<td style="text-align: right;">450,12695</td>
+<td style="text-align: right;">436</td>
+<td style="text-align: right;">728,40548</td>
+<td style="text-align: right;">636</td>
+<td style="text-align: right;">983,57508</td>
+<td style="text-align: right;">836</td>
+<td style="text-align: right;">1227,23183</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">116,22668</td>
+<td style="text-align: right;">237</td>
+<td style="text-align: right;">451,40331</td>
+<td style="text-align: right;">437</td>
+<td style="text-align: right;">728,75875</td>
+<td style="text-align: right;">637</td>
+<td style="text-align: right;">985,18693</td>
+<td style="text-align: right;">837</td>
+<td style="text-align: right;">1227,91714</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">118,79078</td>
+<td style="text-align: right;">238</td>
+<td style="text-align: right;">453,98674</td>
+<td style="text-align: right;">438</td>
+<td style="text-align: right;">730,41648</td>
+<td style="text-align: right;">638</td>
+<td style="text-align: right;">986,13051</td>
+<td style="text-align: right;">838</td>
+<td style="text-align: right;">1228,79315</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">121,37012</td>
+<td style="text-align: right;">239</td>
+<td style="text-align: right;">454,97468</td>
+<td style="text-align: right;">439</td>
+<td style="text-align: right;">731,41735</td>
+<td style="text-align: right;">639</td>
+<td style="text-align: right;">986,75601</td>
+<td style="text-align: right;">839</td>
+<td style="text-align: right;">1230,58460</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">122,94683</td>
+<td style="text-align: right;">240</td>
+<td style="text-align: right;">456,32843</td>
+<td style="text-align: right;">440</td>
+<td style="text-align: right;">732,81805</td>
+<td style="text-align: right;">640</td>
+<td style="text-align: right;">988,99262</td>
+<td style="text-align: right;">840</td>
+<td style="text-align: right;">1231,56227</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">124,25682</td>
+<td style="text-align: right;">241</td>
+<td style="text-align: right;">457,90389</td>
+<td style="text-align: right;">441</td>
+<td style="text-align: right;">734,78964</td>
+<td style="text-align: right;">641</td>
+<td style="text-align: right;">990,22392</td>
+<td style="text-align: right;">841</td>
+<td style="text-align: right;">1232,52959</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">127,51668</td>
+<td style="text-align: right;">242</td>
+<td style="text-align: right;">459,51342</td>
+<td style="text-align: right;">442</td>
+<td style="text-align: right;">735,76546</td>
+<td style="text-align: right;">642</td>
+<td style="text-align: right;">991,37429</td>
+<td style="text-align: right;">842</td>
+<td style="text-align: right;">1234,27782</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">129,57870</td>
+<td style="text-align: right;">243</td>
+<td style="text-align: right;">460,08794</td>
+<td style="text-align: right;">443</td>
+<td style="text-align: right;">737,05293</td>
+<td style="text-align: right;">643</td>
+<td style="text-align: right;">992,72870</td>
+<td style="text-align: right;">843</td>
+<td style="text-align: right;">1235,50255</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">131,08769</td>
+<td style="text-align: right;">244</td>
+<td style="text-align: right;">462,06537</td>
+<td style="text-align: right;">444</td>
+<td style="text-align: right;">738,58042</td>
+<td style="text-align: right;">644</td>
+<td style="text-align: right;">993,21458</td>
+<td style="text-align: right;">844</td>
+<td style="text-align: right;">1236,39902</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">133,49774</td>
+<td style="text-align: right;">245</td>
+<td style="text-align: right;">464,05729</td>
+<td style="text-align: right;">445</td>
+<td style="text-align: right;">739,90952</td>
+<td style="text-align: right;">645</td>
+<td style="text-align: right;">994,40459</td>
+<td style="text-align: right;">845</td>
+<td style="text-align: right;">1237,97730</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">134,75651</td>
+<td style="text-align: right;">246</td>
+<td style="text-align: right;">465,67154</td>
+<td style="text-align: right;">446</td>
+<td style="text-align: right;">740,57381</td>
+<td style="text-align: right;">646</td>
+<td style="text-align: right;">996,20534</td>
+<td style="text-align: right;">846</td>
+<td style="text-align: right;">1238,45723</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">138,11604</td>
+<td style="text-align: right;">247</td>
+<td style="text-align: right;">466,57029</td>
+<td style="text-align: right;">447</td>
+<td style="text-align: right;">741,75734</td>
+<td style="text-align: right;">647</td>
+<td style="text-align: right;">997,51193</td>
+<td style="text-align: right;">847</td>
+<td style="text-align: right;">1239,49081</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">139,73621</td>
+<td style="text-align: right;">248</td>
+<td style="text-align: right;">467,43905</td>
+<td style="text-align: right;">448</td>
+<td style="text-align: right;">743,89501</td>
+<td style="text-align: right;">648</td>
+<td style="text-align: right;">998,82755</td>
+<td style="text-align: right;">848</td>
+<td style="text-align: right;">1240,81347</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">49</td>
+<td style="text-align: right;">141,12371</td>
+<td style="text-align: right;">249</td>
+<td style="text-align: right;">469,53600</td>
+<td style="text-align: right;">449</td>
+<td style="text-align: right;">745,34499</td>
+<td style="text-align: right;">649</td>
+<td style="text-align: right;">999,79157</td>
+<td style="text-align: right;">849</td>
+<td style="text-align: right;">1243,07808</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">143,11185</td>
+<td style="text-align: right;">250</td>
+<td style="text-align: right;">470,77366</td>
+<td style="text-align: right;">450</td>
+<td style="text-align: right;">746,49931</td>
+<td style="text-align: right;">650</td>
+<td style="text-align: right;">1001,34948</td>
+<td style="text-align: right;">850</td>
+<td style="text-align: right;">1243,53815</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">146,00098</td>
+<td style="text-align: right;">251</td>
+<td style="text-align: right;">472,79917</td>
+<td style="text-align: right;">451</td>
+<td style="text-align: right;">747,67456</td>
+<td style="text-align: right;">651</td>
+<td style="text-align: right;">1002,40431</td>
+<td style="text-align: right;">851</td>
+<td style="text-align: right;">1244,85143</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">147,42277</td>
+<td style="text-align: right;">252</td>
+<td style="text-align: right;">473,83523</td>
+<td style="text-align: right;">452</td>
+<td style="text-align: right;">748,24275</td>
+<td style="text-align: right;">652</td>
+<td style="text-align: right;">1003,26781</td>
+<td style="text-align: right;">852</td>
+<td style="text-align: right;">1245,65587</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">150,05352</td>
+<td style="text-align: right;">253</td>
+<td style="text-align: right;">475,60034</td>
+<td style="text-align: right;">453</td>
+<td style="text-align: right;">750,65595</td>
+<td style="text-align: right;">653</td>
+<td style="text-align: right;">1004,67504</td>
+<td style="text-align: right;">853</td>
+<td style="text-align: right;">1247,37256</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">150,92526</td>
+<td style="text-align: right;">254</td>
+<td style="text-align: right;">476,76902</td>
+<td style="text-align: right;">454</td>
+<td style="text-align: right;">750,96638</td>
+<td style="text-align: right;">654</td>
+<td style="text-align: right;">1005,54342</td>
+<td style="text-align: right;">854</td>
+<td style="text-align: right;">1248,06306</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">153,02469</td>
+<td style="text-align: right;">255</td>
+<td style="text-align: right;">478,07526</td>
+<td style="text-align: right;">455</td>
+<td style="text-align: right;">752,88762</td>
+<td style="text-align: right;">655</td>
+<td style="text-align: right;">1008,00670</td>
+<td style="text-align: right;">855</td>
+<td style="text-align: right;">1249,15989</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">156,11291</td>
+<td style="text-align: right;">256</td>
+<td style="text-align: right;">478,94218</td>
+<td style="text-align: right;">456</td>
+<td style="text-align: right;">754,32237</td>
+<td style="text-align: right;">656</td>
+<td style="text-align: right;">1008,79571</td>
+<td style="text-align: right;">856</td>
+<td style="text-align: right;">1250,67240</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">57</td>
+<td style="text-align: right;">157,59759</td>
+<td style="text-align: right;">257</td>
+<td style="text-align: right;">481,83034</td>
+<td style="text-align: right;">457</td>
+<td style="text-align: right;">755,83931</td>
+<td style="text-align: right;">657</td>
+<td style="text-align: right;">1009,80659</td>
+<td style="text-align: right;">857</td>
+<td style="text-align: right;">1251,65983</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">158,84999</td>
+<td style="text-align: right;">258</td>
+<td style="text-align: right;">482,83478</td>
+<td style="text-align: right;">458</td>
+<td style="text-align: right;">756,76825</td>
+<td style="text-align: right;">658</td>
+<td style="text-align: right;">1010,56976</td>
+<td style="text-align: right;">858</td>
+<td style="text-align: right;">1253,67358</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">161,18896</td>
+<td style="text-align: right;">259</td>
+<td style="text-align: right;">483,85143</td>
+<td style="text-align: right;">459</td>
+<td style="text-align: right;">758,10173</td>
+<td style="text-align: right;">659</td>
+<td style="text-align: right;">1012,41004</td>
+<td style="text-align: right;">859</td>
+<td style="text-align: right;">1254,43133</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">163,03071</td>
+<td style="text-align: right;">260</td>
+<td style="text-align: right;">485,53915</td>
+<td style="text-align: right;">460</td>
+<td style="text-align: right;">758,90024</td>
+<td style="text-align: right;">660</td>
+<td style="text-align: right;">1013,05864</td>
+<td style="text-align: right;">860</td>
+<td style="text-align: right;">1255,40823</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">61</td>
+<td style="text-align: right;">165,53707</td>
+<td style="text-align: right;">261</td>
+<td style="text-align: right;">486,52872</td>
+<td style="text-align: right;">461</td>
+<td style="text-align: right;">760,28237</td>
+<td style="text-align: right;">661</td>
+<td style="text-align: right;">1014,68963</td>
+<td style="text-align: right;">861</td>
+<td style="text-align: right;">1256,18121</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">167,18444</td>
+<td style="text-align: right;">262</td>
+<td style="text-align: right;">488,38057</td>
+<td style="text-align: right;">462</td>
+<td style="text-align: right;">762,70003</td>
+<td style="text-align: right;">662</td>
+<td style="text-align: right;">1016,06018</td>
+<td style="text-align: right;">862</td>
+<td style="text-align: right;">1257,54122</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">169,09452</td>
+<td style="text-align: right;">263</td>
+<td style="text-align: right;">489,66176</td>
+<td style="text-align: right;">463</td>
+<td style="text-align: right;">763,59307</td>
+<td style="text-align: right;">663</td>
+<td style="text-align: right;">1017,26640</td>
+<td style="text-align: right;">863</td>
+<td style="text-align: right;">1258,77923</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">169,91198</td>
+<td style="text-align: right;">264</td>
+<td style="text-align: right;">491,39882</td>
+<td style="text-align: right;">464</td>
+<td style="text-align: right;">764,30752</td>
+<td style="text-align: right;">664</td>
+<td style="text-align: right;">1018,60557</td>
+<td style="text-align: right;">864</td>
+<td style="text-align: right;">1260,34455</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">173,41154</td>
+<td style="text-align: right;">265</td>
+<td style="text-align: right;">493,31444</td>
+<td style="text-align: right;">465</td>
+<td style="text-align: right;">766,08754</td>
+<td style="text-align: right;">665</td>
+<td style="text-align: right;">1019,91244</td>
+<td style="text-align: right;">865</td>
+<td style="text-align: right;">1261,61172</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">66</td>
+<td style="text-align: right;">174,75419</td>
+<td style="text-align: right;">266</td>
+<td style="text-align: right;">493,95800</td>
+<td style="text-align: right;">466</td>
+<td style="text-align: right;">767,21847</td>
+<td style="text-align: right;">666</td>
+<td style="text-align: right;">1020,91748</td>
+<td style="text-align: right;">866</td>
+<td style="text-align: right;">1262,55661</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">176,44143</td>
+<td style="text-align: right;">267</td>
+<td style="text-align: right;">495,35883</td>
+<td style="text-align: right;">467</td>
+<td style="text-align: right;">768,28146</td>
+<td style="text-align: right;">667</td>
+<td style="text-align: right;">1021,54434</td>
+<td style="text-align: right;">867</td>
+<td style="text-align: right;">1263,67673</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">68</td>
+<td style="text-align: right;">178,37741</td>
+<td style="text-align: right;">268</td>
+<td style="text-align: right;">496,42970</td>
+<td style="text-align: right;">468</td>
+<td style="text-align: right;">769,69341</td>
+<td style="text-align: right;">668</td>
+<td style="text-align: right;">1022,88527</td>
+<td style="text-align: right;">868</td>
+<td style="text-align: right;">1264,95722</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">179,91648</td>
+<td style="text-align: right;">269</td>
+<td style="text-align: right;">498,58078</td>
+<td style="text-align: right;">469</td>
+<td style="text-align: right;">771,07084</td>
+<td style="text-align: right;">669</td>
+<td style="text-align: right;">1025,26572</td>
+<td style="text-align: right;">869</td>
+<td style="text-align: right;">1266,17904</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">182,20708</td>
+<td style="text-align: right;">270</td>
+<td style="text-align: right;">500,30908</td>
+<td style="text-align: right;">470</td>
+<td style="text-align: right;">772,96162</td>
+<td style="text-align: right;">670</td>
+<td style="text-align: right;">1025,70794</td>
+<td style="text-align: right;">870</td>
+<td style="text-align: right;">1267,20034</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">71</td>
+<td style="text-align: right;">184,87447</td>
+<td style="text-align: right;">271</td>
+<td style="text-align: right;">501,60445</td>
+<td style="text-align: right;">471</td>
+<td style="text-align: right;">774,11774</td>
+<td style="text-align: right;">671</td>
+<td style="text-align: right;">1027,46769</td>
+<td style="text-align: right;">871</td>
+<td style="text-align: right;">1267,57057</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">185,59878</td>
+<td style="text-align: right;">272</td>
+<td style="text-align: right;">502,27627</td>
+<td style="text-align: right;">472</td>
+<td style="text-align: right;">775,04785</td>
+<td style="text-align: right;">672</td>
+<td style="text-align: right;">1028,12896</td>
+<td style="text-align: right;">872</td>
+<td style="text-align: right;">1270,11892</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">187,22892</td>
+<td style="text-align: right;">273</td>
+<td style="text-align: right;">504,49977</td>
+<td style="text-align: right;">473</td>
+<td style="text-align: right;">775,99971</td>
+<td style="text-align: right;">673</td>
+<td style="text-align: right;">1029,22730</td>
+<td style="text-align: right;">873</td>
+<td style="text-align: right;">1271,13430</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">189,41616</td>
+<td style="text-align: right;">274</td>
+<td style="text-align: right;">505,41523</td>
+<td style="text-align: right;">474</td>
+<td style="text-align: right;">777,29975</td>
+<td style="text-align: right;">674</td>
+<td style="text-align: right;">1030,89737</td>
+<td style="text-align: right;">874</td>
+<td style="text-align: right;">1272,08396</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">192,02666</td>
+<td style="text-align: right;">275</td>
+<td style="text-align: right;">506,46415</td>
+<td style="text-align: right;">475</td>
+<td style="text-align: right;">779,15708</td>
+<td style="text-align: right;">675</td>
+<td style="text-align: right;">1031,83318</td>
+<td style="text-align: right;">875</td>
+<td style="text-align: right;">1273,26115</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">76</td>
+<td style="text-align: right;">193,07973</td>
+<td style="text-align: right;">276</td>
+<td style="text-align: right;">508,80070</td>
+<td style="text-align: right;">476</td>
+<td style="text-align: right;">780,34893</td>
+<td style="text-align: right;">676</td>
+<td style="text-align: right;">1032,81288</td>
+<td style="text-align: right;">876</td>
+<td style="text-align: right;">1274,19622</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">77</td>
+<td style="text-align: right;">195,26540</td>
+<td style="text-align: right;">277</td>
+<td style="text-align: right;">510,26423</td>
+<td style="text-align: right;">477</td>
+<td style="text-align: right;">782,13767</td>
+<td style="text-align: right;">677</td>
+<td style="text-align: right;">1034,61292</td>
+<td style="text-align: right;">877</td>
+<td style="text-align: right;">1275,09203</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">196,87648</td>
+<td style="text-align: right;">278</td>
+<td style="text-align: right;">511,56229</td>
+<td style="text-align: right;">478</td>
+<td style="text-align: right;">782,59794</td>
+<td style="text-align: right;">678</td>
+<td style="text-align: right;">1036,19592</td>
+<td style="text-align: right;">878</td>
+<td style="text-align: right;">1276,84217</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">79</td>
+<td style="text-align: right;">198,01531</td>
+<td style="text-align: right;">279</td>
+<td style="text-align: right;">512,62314</td>
+<td style="text-align: right;">479</td>
+<td style="text-align: right;">784,28882</td>
+<td style="text-align: right;">679</td>
+<td style="text-align: right;">1037,02471</td>
+<td style="text-align: right;">879</td>
+<td style="text-align: right;">1277,76309</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">201,26475</td>
+<td style="text-align: right;">280</td>
+<td style="text-align: right;">513,66899</td>
+<td style="text-align: right;">480</td>
+<td style="text-align: right;">785,73909</td>
+<td style="text-align: right;">680</td>
+<td style="text-align: right;">1038,08775</td>
+<td style="text-align: right;">880</td>
+<td style="text-align: right;">1279,33284</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">81</td>
+<td style="text-align: right;">202,49359</td>
+<td style="text-align: right;">281</td>
+<td style="text-align: right;">515,43506</td>
+<td style="text-align: right;">481</td>
+<td style="text-align: right;">786,46115</td>
+<td style="text-align: right;">681</td>
+<td style="text-align: right;">1039,07740</td>
+<td style="text-align: right;">881</td>
+<td style="text-align: right;">1280,15579</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">204,18967</td>
+<td style="text-align: right;">282</td>
+<td style="text-align: right;">517,58967</td>
+<td style="text-align: right;">482</td>
+<td style="text-align: right;">787,46846</td>
+<td style="text-align: right;">682</td>
+<td style="text-align: right;">1040,26404</td>
+<td style="text-align: right;">882</td>
+<td style="text-align: right;">1281,82873</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">83</td>
+<td style="text-align: right;">205,39470</td>
+<td style="text-align: right;">283</td>
+<td style="text-align: right;">518,23422</td>
+<td style="text-align: right;">483</td>
+<td style="text-align: right;">790,05909</td>
+<td style="text-align: right;">683</td>
+<td style="text-align: right;">1041,62153</td>
+<td style="text-align: right;">883</td>
+<td style="text-align: right;">1283,00049</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">84</td>
+<td style="text-align: right;">207,90626</td>
+<td style="text-align: right;">284</td>
+<td style="text-align: right;">520,10631</td>
+<td style="text-align: right;">484</td>
+<td style="text-align: right;">790,83162</td>
+<td style="text-align: right;">684</td>
+<td style="text-align: right;">1043,62395</td>
+<td style="text-align: right;">884</td>
+<td style="text-align: right;">1283,33503</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">85</td>
+<td style="text-align: right;">209,57651</td>
+<td style="text-align: right;">285</td>
+<td style="text-align: right;">521,52519</td>
+<td style="text-align: right;">485</td>
+<td style="text-align: right;">792,42771</td>
+<td style="text-align: right;">685</td>
+<td style="text-align: right;">1044,51498</td>
+<td style="text-align: right;">885</td>
+<td style="text-align: right;">1284,85480</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">86</td>
+<td style="text-align: right;">211,69086</td>
+<td style="text-align: right;">286</td>
+<td style="text-align: right;">522,45670</td>
+<td style="text-align: right;">486</td>
+<td style="text-align: right;">792,88865</td>
+<td style="text-align: right;">686</td>
+<td style="text-align: right;">1045,10704</td>
+<td style="text-align: right;">886</td>
+<td style="text-align: right;">1285,69502</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">87</td>
+<td style="text-align: right;">213,34792</td>
+<td style="text-align: right;">287</td>
+<td style="text-align: right;">523,96053</td>
+<td style="text-align: right;">487</td>
+<td style="text-align: right;">794,48379</td>
+<td style="text-align: right;">687</td>
+<td style="text-align: right;">1047,08982</td>
+<td style="text-align: right;">887</td>
+<td style="text-align: right;">1287,41003</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">214,54704</td>
+<td style="text-align: right;">288</td>
+<td style="text-align: right;">525,07739</td>
+<td style="text-align: right;">488</td>
+<td style="text-align: right;">795,60660</td>
+<td style="text-align: right;">688</td>
+<td style="text-align: right;">1047,98715</td>
+<td style="text-align: right;">888</td>
+<td style="text-align: right;">1289,16535</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">89</td>
+<td style="text-align: right;">216,16954</td>
+<td style="text-align: right;">289</td>
+<td style="text-align: right;">527,90364</td>
+<td style="text-align: right;">489</td>
+<td style="text-align: right;">797,26347</td>
+<td style="text-align: right;">689</td>
+<td style="text-align: right;">1048,95379</td>
+<td style="text-align: right;">889</td>
+<td style="text-align: right;">1290,10477</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">219,06760</td>
+<td style="text-align: right;">290</td>
+<td style="text-align: right;">528,40621</td>
+<td style="text-align: right;">490</td>
+<td style="text-align: right;">798,70757</td>
+<td style="text-align: right;">690</td>
+<td style="text-align: right;">1049,99628</td>
+<td style="text-align: right;">890</td>
+<td style="text-align: right;">1290,41771</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">91</td>
+<td style="text-align: right;">220,71492</td>
+<td style="text-align: right;">291</td>
+<td style="text-align: right;">529,80623</td>
+<td style="text-align: right;">491</td>
+<td style="text-align: right;">799,65434</td>
+<td style="text-align: right;">691</td>
+<td style="text-align: right;">1051,57657</td>
+<td style="text-align: right;">891</td>
+<td style="text-align: right;">1291,94587</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">221,43071</td>
+<td style="text-align: right;">292</td>
+<td style="text-align: right;">530,86692</td>
+<td style="text-align: right;">492</td>
+<td style="text-align: right;">801,60425</td>
+<td style="text-align: right;">692</td>
+<td style="text-align: right;">1053,24579</td>
+<td style="text-align: right;">892</td>
+<td style="text-align: right;">1293,49398</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">93</td>
+<td style="text-align: right;">224,00700</td>
+<td style="text-align: right;">293</td>
+<td style="text-align: right;">532,68818</td>
+<td style="text-align: right;">493</td>
+<td style="text-align: right;">802,54198</td>
+<td style="text-align: right;">693</td>
+<td style="text-align: right;">1054,78104</td>
+<td style="text-align: right;">893</td>
+<td style="text-align: right;">1294,11848</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">94</td>
+<td style="text-align: right;">224,98332</td>
+<td style="text-align: right;">294</td>
+<td style="text-align: right;">533,77963</td>
+<td style="text-align: right;">494</td>
+<td style="text-align: right;">803,24310</td>
+<td style="text-align: right;">694</td>
+<td style="text-align: right;">1055,00215</td>
+<td style="text-align: right;">894</td>
+<td style="text-align: right;">1295,36536</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">95</td>
+<td style="text-align: right;">227,42144</td>
+<td style="text-align: right;">295</td>
+<td style="text-align: right;">535,66431</td>
+<td style="text-align: right;">495</td>
+<td style="text-align: right;">804,76224</td>
+<td style="text-align: right;">695</td>
+<td style="text-align: right;">1056,68885</td>
+<td style="text-align: right;">895</td>
+<td style="text-align: right;">1296,80111</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">96</td>
+<td style="text-align: right;">229,33741</td>
+<td style="text-align: right;">296</td>
+<td style="text-align: right;">537,06976</td>
+<td style="text-align: right;">496</td>
+<td style="text-align: right;">805,86164</td>
+<td style="text-align: right;">696</td>
+<td style="text-align: right;">1057,10004</td>
+<td style="text-align: right;">896</td>
+<td style="text-align: right;">1298,25653</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">97</td>
+<td style="text-align: right;">231,25019</td>
+<td style="text-align: right;">297</td>
+<td style="text-align: right;">538,42853</td>
+<td style="text-align: right;">497</td>
+<td style="text-align: right;">808,15181</td>
+<td style="text-align: right;">697</td>
+<td style="text-align: right;">1059,13377</td>
+<td style="text-align: right;">897</td>
+<td style="text-align: right;">1299,40517</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">98</td>
+<td style="text-align: right;">231,98724</td>
+<td style="text-align: right;">298</td>
+<td style="text-align: right;">540,21317</td>
+<td style="text-align: right;">498</td>
+<td style="text-align: right;">809,19778</td>
+<td style="text-align: right;">698</td>
+<td style="text-align: right;">1060,13952</td>
+<td style="text-align: right;">898</td>
+<td style="text-align: right;">1300,49002</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">233,69340</td>
+<td style="text-align: right;">299</td>
+<td style="text-align: right;">540,63139</td>
+<td style="text-align: right;">499</td>
+<td style="text-align: right;">810,08180</td>
+<td style="text-align: right;">699</td>
+<td style="text-align: right;">1061,50130</td>
+<td style="text-align: right;">899</td>
+<td style="text-align: right;">1301,49552</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">236,52423</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">541,84744</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">811,18436</td>
+<td style="text-align: right;">700</td>
+<td style="text-align: right;">1062,91538</td>
+<td style="text-align: right;">900</td>
+<td style="text-align: right;">1302,34674</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">237,76982</td>
+<td style="text-align: right;">301</td>
+<td style="text-align: right;">544,32389</td>
+<td style="text-align: right;">501</td>
+<td style="text-align: right;">812,77111</td>
+<td style="text-align: right;">701</td>
+<td style="text-align: right;">1064,07155</td>
+<td style="text-align: right;">901</td>
+<td style="text-align: right;">1303,27320</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">102</td>
+<td style="text-align: right;">239,55548</td>
+<td style="text-align: right;">302</td>
+<td style="text-align: right;">545,63683</td>
+<td style="text-align: right;">502</td>
+<td style="text-align: right;">814,04591</td>
+<td style="text-align: right;">702</td>
+<td style="text-align: right;">1065,12186</td>
+<td style="text-align: right;">902</td>
+<td style="text-align: right;">1305,40167</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">103</td>
+<td style="text-align: right;">241,04916</td>
+<td style="text-align: right;">303</td>
+<td style="text-align: right;">547,01091</td>
+<td style="text-align: right;">503</td>
+<td style="text-align: right;">814,87054</td>
+<td style="text-align: right;">703</td>
+<td style="text-align: right;">1066,46322</td>
+<td style="text-align: right;">903</td>
+<td style="text-align: right;">1306,50839</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">104</td>
+<td style="text-align: right;">242,82327</td>
+<td style="text-align: right;">304</td>
+<td style="text-align: right;">547,93161</td>
+<td style="text-align: right;">504</td>
+<td style="text-align: right;">816,72774</td>
+<td style="text-align: right;">704</td>
+<td style="text-align: right;">1067,41886</td>
+<td style="text-align: right;">904</td>
+<td style="text-align: right;">1307,26724</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">105</td>
+<td style="text-align: right;">244,07090</td>
+<td style="text-align: right;">305</td>
+<td style="text-align: right;">549,49757</td>
+<td style="text-align: right;">505</td>
+<td style="text-align: right;">818,38067</td>
+<td style="text-align: right;">705</td>
+<td style="text-align: right;">1067,99000</td>
+<td style="text-align: right;">905</td>
+<td style="text-align: right;">1308,98820</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">106</td>
+<td style="text-align: right;">247,13699</td>
+<td style="text-align: right;">306</td>
+<td style="text-align: right;">550,97001</td>
+<td style="text-align: right;">506</td>
+<td style="text-align: right;">819,20464</td>
+<td style="text-align: right;">706</td>
+<td style="text-align: right;">1070,53504</td>
+<td style="text-align: right;">906</td>
+<td style="text-align: right;">1309,42153</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">107</td>
+<td style="text-align: right;">248,10199</td>
+<td style="text-align: right;">307</td>
+<td style="text-align: right;">552,04957</td>
+<td style="text-align: right;">507</td>
+<td style="text-align: right;">820,72190</td>
+<td style="text-align: right;">707</td>
+<td style="text-align: right;">1071,61862</td>
+<td style="text-align: right;">907</td>
+<td style="text-align: right;">1311,05657</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">108</td>
+<td style="text-align: right;">249,57369</td>
+<td style="text-align: right;">308</td>
+<td style="text-align: right;">553,76497</td>
+<td style="text-align: right;">508</td>
+<td style="text-align: right;">821,71345</td>
+<td style="text-align: right;">708</td>
+<td style="text-align: right;">1072,54400</td>
+<td style="text-align: right;">908</td>
+<td style="text-align: right;">1311,96694</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">109</td>
+<td style="text-align: right;">251,01495</td>
+<td style="text-align: right;">309</td>
+<td style="text-align: right;">555,79202</td>
+<td style="text-align: right;">509</td>
+<td style="text-align: right;">822,19776</td>
+<td style="text-align: right;">709</td>
+<td style="text-align: right;">1073,57035</td>
+<td style="text-align: right;">909</td>
+<td style="text-align: right;">1313,03160</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">253,06999</td>
+<td style="text-align: right;">310</td>
+<td style="text-align: right;">556,89948</td>
+<td style="text-align: right;">510</td>
+<td style="text-align: right;">824,52629</td>
+<td style="text-align: right;">710</td>
+<td style="text-align: right;">1074,74777</td>
+<td style="text-align: right;">910</td>
+<td style="text-align: right;">1314,05257</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">111</td>
+<td style="text-align: right;">255,30626</td>
+<td style="text-align: right;">311</td>
+<td style="text-align: right;">557,56466</td>
+<td style="text-align: right;">511</td>
+<td style="text-align: right;">826,03929</td>
+<td style="text-align: right;">711</td>
+<td style="text-align: right;">1076,26663</td>
+<td style="text-align: right;">911</td>
+<td style="text-align: right;">1316,21211</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">256,38071</td>
+<td style="text-align: right;">312</td>
+<td style="text-align: right;">559,31624</td>
+<td style="text-align: right;">512</td>
+<td style="text-align: right;">826,90581</td>
+<td style="text-align: right;">712</td>
+<td style="text-align: right;">1076,92406</td>
+<td style="text-align: right;">912</td>
+<td style="text-align: right;">1317,07299</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">113</td>
+<td style="text-align: right;">258,61044</td>
+<td style="text-align: right;">313</td>
+<td style="text-align: right;">560,24081</td>
+<td style="text-align: right;">513</td>
+<td style="text-align: right;">828,34017</td>
+<td style="text-align: right;">713</td>
+<td style="text-align: right;">1078,64720</td>
+<td style="text-align: right;">913</td>
+<td style="text-align: right;">1318,17128</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">114</td>
+<td style="text-align: right;">259,87441</td>
+<td style="text-align: right;">314</td>
+<td style="text-align: right;">562,55921</td>
+<td style="text-align: right;">514</td>
+<td style="text-align: right;">829,43701</td>
+<td style="text-align: right;">714</td>
+<td style="text-align: right;">1079,80997</td>
+<td style="text-align: right;">914</td>
+<td style="text-align: right;">1318,94788</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">115</td>
+<td style="text-align: right;">260,80508</td>
+<td style="text-align: right;">315</td>
+<td style="text-align: right;">564,16088</td>
+<td style="text-align: right;">515</td>
+<td style="text-align: right;">830,89588</td>
+<td style="text-align: right;">715</td>
+<td style="text-align: right;">1081,17100</td>
+<td style="text-align: right;">915</td>
+<td style="text-align: right;">1319,93108</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">116</td>
+<td style="text-align: right;">263,57389</td>
+<td style="text-align: right;">316</td>
+<td style="text-align: right;">564,50606</td>
+<td style="text-align: right;">516</td>
+<td style="text-align: right;">831,79978</td>
+<td style="text-align: right;">716</td>
+<td style="text-align: right;">1082,95275</td>
+<td style="text-align: right;">916</td>
+<td style="text-align: right;">1321,62814</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">117</td>
+<td style="text-align: right;">265,55785</td>
+<td style="text-align: right;">317</td>
+<td style="text-align: right;">566,69879</td>
+<td style="text-align: right;">517</td>
+<td style="text-align: right;">833,00364</td>
+<td style="text-align: right;">717</td>
+<td style="text-align: right;">1083,29547</td>
+<td style="text-align: right;">917</td>
+<td style="text-align: right;">1322,25807</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">118</td>
+<td style="text-align: right;">266,61497</td>
+<td style="text-align: right;">318</td>
+<td style="text-align: right;">567,73176</td>
+<td style="text-align: right;">518</td>
+<td style="text-align: right;">834,65192</td>
+<td style="text-align: right;">718</td>
+<td style="text-align: right;">1084,18326</td>
+<td style="text-align: right;">918</td>
+<td style="text-align: right;">1324,22498</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">119</td>
+<td style="text-align: right;">267,92192</td>
+<td style="text-align: right;">319</td>
+<td style="text-align: right;">568,92396</td>
+<td style="text-align: right;">519</td>
+<td style="text-align: right;">836,69358</td>
+<td style="text-align: right;">719</td>
+<td style="text-align: right;">1085,64783</td>
+<td style="text-align: right;">919</td>
+<td style="text-align: right;">1325,23762</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">269,97045</td>
+<td style="text-align: right;">320</td>
+<td style="text-align: right;">570,05111</td>
+<td style="text-align: right;">520</td>
+<td style="text-align: right;">837,34734</td>
+<td style="text-align: right;">720</td>
+<td style="text-align: right;">1086,91200</td>
+<td style="text-align: right;">920</td>
+<td style="text-align: right;">1325,98197</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">121</td>
+<td style="text-align: right;">271,49406</td>
+<td style="text-align: right;">321</td>
+<td style="text-align: right;">572,41998</td>
+<td style="text-align: right;">521</td>
+<td style="text-align: right;">838,24902</td>
+<td style="text-align: right;">721</td>
+<td style="text-align: right;">1088,75572</td>
+<td style="text-align: right;">921</td>
+<td style="text-align: right;">1327,63528</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">122</td>
+<td style="text-align: right;">273,45961</td>
+<td style="text-align: right;">322</td>
+<td style="text-align: right;">573,61461</td>
+<td style="text-align: right;">522</td>
+<td style="text-align: right;">839,46539</td>
+<td style="text-align: right;">722</td>
+<td style="text-align: right;">1089,79534</td>
+<td style="text-align: right;">922</td>
+<td style="text-align: right;">1329,04351</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">123</td>
+<td style="text-align: right;">275,58749</td>
+<td style="text-align: right;">323</td>
+<td style="text-align: right;">575,09389</td>
+<td style="text-align: right;">523</td>
+<td style="text-align: right;">841,03639</td>
+<td style="text-align: right;">723</td>
+<td style="text-align: right;">1090,86319</td>
+<td style="text-align: right;">923</td>
+<td style="text-align: right;">1329,20502</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">124</td>
+<td style="text-align: right;">276,45205</td>
+<td style="text-align: right;">324</td>
+<td style="text-align: right;">575,80725</td>
+<td style="text-align: right;">524</td>
+<td style="text-align: right;">842,04135</td>
+<td style="text-align: right;">724</td>
+<td style="text-align: right;">1091,72847</td>
+<td style="text-align: right;">924</td>
+<td style="text-align: right;">1330,42994</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">125</td>
+<td style="text-align: right;">278,25074</td>
+<td style="text-align: right;">325</td>
+<td style="text-align: right;">577,03900</td>
+<td style="text-align: right;">525</td>
+<td style="text-align: right;">844,16620</td>
+<td style="text-align: right;">725</td>
+<td style="text-align: right;">1093,44087</td>
+<td style="text-align: right;">925</td>
+<td style="text-align: right;">1331,82759</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">126</td>
+<td style="text-align: right;">279,22925</td>
+<td style="text-align: right;">326</td>
+<td style="text-align: right;">579,09883</td>
+<td style="text-align: right;">526</td>
+<td style="text-align: right;">844,80599</td>
+<td style="text-align: right;">726</td>
+<td style="text-align: right;">1094,28446</td>
+<td style="text-align: right;">926</td>
+<td style="text-align: right;">1333,67352</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">127</td>
+<td style="text-align: right;">282,46511</td>
+<td style="text-align: right;">327</td>
+<td style="text-align: right;">580,13696</td>
+<td style="text-align: right;">527</td>
+<td style="text-align: right;">846,19477</td>
+<td style="text-align: right;">727</td>
+<td style="text-align: right;">1095,43308</td>
+<td style="text-align: right;">927</td>
+<td style="text-align: right;">1334,74733</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">283,21119</td>
+<td style="text-align: right;">328</td>
+<td style="text-align: right;">581,94658</td>
+<td style="text-align: right;">528</td>
+<td style="text-align: right;">847,97172</td>
+<td style="text-align: right;">728</td>
+<td style="text-align: right;">1096,40192</td>
+<td style="text-align: right;">928</td>
+<td style="text-align: right;">1335,69497</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">129</td>
+<td style="text-align: right;">284,83596</td>
+<td style="text-align: right;">329</td>
+<td style="text-align: right;">583,23609</td>
+<td style="text-align: right;">529</td>
+<td style="text-align: right;">848,48928</td>
+<td style="text-align: right;">729</td>
+<td style="text-align: right;">1098,84102</td>
+<td style="text-align: right;">929</td>
+<td style="text-align: right;">1336,69018</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">286,66745</td>
+<td style="text-align: right;">330</td>
+<td style="text-align: right;">584,56171</td>
+<td style="text-align: right;">530</td>
+<td style="text-align: right;">849,86227</td>
+<td style="text-align: right;">730</td>
+<td style="text-align: right;">1099,36067</td>
+<td style="text-align: right;">930</td>
+<td style="text-align: right;">1337,68879</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">131</td>
+<td style="text-align: right;">287,91192</td>
+<td style="text-align: right;">331</td>
+<td style="text-align: right;">585,98456</td>
+<td style="text-align: right;">531</td>
+<td style="text-align: right;">850,64545</td>
+<td style="text-align: right;">731</td>
+<td style="text-align: right;">1100,57446</td>
+<td style="text-align: right;">931</td>
+<td style="text-align: right;">1338,92316</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">132</td>
+<td style="text-align: right;">289,57985</td>
+<td style="text-align: right;">332</td>
+<td style="text-align: right;">586,74277</td>
+<td style="text-align: right;">532</td>
+<td style="text-align: right;">853,16311</td>
+<td style="text-align: right;">732</td>
+<td style="text-align: right;">1101,83911</td>
+<td style="text-align: right;">932</td>
+<td style="text-align: right;">1340,42640</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">133</td>
+<td style="text-align: right;">291,84629</td>
+<td style="text-align: right;">333</td>
+<td style="text-align: right;">588,13966</td>
+<td style="text-align: right;">533</td>
+<td style="text-align: right;">854,09551</td>
+<td style="text-align: right;">733</td>
+<td style="text-align: right;">1102,55178</td>
+<td style="text-align: right;">933</td>
+<td style="text-align: right;">1341,16627</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">134</td>
+<td style="text-align: right;">293,55843</td>
+<td style="text-align: right;">334</td>
+<td style="text-align: right;">590,66040</td>
+<td style="text-align: right;">534</td>
+<td style="text-align: right;">855,28671</td>
+<td style="text-align: right;">734</td>
+<td style="text-align: right;">1103,73230</td>
+<td style="text-align: right;">934</td>
+<td style="text-align: right;">1342,60851</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">135</td>
+<td style="text-align: right;">294,96537</td>
+<td style="text-align: right;">335</td>
+<td style="text-align: right;">591,72586</td>
+<td style="text-align: right;">535</td>
+<td style="text-align: right;">856,48412</td>
+<td style="text-align: right;">735</td>
+<td style="text-align: right;">1105,61719</td>
+<td style="text-align: right;">935</td>
+<td style="text-align: right;">1344,15604</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">136</td>
+<td style="text-align: right;">295,57325</td>
+<td style="text-align: right;">336</td>
+<td style="text-align: right;">592,57136</td>
+<td style="text-align: right;">536</td>
+<td style="text-align: right;">857,31074</td>
+<td style="text-align: right;">736</td>
+<td style="text-align: right;">1106,77437</td>
+<td style="text-align: right;">936</td>
+<td style="text-align: right;">1345,47711</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">297,97928</td>
+<td style="text-align: right;">337</td>
+<td style="text-align: right;">593,97471</td>
+<td style="text-align: right;">537</td>
+<td style="text-align: right;">858,90403</td>
+<td style="text-align: right;">737</td>
+<td style="text-align: right;">1107,77453</td>
+<td style="text-align: right;">937</td>
+<td style="text-align: right;">1345,73141</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">138</td>
+<td style="text-align: right;">299,84033</td>
+<td style="text-align: right;">338</td>
+<td style="text-align: right;">595,72815</td>
+<td style="text-align: right;">538</td>
+<td style="text-align: right;">860,41067</td>
+<td style="text-align: right;">738</td>
+<td style="text-align: right;">1109,15892</td>
+<td style="text-align: right;">938</td>
+<td style="text-align: right;">1347,51947</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">139</td>
+<td style="text-align: right;">301,64933</td>
+<td style="text-align: right;">339</td>
+<td style="text-align: right;">596,36277</td>
+<td style="text-align: right;">539</td>
+<td style="text-align: right;">861,17110</td>
+<td style="text-align: right;">739</td>
+<td style="text-align: right;">1110,44414</td>
+<td style="text-align: right;">939</td>
+<td style="text-align: right;">1348,01724</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">302,69675</td>
+<td style="text-align: right;">340</td>
+<td style="text-align: right;">598,49308</td>
+<td style="text-align: right;">540</td>
+<td style="text-align: right;">863,18972</td>
+<td style="text-align: right;">740</td>
+<td style="text-align: right;">1111,44350</td>
+<td style="text-align: right;">940</td>
+<td style="text-align: right;">1349,08519</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">141</td>
+<td style="text-align: right;">304,86437</td>
+<td style="text-align: right;">341</td>
+<td style="text-align: right;">599,54564</td>
+<td style="text-align: right;">541</td>
+<td style="text-align: right;">864,34082</td>
+<td style="text-align: right;">741</td>
+<td style="text-align: right;">1112,43300</td>
+<td style="text-align: right;">941</td>
+<td style="text-align: right;">1351,29621</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">142</td>
+<td style="text-align: right;">305,72891</td>
+<td style="text-align: right;">342</td>
+<td style="text-align: right;">601,60214</td>
+<td style="text-align: right;">542</td>
+<td style="text-align: right;">865,59466</td>
+<td style="text-align: right;">742</td>
+<td style="text-align: right;">1113,39760</td>
+<td style="text-align: right;">942</td>
+<td style="text-align: right;">1352,21047</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">143</td>
+<td style="text-align: right;">307,21950</td>
+<td style="text-align: right;">343</td>
+<td style="text-align: right;">602,57917</td>
+<td style="text-align: right;">543</td>
+<td style="text-align: right;">866,42374</td>
+<td style="text-align: right;">743</td>
+<td style="text-align: right;">1115,06536</td>
+<td style="text-align: right;">943</td>
+<td style="text-align: right;">1353,48334</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">144</td>
+<td style="text-align: right;">310,10946</td>
+<td style="text-align: right;">344</td>
+<td style="text-align: right;">603,62562</td>
+<td style="text-align: right;">544</td>
+<td style="text-align: right;">867,69312</td>
+<td style="text-align: right;">744</td>
+<td style="text-align: right;">1116,78725</td>
+<td style="text-align: right;">944</td>
+<td style="text-align: right;">1353,88678</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">145</td>
+<td style="text-align: right;">311,16514</td>
+<td style="text-align: right;">345</td>
+<td style="text-align: right;">604,61622</td>
+<td style="text-align: right;">545</td>
+<td style="text-align: right;">868,67049</td>
+<td style="text-align: right;">745</td>
+<td style="text-align: right;">1117,96592</td>
+<td style="text-align: right;">945</td>
+<td style="text-align: right;">1355,68060</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">146</td>
+<td style="text-align: right;">312,42780</td>
+<td style="text-align: right;">346</td>
+<td style="text-align: right;">606,38346</td>
+<td style="text-align: right;">546</td>
+<td style="text-align: right;">870,84690</td>
+<td style="text-align: right;">746</td>
+<td style="text-align: right;">1118,68413</td>
+<td style="text-align: right;">946</td>
+<td style="text-align: right;">1356,60566</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">147</td>
+<td style="text-align: right;">313,98529</td>
+<td style="text-align: right;">347</td>
+<td style="text-align: right;">608,41322</td>
+<td style="text-align: right;">547</td>
+<td style="text-align: right;">872,18875</td>
+<td style="text-align: right;">747</td>
+<td style="text-align: right;">1119,47325</td>
+<td style="text-align: right;">947</td>
+<td style="text-align: right;">1357,77174</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">148</td>
+<td style="text-align: right;">315,47562</td>
+<td style="text-align: right;">348</td>
+<td style="text-align: right;">609,38958</td>
+<td style="text-align: right;">548</td>
+<td style="text-align: right;">873,09898</td>
+<td style="text-align: right;">748</td>
+<td style="text-align: right;">1121,15594</td>
+<td style="text-align: right;">948</td>
+<td style="text-align: right;">1358,46016</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">149</td>
+<td style="text-align: right;">317,73481</td>
+<td style="text-align: right;">349</td>
+<td style="text-align: right;">610,83916</td>
+<td style="text-align: right;">549</td>
+<td style="text-align: right;">873,90839</td>
+<td style="text-align: right;">749</td>
+<td style="text-align: right;">1122,45862</td>
+<td style="text-align: right;">949</td>
+<td style="text-align: right;">1360,39314</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">318,85310</td>
+<td style="text-align: right;">350</td>
+<td style="text-align: right;">611,77421</td>
+<td style="text-align: right;">550</td>
+<td style="text-align: right;">875,98529</td>
+<td style="text-align: right;">750</td>
+<td style="text-align: right;">1123,10112</td>
+<td style="text-align: right;">950</td>
+<td style="text-align: right;">1361,39307</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">151</td>
+<td style="text-align: right;">321,16013</td>
+<td style="text-align: right;">351</td>
+<td style="text-align: right;">613,59978</td>
+<td style="text-align: right;">551</td>
+<td style="text-align: right;">876,60083</td>
+<td style="text-align: right;">751</td>
+<td style="text-align: right;">1125,31473</td>
+<td style="text-align: right;">951</td>
+<td style="text-align: right;">1363,02233</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">152</td>
+<td style="text-align: right;">322,14456</td>
+<td style="text-align: right;">352</td>
+<td style="text-align: right;">614,64624</td>
+<td style="text-align: right;">552</td>
+<td style="text-align: right;">877,65470</td>
+<td style="text-align: right;">752</td>
+<td style="text-align: right;">1125,76344</td>
+<td style="text-align: right;">952</td>
+<td style="text-align: right;">1363,87919</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">153</td>
+<td style="text-align: right;">323,46697</td>
+<td style="text-align: right;">353</td>
+<td style="text-align: right;">615,53856</td>
+<td style="text-align: right;">553</td>
+<td style="text-align: right;">879,38095</td>
+<td style="text-align: right;">753</td>
+<td style="text-align: right;">1127,65802</td>
+<td style="text-align: right;">953</td>
+<td style="text-align: right;">1364,57659</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">154</td>
+<td style="text-align: right;">324,86287</td>
+<td style="text-align: right;">354</td>
+<td style="text-align: right;">618,11283</td>
+<td style="text-align: right;">554</td>
+<td style="text-align: right;">880,83465</td>
+<td style="text-align: right;">754</td>
+<td style="text-align: right;">1128,43023</td>
+<td style="text-align: right;">954</td>
+<td style="text-align: right;">1365,49373</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">155</td>
+<td style="text-align: right;">327,44390</td>
+<td style="text-align: right;">355</td>
+<td style="text-align: right;">619,18448</td>
+<td style="text-align: right;">555</td>
+<td style="text-align: right;">882,38670</td>
+<td style="text-align: right;">755</td>
+<td style="text-align: right;">1129,72900</td>
+<td style="text-align: right;">955</td>
+<td style="text-align: right;">1367,10409</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">156</td>
+<td style="text-align: right;">329,03307</td>
+<td style="text-align: right;">356</td>
+<td style="text-align: right;">620,27289</td>
+<td style="text-align: right;">556</td>
+<td style="text-align: right;">883,43033</td>
+<td style="text-align: right;">756</td>
+<td style="text-align: right;">1130,39160</td>
+<td style="text-align: right;">956</td>
+<td style="text-align: right;">1368,33019</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">157</td>
+<td style="text-align: right;">329,95324</td>
+<td style="text-align: right;">357</td>
+<td style="text-align: right;">621,70929</td>
+<td style="text-align: right;">557</td>
+<td style="text-align: right;">884,19874</td>
+<td style="text-align: right;">757</td>
+<td style="text-align: right;">1131,49509</td>
+<td style="text-align: right;">957</td>
+<td style="text-align: right;">1369,68695</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">158</td>
+<td style="text-align: right;">331,47447</td>
+<td style="text-align: right;">358</td>
+<td style="text-align: right;">622,37500</td>
+<td style="text-align: right;">558</td>
+<td style="text-align: right;">885,27230</td>
+<td style="text-align: right;">758</td>
+<td style="text-align: right;">1133,70863</td>
+<td style="text-align: right;">958</td>
+<td style="text-align: right;">1370,97352</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">159</td>
+<td style="text-align: right;">333,64538</td>
+<td style="text-align: right;">359</td>
+<td style="text-align: right;">624,26990</td>
+<td style="text-align: right;">559</td>
+<td style="text-align: right;">886,85280</td>
+<td style="text-align: right;">759</td>
+<td style="text-align: right;">1134,88565</td>
+<td style="text-align: right;">959</td>
+<td style="text-align: right;">1371,68655</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">160</td>
+<td style="text-align: right;">334,21135</td>
+<td style="text-align: right;">360</td>
+<td style="text-align: right;">626,01928</td>
+<td style="text-align: right;">560</td>
+<td style="text-align: right;">888,47557</td>
+<td style="text-align: right;">760</td>
+<td style="text-align: right;">1135,56221</td>
+<td style="text-align: right;">960</td>
+<td style="text-align: right;">1373,20291</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">161</td>
+<td style="text-align: right;">336,84185</td>
+<td style="text-align: right;">361</td>
+<td style="text-align: right;">627,26840</td>
+<td style="text-align: right;">561</td>
+<td style="text-align: right;">889,73529</td>
+<td style="text-align: right;">761</td>
+<td style="text-align: right;">1136,92929</td>
+<td style="text-align: right;">961</td>
+<td style="text-align: right;">1374,15480</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">162</td>
+<td style="text-align: right;">338,33999</td>
+<td style="text-align: right;">362</td>
+<td style="text-align: right;">628,32586</td>
+<td style="text-align: right;">562</td>
+<td style="text-align: right;">890,81313</td>
+<td style="text-align: right;">762</td>
+<td style="text-align: right;">1138,15159</td>
+<td style="text-align: right;">962</td>
+<td style="text-align: right;">1375,30239</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">163</td>
+<td style="text-align: right;">339,85822</td>
+<td style="text-align: right;">363</td>
+<td style="text-align: right;">630,47389</td>
+<td style="text-align: right;">563</td>
+<td style="text-align: right;">892,38643</td>
+<td style="text-align: right;">763</td>
+<td style="text-align: right;">1138,99234</td>
+<td style="text-align: right;">963</td>
+<td style="text-align: right;">1376,16178</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">164</td>
+<td style="text-align: right;">341,04226</td>
+<td style="text-align: right;">364</td>
+<td style="text-align: right;">630,80578</td>
+<td style="text-align: right;">564</td>
+<td style="text-align: right;">893,11912</td>
+<td style="text-align: right;">764</td>
+<td style="text-align: right;">1140,72185</td>
+<td style="text-align: right;">964</td>
+<td style="text-align: right;">1377,17763</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">165</td>
+<td style="text-align: right;">342,05488</td>
+<td style="text-align: right;">365</td>
+<td style="text-align: right;">632,22514</td>
+<td style="text-align: right;">565</td>
+<td style="text-align: right;">894,88629</td>
+<td style="text-align: right;">765</td>
+<td style="text-align: right;">1141,26102</td>
+<td style="text-align: right;">965</td>
+<td style="text-align: right;">1379,68328</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">166</td>
+<td style="text-align: right;">344,66170</td>
+<td style="text-align: right;">366</td>
+<td style="text-align: right;">633,54686</td>
+<td style="text-align: right;">566</td>
+<td style="text-align: right;">895,39792</td>
+<td style="text-align: right;">766</td>
+<td style="text-align: right;">1142,85866</td>
+<td style="text-align: right;">966</td>
+<td style="text-align: right;">1380,14858</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">167</td>
+<td style="text-align: right;">346,34787</td>
+<td style="text-align: right;">367</td>
+<td style="text-align: right;">635,52380</td>
+<td style="text-align: right;">567</td>
+<td style="text-align: right;">896,63225</td>
+<td style="text-align: right;">767</td>
+<td style="text-align: right;">1144,78230</td>
+<td style="text-align: right;">967</td>
+<td style="text-align: right;">1381,07398</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">168</td>
+<td style="text-align: right;">347,27268</td>
+<td style="text-align: right;">368</td>
+<td style="text-align: right;">637,39719</td>
+<td style="text-align: right;">568</td>
+<td style="text-align: right;">899,22152</td>
+<td style="text-align: right;">768</td>
+<td style="text-align: right;">1145,48533</td>
+<td style="text-align: right;">968</td>
+<td style="text-align: right;">1382,34566</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">169</td>
+<td style="text-align: right;">349,31626</td>
+<td style="text-align: right;">369</td>
+<td style="text-align: right;">637,92551</td>
+<td style="text-align: right;">569</td>
+<td style="text-align: right;">899,85888</td>
+<td style="text-align: right;">769</td>
+<td style="text-align: right;">1146,57681</td>
+<td style="text-align: right;">969</td>
+<td style="text-align: right;">1383,29759</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">170</td>
+<td style="text-align: right;">350,40842</td>
+<td style="text-align: right;">370</td>
+<td style="text-align: right;">638,92794</td>
+<td style="text-align: right;">570</td>
+<td style="text-align: right;">900,84974</td>
+<td style="text-align: right;">770</td>
+<td style="text-align: right;">1147,50178</td>
+<td style="text-align: right;">970</td>
+<td style="text-align: right;">1384,44442</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">171</td>
+<td style="text-align: right;">351,87865</td>
+<td style="text-align: right;">371</td>
+<td style="text-align: right;">640,69479</td>
+<td style="text-align: right;">571</td>
+<td style="text-align: right;">902,24321</td>
+<td style="text-align: right;">771</td>
+<td style="text-align: right;">1148,61528</td>
+<td style="text-align: right;">971</td>
+<td style="text-align: right;">1385,66378</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">172</td>
+<td style="text-align: right;">353,48890</td>
+<td style="text-align: right;">372</td>
+<td style="text-align: right;">641,94550</td>
+<td style="text-align: right;">572</td>
+<td style="text-align: right;">903,09967</td>
+<td style="text-align: right;">772</td>
+<td style="text-align: right;">1149,98260</td>
+<td style="text-align: right;">972</td>
+<td style="text-align: right;">1387,32665</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">173</td>
+<td style="text-align: right;">356,01757</td>
+<td style="text-align: right;">373</td>
+<td style="text-align: right;">643,27888</td>
+<td style="text-align: right;">573</td>
+<td style="text-align: right;">904,70290</td>
+<td style="text-align: right;">773</td>
+<td style="text-align: right;">1151,56281</td>
+<td style="text-align: right;">973</td>
+<td style="text-align: right;">1387,92145</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">174</td>
+<td style="text-align: right;">357,15130</td>
+<td style="text-align: right;">374</td>
+<td style="text-align: right;">644,99058</td>
+<td style="text-align: right;">574</td>
+<td style="text-align: right;">905,82994</td>
+<td style="text-align: right;">774</td>
+<td style="text-align: right;">1152,94313</td>
+<td style="text-align: right;">974</td>
+<td style="text-align: right;">1389,56583</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">175</td>
+<td style="text-align: right;">357,95268</td>
+<td style="text-align: right;">375</td>
+<td style="text-align: right;">646,34819</td>
+<td style="text-align: right;">575</td>
+<td style="text-align: right;">907,65673</td>
+<td style="text-align: right;">775</td>
+<td style="text-align: right;">1153,89030</td>
+<td style="text-align: right;">975</td>
+<td style="text-align: right;">1390,70549</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">176</td>
+<td style="text-align: right;">359,74376</td>
+<td style="text-align: right;">376</td>
+<td style="text-align: right;">647,76175</td>
+<td style="text-align: right;">576</td>
+<td style="text-align: right;">908,33354</td>
+<td style="text-align: right;">776</td>
+<td style="text-align: right;">1154,69752</td>
+<td style="text-align: right;">976</td>
+<td style="text-align: right;">1391,85320</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">177</td>
+<td style="text-align: right;">361,28936</td>
+<td style="text-align: right;">377</td>
+<td style="text-align: right;">648,78640</td>
+<td style="text-align: right;">577</td>
+<td style="text-align: right;">910,18633</td>
+<td style="text-align: right;">777</td>
+<td style="text-align: right;">1156,62157</td>
+<td style="text-align: right;">977</td>
+<td style="text-align: right;">1392,64403</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">178</td>
+<td style="text-align: right;">363,33133</td>
+<td style="text-align: right;">378</td>
+<td style="text-align: right;">650,19752</td>
+<td style="text-align: right;">578</td>
+<td style="text-align: right;">911,23495</td>
+<td style="text-align: right;">778</td>
+<td style="text-align: right;">1157,43231</td>
+<td style="text-align: right;">978</td>
+<td style="text-align: right;">1393,43340</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">179</td>
+<td style="text-align: right;">364,73602</td>
+<td style="text-align: right;">379</td>
+<td style="text-align: right;">650,66868</td>
+<td style="text-align: right;">579</td>
+<td style="text-align: right;">912,33105</td>
+<td style="text-align: right;">779</td>
+<td style="text-align: right;">1158,00161</td>
+<td style="text-align: right;">979</td>
+<td style="text-align: right;">1394,88418</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">366,21271</td>
+<td style="text-align: right;">380</td>
+<td style="text-align: right;">653,64957</td>
+<td style="text-align: right;">580</td>
+<td style="text-align: right;">912,82400</td>
+<td style="text-align: right;">780</td>
+<td style="text-align: right;">1159,48066</td>
+<td style="text-align: right;">980</td>
+<td style="text-align: right;">1396,54416</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">181</td>
+<td style="text-align: right;">367,99358</td>
+<td style="text-align: right;">381</td>
+<td style="text-align: right;">654,30192</td>
+<td style="text-align: right;">581</td>
+<td style="text-align: right;">914,73010</td>
+<td style="text-align: right;">781</td>
+<td style="text-align: right;">1161,39664</td>
+<td style="text-align: right;">981</td>
+<td style="text-align: right;">1397,83462</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">182</td>
+<td style="text-align: right;">368,96844</td>
+<td style="text-align: right;">382</td>
+<td style="text-align: right;">655,70946</td>
+<td style="text-align: right;">582</td>
+<td style="text-align: right;">916,35500</td>
+<td style="text-align: right;">782</td>
+<td style="text-align: right;">1162,48753</td>
+<td style="text-align: right;">982</td>
+<td style="text-align: right;">1398,83767</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">183</td>
+<td style="text-align: right;">370,05092</td>
+<td style="text-align: right;">383</td>
+<td style="text-align: right;">656,96408</td>
+<td style="text-align: right;">583</td>
+<td style="text-align: right;">917,82538</td>
+<td style="text-align: right;">783</td>
+<td style="text-align: right;">1163,70103</td>
+<td style="text-align: right;">983</td>
+<td style="text-align: right;">1399,83947</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">184</td>
+<td style="text-align: right;">373,06193</td>
+<td style="text-align: right;">384</td>
+<td style="text-align: right;">658,17561</td>
+<td style="text-align: right;">584</td>
+<td style="text-align: right;">918,83654</td>
+<td style="text-align: right;">784</td>
+<td style="text-align: right;">1164,73759</td>
+<td style="text-align: right;">984</td>
+<td style="text-align: right;">1400,42695</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">185</td>
+<td style="text-align: right;">373,86487</td>
+<td style="text-align: right;">385</td>
+<td style="text-align: right;">659,66385</td>
+<td style="text-align: right;">585</td>
+<td style="text-align: right;">919,44834</td>
+<td style="text-align: right;">785</td>
+<td style="text-align: right;">1165,27123</td>
+<td style="text-align: right;">985</td>
+<td style="text-align: right;">1402,56435</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">186</td>
+<td style="text-align: right;">375,82591</td>
+<td style="text-align: right;">386</td>
+<td style="text-align: right;">660,71673</td>
+<td style="text-align: right;">586</td>
+<td style="text-align: right;">921,15640</td>
+<td style="text-align: right;">786</td>
+<td style="text-align: right;">1166,94361</td>
+<td style="text-align: right;">986</td>
+<td style="text-align: right;">1402,97375</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">187</td>
+<td style="text-align: right;">376,32409</td>
+<td style="text-align: right;">387</td>
+<td style="text-align: right;">662,29659</td>
+<td style="text-align: right;">587</td>
+<td style="text-align: right;">922,50063</td>
+<td style="text-align: right;">787</td>
+<td style="text-align: right;">1168,08627</td>
+<td style="text-align: right;">987</td>
+<td style="text-align: right;">1404,00629</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">188</td>
+<td style="text-align: right;">378,43668</td>
+<td style="text-align: right;">388</td>
+<td style="text-align: right;">664,24460</td>
+<td style="text-align: right;">588</td>
+<td style="text-align: right;">923,28572</td>
+<td style="text-align: right;">788</td>
+<td style="text-align: right;">1169,69836</td>
+<td style="text-align: right;">988</td>
+<td style="text-align: right;">1405,66697</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">189</td>
+<td style="text-align: right;">379,87298</td>
+<td style="text-align: right;">389</td>
+<td style="text-align: right;">665,34276</td>
+<td style="text-align: right;">589</td>
+<td style="text-align: right;">924,77348</td>
+<td style="text-align: right;">789</td>
+<td style="text-align: right;">1170,46364</td>
+<td style="text-align: right;">989</td>
+<td style="text-align: right;">1407,08514</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">190</td>
+<td style="text-align: right;">381,48447</td>
+<td style="text-align: right;">390</td>
+<td style="text-align: right;">666,51515</td>
+<td style="text-align: right;">590</td>
+<td style="text-align: right;">926,55155</td>
+<td style="text-align: right;">790</td>
+<td style="text-align: right;">1172,12068</td>
+<td style="text-align: right;">990</td>
+<td style="text-align: right;">1408,13631</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">191</td>
+<td style="text-align: right;">383,44353</td>
+<td style="text-align: right;">391</td>
+<td style="text-align: right;">667,14849</td>
+<td style="text-align: right;">591</td>
+<td style="text-align: right;">927,85086</td>
+<td style="text-align: right;">791</td>
+<td style="text-align: right;">1173,30569</td>
+<td style="text-align: right;">991</td>
+<td style="text-align: right;">1409,32068</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">192</td>
+<td style="text-align: right;">384,95612</td>
+<td style="text-align: right;">392</td>
+<td style="text-align: right;">668,97585</td>
+<td style="text-align: right;">592</td>
+<td style="text-align: right;">928,66366</td>
+<td style="text-align: right;">792</td>
+<td style="text-align: right;">1174,23277</td>
+<td style="text-align: right;">992</td>
+<td style="text-align: right;">1410,02481</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">193</td>
+<td style="text-align: right;">385,86130</td>
+<td style="text-align: right;">393</td>
+<td style="text-align: right;">670,32359</td>
+<td style="text-align: right;">593</td>
+<td style="text-align: right;">929,87409</td>
+<td style="text-align: right;">793</td>
+<td style="text-align: right;">1175,21545</td>
+<td style="text-align: right;">993</td>
+<td style="text-align: right;">1411,25706</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">194</td>
+<td style="text-align: right;">387,22289</td>
+<td style="text-align: right;">394</td>
+<td style="text-align: right;">672,45818</td>
+<td style="text-align: right;">594</td>
+<td style="text-align: right;">931,00921</td>
+<td style="text-align: right;">794</td>
+<td style="text-align: right;">1176,63288</td>
+<td style="text-align: right;">994</td>
+<td style="text-align: right;">1411,96565</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">195</td>
+<td style="text-align: right;">388,84613</td>
+<td style="text-align: right;">395</td>
+<td style="text-align: right;">673,04358</td>
+<td style="text-align: right;">595</td>
+<td style="text-align: right;">931,85274</td>
+<td style="text-align: right;">795</td>
+<td style="text-align: right;">1177,10630</td>
+<td style="text-align: right;">995</td>
+<td style="text-align: right;">1413,84315</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">196</td>
+<td style="text-align: right;">391,45608</td>
+<td style="text-align: right;">396</td>
+<td style="text-align: right;">674,35590</td>
+<td style="text-align: right;">596</td>
+<td style="text-align: right;">934,38531</td>
+<td style="text-align: right;">796</td>
+<td style="text-align: right;">1179,70122</td>
+<td style="text-align: right;">996</td>
+<td style="text-align: right;">1415,58579</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">197</td>
+<td style="text-align: right;">392,24508</td>
+<td style="text-align: right;">397</td>
+<td style="text-align: right;">676,13967</td>
+<td style="text-align: right;">597</td>
+<td style="text-align: right;">934,99542</td>
+<td style="text-align: right;">797</td>
+<td style="text-align: right;">1180,65354</td>
+<td style="text-align: right;">997</td>
+<td style="text-align: right;">1415,78158</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">198</td>
+<td style="text-align: right;">393,42774</td>
+<td style="text-align: right;">398</td>
+<td style="text-align: right;">677,23018</td>
+<td style="text-align: right;">598</td>
+<td style="text-align: right;">936,22865</td>
+<td style="text-align: right;">798</td>
+<td style="text-align: right;">1181,26732</td>
+<td style="text-align: right;">998</td>
+<td style="text-align: right;">1417,10282</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">199</td>
+<td style="text-align: right;">395,58287</td>
+<td style="text-align: right;">399</td>
+<td style="text-align: right;">677,80044</td>
+<td style="text-align: right;">599</td>
+<td style="text-align: right;">937,53293</td>
+<td style="text-align: right;">799</td>
+<td style="text-align: right;">1182,58227</td>
+<td style="text-align: right;">999</td>
+<td style="text-align: right;">1418,69696</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">396,38185</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: right;">679,74220</td>
+<td style="text-align: right;">600</td>
+<td style="text-align: right;">939,02430</td>
+<td style="text-align: right;">800</td>
+<td style="text-align: right;">1183,71278</td>
+<td style="text-align: right;">1000</td>
+<td style="text-align: right;">1419,42248</td>
+</tr>
+</tbody>
+</table>
+<h2 id="annexe-b.-contrôles-et-reproductibilité">Annexe B. Contrôles et
+reproductibilité</h2>
+<p><strong>Scripts</strong> (déposés avec la pièce) :</p>
+<ul>
+<li><code>z4.c</code> : les quatre outils (tour de 2, de 3, de 6, rails
+refermés par 35, période 210), N = 1 000 020, balayage de la droite ½ au
+pas 0,02 de 10 à 1 420, affinage par sécante complexe libre, tri des
+zéros de l’outil sur Re s = 1. Compilé
+<code>gcc -O3 -march=native</code>.</li>
+<li><code>verif_zeros_piece.py</code> (mpmath, sympy) : 29 contrôles,
+plus la règle du facteur (1 − x) de la puissance 1 à 12 ;, 29 réussis.
+La méthode d’Euler de 1749 sur les puissances 1, 2, 3, 4, 6 ; le
+contrôle par x → 1 de 1 − 4 + 9 − 16 + … ; les zéros sous zéro aux
+places 2, 4, 6, 8 et leur absence en 1 et 3 ; les quatre pas 2π/ln b ;
+la fermeture des poids sur un tour pour chaque outil (70 rails sur 210
+places, somme des poids nulle) ; Bâle sur le carré (π/2)² ; le
+coefficient 1/6 ; le premier et le millième zéro contre un calcul
+extérieur.</li>
+<li><code>compare4.py</code> (mpmath) : compare les quatre listes deux à
+deux et au calcul extérieur, et vérifie que chaque zéro d’outil est un
+multiple entier de son pas.</li>
+<li><code>z5.c</code> : clôtures par les quatre familles du tour de six,
+poids quelconques, N = 600 000, départs sur quatre droites de la hauteur
+0 à 60, affinage libre (section 3.3).</li>
+<li><code>trous.py</code> (numpy) : les premiers et leurs puissances
+jusqu’à 2 000 000, adoucis au bord du compte ; pics de 10 à 50.</li>
+</ul>
+<p><strong>Lean.</strong> Dépôt
+<code>fbastos-spec/bastos-arc-chantiers</code>, branche
+<code>main</code> : étapes 7, 15, 30, 31, 42, 46, 47 sur Lean 4 et
+Mathlib ; étape 52 avec Lean seul. Seuls <code>propext</code>,
+<code>Classical.choice</code> et <code>Quot.sound</code>.</p>
+<p><strong>Sources reçues.</strong> Euler, E41 (1735, Bâle), E72 (1737,
+le produit), E352 (écrit en 1749, publié en 1768, <em>Mémoires de
+l’Académie de Berlin</em> 17, p. 83 à 106 ; Opera Omnia I.15, p. 70 à
+90). Weierstrass (1876, le produit sur les zéros). Gauss,
+<em>Disquisitiones Arithmeticae</em> (1801), article 1. Riemann (1859).
+Von Mangoldt (1895). Alpöge (20 novembre 2026 ; certifié en Lean le
+21).</p>
+<p><strong>Adresses du corpus.</strong> Registre des Erreurs, R.157
+(Euler, les deux colonnes). Volume 5, chapitre 3 ([3.2] à [3.13]) et
+chapitre 4 ([4.5], [4.6], [4.8], [4.24], [4.25]). Volume 6, chapitre 13
+(13.6) et chapitre 14 (É 14.9 à 14.14). <em>L’énigme de Riemann
+fabriquée par l’outil</em>, v0.8 (thèse, 0.0). <em>La fonction zêta de
+Riemann dans la bande critique</em>, v0.6. <em>Riemann par le tour de
+6</em>, v0.6. <em>Des zéros sous zéro</em>, v1.2 (4.2). <em>π n’est pas
+irrationnel, la mesure oui</em>, v0.12 (10.1 ter). <em>Le Tiroir de
+Gauss</em>, v0.2.</p>
+<h2 id="annexe-c.-versions">Annexe C. Versions</h2>
+<p>Rien n’est effacé ; les ajouts sont datés.</p>
+<p><strong>v0.2 (18 décembre 2026).</strong> Sur une relecture
+extérieure, recomptée ici, et sur l’accord de l’auteur. Ajoutés : 1.3
+bis (la règle du facteur (1 − x) pour toutes les puissances paires) ;
+1.3 ter (le tour de 2 est la série de 1749, et aucune clôture ne va sous
+zéro) ; 3.3 (les clôtures à poids inégaux mettent des zéros d’outil dans
+la bande, hors de ½ ; les 13 manqués jusqu’à 60 ne bougent pas) ; en
+section 5, trois précisions (aucune division ni prolongement, le critère
+du changement d’outil, le pas du balayage). Corrigés, parce que 3.3 les
+rend trop étroits : la thèse, 3.2 et 5 disaient que les zéros d’outil
+sont sur la droite 1 ; c’est vrai des tours à poids égaux, non de toute
+clôture. Non repris : les trois coquilles signalées par la relecture
+(une parenthèse en trop deux fois, « ces 000 ») n’existent pas dans le
+PDF ; elles venaient d’une lecture de la couche texte.</p>
+<p><strong>v0.1 (18 décembre 2026).</strong> Première version.</p>
+
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap footgrid">
+<span class="sceau">Filipe Bastos · ARC</span>
+<p>© 2026 · Architecture de la Cohérence Relationnelle · CC BY 4.0</p>
+<p class="mono">φ(x) = 9 − x · k = 1/2</p>
+</div>
+</footer>
+
+
+
+
+
+<script src="/assets/lang.js?v=5" defer></script>
+</body></html>
