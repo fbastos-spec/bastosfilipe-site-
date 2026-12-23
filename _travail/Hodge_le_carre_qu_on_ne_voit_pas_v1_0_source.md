@@ -404,7 +404,7 @@ Il faut dire ici ce qui est déjà su, parce que le corpus ne prend rien et ne c
 
 **Reproduction.** Les six fichiers n'importent rien : ils se vérifient avec Lean seul, en quelques secondes. Ils sont dans le dépôt public `fbastos-spec/bastos-arc-chantiers`, dossier `hodge/`, et compilent avec Lean 4.32.0 ; le script `verifier_hodge_pnp.py` relit leurs axiomes à chaque envoi et refuse `sorry`.
 
-**Journal des versions.** Version 0.1, 20 décembre 2026 : première charpente. Version 0.2, 20 décembre 2026 : sur la correction de l'auteur, le mémoire ne dit plus que l'énoncé n'est « ni prouvé ni réfuté » ; il dit qu'il est faux par structure (résumé, portée, tête de la section 8, 8.4 bis, 8.6, section 9). La v0.1 parlait comme Strawson ; l'auteur parle comme Russell. Version 0.3, 20 décembre 2026 : sur la correction de l'auteur, l'absence de contre-exemple n'est plus écrite comme une réserve ; elle est le refus de jouer (résumé, portée, 8.5, 8.6, section 9). Les fichiers Lean sont les mêmes. Version 0.4, 20 décembre 2026 : la portée dit d'abord ce qui distingue le mémoire, expliquer le pourquoi, avec la définition des mathématiques de l'auteur, sa phrase sur la reproduction, leurs témoins et le compte des lignes ; la section 0.3 ne dit plus « du dehors », elle dit « par en bas ». Version 0.5, 20 décembre 2026 : sur la demande de l'auteur (« isolé chaque formule et refait les pas »), section 5 bis : leurs gestes un par un, de 1924 à 2002, et l'étape 5 compilée (la réparation de 1962). Rien d'autre n'est changé, hormis les comptes de lignes et d'énoncés. Version 1.0, 23 décembre 2026 : version officielle. Le texte est celui de la version 0.5 du 20 décembre 2026. Les six fichiers sont déposés dans `fbastos-spec/bastos-arc-chantiers` et compilent avec Lean 4.32.0, la version épinglée du dépôt ; ils portent la marque de l'auteur. Titre de la version 1.0 : *La conjecture de Hodge est fausse par structure* ; l'ancien titre de travail était *La conjecture de Hodge, la preuve finale : le carré qu'on ne voit pas*.
+**Journal des versions.** Version 0.1, 20 décembre 2026 : première charpente. Version 0.2, 20 décembre 2026 : sur la correction de l'auteur, le mémoire ne dit plus que l'énoncé n'est « ni prouvé ni réfuté » ; il dit qu'il est faux par structure (résumé, portée, tête de la section 8, 8.4 bis, 8.6, section 9). La v0.1 parlait comme Strawson ; l'auteur parle comme Russell. Version 0.3, 20 décembre 2026 : sur la correction de l'auteur, l'absence de contre-exemple n'est plus écrite comme une réserve ; elle est le refus de jouer (résumé, portée, 8.5, 8.6, section 9). Les fichiers Lean sont les mêmes. Version 0.4, 20 décembre 2026 : la portée dit d'abord ce qui distingue le mémoire, expliquer le pourquoi, avec la définition des mathématiques de l'auteur, sa phrase sur la reproduction, leurs témoins et le compte des lignes ; la section 0.3 ne dit plus « du dehors », elle dit « par en bas ». Version 0.5, 20 décembre 2026 : sur la demande de l'auteur (« isolé chaque formule et refait les pas »), section 5 bis : leurs gestes un par un, de 1924 à 2002, et l'étape 5 compilée (la réparation de 1962). Rien d'autre n'est changé, hormis les comptes de lignes et d'énoncés. Version 1.0, 23 décembre 2026 : version officielle. Le texte est celui de la version 0.5 du 20 décembre 2026. Les six fichiers sont déposés dans `fbastos-spec/bastos-arc-chantiers` et compilent avec Lean 4.32.0, la version épinglée du dépôt ; ils portent la marque de l'auteur. Titre de la version 1.0 : *La conjecture de Hodge est fausse par structure* ; l'ancien titre de travail était *La conjecture de Hodge, la preuve finale : le carré qu'on ne voit pas*. Le 23 décembre 2026, les commentaires des étapes 3 et 4 du code Lean sont passés en anglais, dans le dépôt comme ici ; les énoncés ne changent pas.
 
 *Modèle, questions, lectures et règles : Filipe Bastos. Scribe : Claude, sous la contradiction de l'auteur. Calculs, formulations et audits assistés par IA (ChatGPT, Gemini, DeepSeek, GLM), à sa demande.*
 
@@ -551,11 +551,11 @@ ORCID 0009-0003-6671-1323 · Lean formalisation with Claude (Anthropic).
 -/
 
 /-
-Hodge, étape 3 (20 décembre 2026) : le raccord entre le losange et la torsion.
-Le losange de dimension n est un carré de positions (p, q), p et q de 0 à n.
-Leurs deux miroirs : la conjugaison (p, q) -> (q, p) et Serre (p, q) -> (n - p, n - q).
-Le geste qu'ils n'écrivent pas : le quart de tour (p, q) -> (q, n - p).
-Lean seul, sans Mathlib. Les nombres de Hodge d'une courbe (1, g, g, 1) sont cités, pas prouvés ici.
+Hodge, step 3 (20 December 2026): the link between the diamond and the torsion.
+The diamond of dimension n is a square of positions (p, q), p and q from 0 to n.
+Their two mirrors: conjugation (p, q) -> (q, p) and Serre (p, q) -> (n - p, n - q).
+The gesture they do not write: the quarter turn (p, q) -> (q, n - p).
+Lean alone, no Mathlib. The Hodge numbers of a curve (1, g, g, 1) are cited, not proved here.
 -/
 namespace Bastos.ARC.Hodge3
 
@@ -564,36 +564,36 @@ def serre (n : Nat) (x : Nat × Nat) : Nat × Nat := (n - x.1, n - x.2)
 def quarter (n : Nat) (x : Nat × Nat) : Nat × Nat := (x.2, n - x.1)
 def quarterBack (n : Nat) (x : Nat × Nat) : Nat × Nat := (n - x.2, x.1)
 
-/-- (a) Serre est le carré du quart de tour, dans un sens comme dans l'autre :
-    un seul carré, deux racines. -/
+/-- (a) Serre is the square of the quarter turn, in one direction as in the other:
+    one square, two roots. -/
 theorem serre_is_the_square_of_the_quarter_turn (n : Nat) (x : Nat × Nat) :
     quarter n (quarter n x) = serre n x ∧ quarterBack n (quarterBack n x) = serre n x := by
   constructor <;> rfl
 
-/-- (b) Serre revient en deux gestes, le quart de tour en quatre. -/
+/-- (b) Serre comes back in two gestures, the quarter turn in four. -/
 theorem two_against_four (n p q : Nat) (hp : p ≤ n) (hq : q ≤ n) :
     serre n (serre n (p, q)) = (p, q) ∧
     quarter n (quarter n (quarter n (quarter n (p, q)))) = (p, q) := by
   simp only [serre, quarter]
   constructor <;> (apply Prod.ext <;> simp <;> omega)
 
-/-- (c) Le quart de tour ne revient en deux gestes qu'au centre ;
-    en dimension impaire le centre est vide, il ne revient donc nulle part. -/
+/-- (c) The quarter turn comes back in two gestures only at the centre;
+    in odd dimension the centre is empty, so it comes back nowhere. -/
 theorem the_quarter_turn_returns_in_two_only_at_the_centre (n p q : Nat) (hp : p ≤ n) (hq : q ≤ n) :
     quarter n (quarter n (p, q)) = (p, q) ↔ (2 * p = n ∧ 2 * q = n) := by
   simp only [quarter, Prod.mk.injEq]
   omega
 
-/-- (d) Leurs deux miroirs commutent, et leur composé est l'autre diagonale :
-    à eux deux ils ne font que quatre gestes. -/
+/-- (d) Their two mirrors commute, and their composite is the other diagonal:
+    between them they make only four gestures. -/
 theorem the_two_mirrors_commute (n : Nat) (x : Nat × Nat) :
     conj (serre n x) = serre n (conj x) ∧ conj (serre n x) = (n - x.2, n - x.1) := by
   constructor <;> rfl
 
-/-- Losange d'une courbe de genre g (cité) : 1 en (0,0) et (1,1), g en (1,0) et (0,1). -/
+/-- Diamond of a curve of genus g (cited): 1 at (0,0) and (1,1), g at (1,0) and (0,1). -/
 def curveDiamond (g : Nat) (x : Nat × Nat) : Nat := if x.1 = x.2 then 1 else g
 
-/-- (e) Le losange d'une courbe garde le quart de tour si et seulement si g = 1 : le beigne. -/
+/-- (e) The diamond of a curve keeps the quarter turn if and only if g = 1: the doughnut. -/
 theorem only_the_torus_keeps_the_quarter_turn (g : Nat) :
     (curveDiamond g (quarter 1 (0, 0)) = curveDiamond g (0, 0) ∧
      curveDiamond g (quarter 1 (0, 1)) = curveDiamond g (0, 1) ∧
@@ -622,33 +622,33 @@ ORCID 0009-0003-6671-1323 · Lean formalisation with Claude (Anthropic).
 -/
 
 /-
-Hodge, étape 4 (20 décembre 2026) : le pont.
-Un nombre est une paire (tours, adresse) : n = 9 × tours + adresse.
-Un type de Hodge est une paire (p, q). On lit p = tours, q = adresse, sur le carré 1 à 8.
-Lean seul, sans Mathlib. L'identification p = tours, q = adresse est la lecture ; les comptes sont compilés.
+Hodge, step 4 (20 December 2026): the bridge.
+A number is a pair (turns, address): n = 9 × turns + address.
+A Hodge type is a pair (p, q). We read p = turns, q = address, on the square 1 to 8.
+Lean alone, no Mathlib. The identification p = turns, q = address is the reading; the counts are compiled.
 -/
 namespace Bastos.ARC.Hodge4
 
 def num (k a : Nat) : Nat := 9 * k + a
 
-/-- (a) La conjugaison échange tours et adresse : elle déplace le nombre de 8 fois leur écart. -/
+/-- (a) Conjugation exchanges turns and address: it moves the number by 8 times their gap. -/
 theorem conjugation_moves_by_the_octet (k a : Nat) (h : a ≤ k) :
     num k a = num a k + 8 * (k - a) := by unfold num; omega
 
-/-- (b) Un nombre et son conjugué font ensemble 10 fois le degré. -/
+/-- (b) A number and its conjugate together make 10 times the degree. -/
 theorem a_number_and_its_conjugate (k a : Nat) : num k a + num a k = 10 * (k + a) := by
   unfold num; omega
 
-/-- (c) Fixe sous la conjugaison si et seulement si tours = adresse ; le nombre est alors 10 × adresse. -/
+/-- (c) Fixed under conjugation if and only if turns = address; the number is then 10 × address. -/
 theorem the_axis_is_tours_equal_address (k a : Nat) :
     (num k a = num a k ↔ k = a) ∧ num a a = 10 * a := by unfold num; omega
 
-/-- (d) Sur une ligne de degré d (tours + adresse = d), les nombres vont par pas de 8. -/
+/-- (d) On a line of degree d (turns + address = d), the numbers go by steps of 8. -/
 theorem a_degree_line_walks_by_eight (d k : Nat) (h : k ≤ d) : num k (d - k) = 8 * k + d := by
   unfold num; omega
 
-/-- (e) Serre, le complément à 9 sur chaque coordonnée, envoie n sur 90 − n ;
-    son centre serait 45, et aucune case n'y est : le centre est vide. -/
+/-- (e) Serre, the complement to 9 on each coordinate, sends n to 90 − n;
+    its centre would be 45, and no cell is there: the centre is empty. -/
 theorem serre_is_the_complement (k a : Nat) (hk : k ≤ 9) (ha : a ≤ 9) :
     num (9 - k) (9 - a) + num k a = 90 ∧ ¬ (2 * k = 9) := by unfold num; omega
 
