@@ -1,6 +1,6 @@
 ---
-title: "La conjecture de Hodge, la preuve finale : le carré qu'on ne voit pas"
-subtitle: "La question démontée dans son cadre : ce qui existe, ce que la lecture fabrique et la charge renvoyée, vérifié en Lean 4"
+title: "La conjecture de Hodge est fausse par structure"
+subtitle: "Le type vient de la lecture, pas du cycle · vérifié en Lean 4"
 author: "Filipe Bastos · Corpus ARC (Architecture de la Cohérence Relationnelle)"
 date: "Mémoire, version 1.0 · 23 décembre 2026 · Licence CC BY 4.0"
 lang: fr
@@ -36,7 +36,7 @@ Ce mémoire dit, sur chaque point, pourquoi :
 
 Chacun de ces pourquoi est un compte direct, fait au sous-sol de leur cadre (0.3).
 
-C'est en ce sens, et en ce sens seul, que le titre porte le mot « finale » : au sens où les réponses de Gödel et Cohen, de Matiyasevich, d'Abel, de Wantzel et de Lindemann sont finales (section 0.5).
+Ce mémoire est final au sens, et en ce sens seul, où les réponses de Gödel et Cohen, de Matiyasevich, d'Abel, de Wantzel et de Lindemann sont finales (section 0.5).
 
 # 0. Avant la preuve : ce que veut dire résoudre une question
 
@@ -404,7 +404,7 @@ Il faut dire ici ce qui est déjà su, parce que le corpus ne prend rien et ne c
 
 **Reproduction.** Les six fichiers n'importent rien : ils se vérifient avec Lean seul, en quelques secondes. Ils sont dans le dépôt public `fbastos-spec/bastos-arc-chantiers`, dossier `hodge/`, et compilent avec Lean 4.32.0 ; le script `verifier_hodge_pnp.py` relit leurs axiomes à chaque envoi et refuse `sorry`.
 
-**Journal des versions.** Version 0.1, 20 décembre 2026 : première charpente. Version 0.2, 20 décembre 2026 : sur la correction de l'auteur, le mémoire ne dit plus que l'énoncé n'est « ni prouvé ni réfuté » ; il dit qu'il est faux par structure (résumé, portée, tête de la section 8, 8.4 bis, 8.6, section 9). La v0.1 parlait comme Strawson ; l'auteur parle comme Russell. Version 0.3, 20 décembre 2026 : sur la correction de l'auteur, l'absence de contre-exemple n'est plus écrite comme une réserve ; elle est le refus de jouer (résumé, portée, 8.5, 8.6, section 9). Les fichiers Lean sont les mêmes. Version 0.4, 20 décembre 2026 : la portée dit d'abord ce qui distingue le mémoire, expliquer le pourquoi, avec la définition des mathématiques de l'auteur, sa phrase sur la reproduction, leurs témoins et le compte des lignes ; la section 0.3 ne dit plus « du dehors », elle dit « par en bas ». Version 0.5, 20 décembre 2026 : sur la demande de l'auteur (« isolé chaque formule et refait les pas »), section 5 bis : leurs gestes un par un, de 1924 à 2002, et l'étape 5 compilée (la réparation de 1962). Rien d'autre n'est changé, hormis les comptes de lignes et d'énoncés. Version 1.0, 23 décembre 2026 : version officielle. Le texte est celui de la version 0.5 du 20 décembre 2026. Les six fichiers sont déposés dans `fbastos-spec/bastos-arc-chantiers` et compilent avec Lean 4.32.0, la version épinglée du dépôt ; ils portent la marque de l'auteur.
+**Journal des versions.** Version 0.1, 20 décembre 2026 : première charpente. Version 0.2, 20 décembre 2026 : sur la correction de l'auteur, le mémoire ne dit plus que l'énoncé n'est « ni prouvé ni réfuté » ; il dit qu'il est faux par structure (résumé, portée, tête de la section 8, 8.4 bis, 8.6, section 9). La v0.1 parlait comme Strawson ; l'auteur parle comme Russell. Version 0.3, 20 décembre 2026 : sur la correction de l'auteur, l'absence de contre-exemple n'est plus écrite comme une réserve ; elle est le refus de jouer (résumé, portée, 8.5, 8.6, section 9). Les fichiers Lean sont les mêmes. Version 0.4, 20 décembre 2026 : la portée dit d'abord ce qui distingue le mémoire, expliquer le pourquoi, avec la définition des mathématiques de l'auteur, sa phrase sur la reproduction, leurs témoins et le compte des lignes ; la section 0.3 ne dit plus « du dehors », elle dit « par en bas ». Version 0.5, 20 décembre 2026 : sur la demande de l'auteur (« isolé chaque formule et refait les pas »), section 5 bis : leurs gestes un par un, de 1924 à 2002, et l'étape 5 compilée (la réparation de 1962). Rien d'autre n'est changé, hormis les comptes de lignes et d'énoncés. Version 1.0, 23 décembre 2026 : version officielle. Le texte est celui de la version 0.5 du 20 décembre 2026. Les six fichiers sont déposés dans `fbastos-spec/bastos-arc-chantiers` et compilent avec Lean 4.32.0, la version épinglée du dépôt ; ils portent la marque de l'auteur. Titre de la version 1.0 : *La conjecture de Hodge est fausse par structure* ; l'ancien titre de travail était *La conjecture de Hodge, la preuve finale : le carré qu'on ne voit pas*.
 
 *Modèle, questions, lectures et règles : Filipe Bastos. Scribe : Claude, sous la contradiction de l'auteur. Calculs, formulations et audits assistés par IA (ChatGPT, Gemini, DeepSeek, GLM), à sa demande.*
 
