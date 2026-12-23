@@ -36,7 +36,7 @@
 <p style="font-size:.85rem;margin:0 0 6px"><a href="/bibliotheque-des-documents/">Bibliothèque des documents</a> / Dossier</p>
 <h1 class="entry-title">P contre NP est une question fausse par structure</h1>
 <p class="d-sub">La difficulté est dans le pli qui jette le tour, pas dans le problème · vérifié en Lean 4</p>
-<p class="d-note"><b>Avant de lire : <a href="/arc/dossiers/lire/La_marche_v0_8/">La marche</a>.</b> Version texte du dossier, pour la lecture en ligne, la recherche et les moteurs de réponse. Le PDF fait foi : <a href="/arc/dossiers/P_contre_NP_la_racine_a_deux_faces_v1_0.pdf">télécharger le PDF</a>. Version 1.0, 23 décembre 2026 : version officielle ; le texte est celui de la version 0.13 du 20 décembre 2026. Lean : dépôt public <a href="https://github.com/fbastos-spec/bastos-arc-chantiers">fbastos-spec/bastos-arc-chantiers</a>, dossier <code>pnp/</code>, neuf fichiers, Lean 4.32.0. Filipe Bastos · Corpus ARC · CC BY 4.0.</p>
+<p class="d-note"><b>Avant de lire : <a href="/arc/dossiers/lire/La_marche_v0_8/">La marche</a>.</b> Version texte du dossier, pour la lecture en ligne, la recherche et les moteurs de réponse. Le PDF fait foi : <a href="/arc/dossiers/P_contre_NP_la_racine_a_deux_faces_v1_0.pdf">télécharger le PDF</a>. Version 1.0, 23 décembre 2026 : version officielle ; le texte est celui de la version 0.13 du 20 décembre 2026. Lean : dépôt public <a href="https://github.com/fbastos-spec/bastos-arc-chantiers">fbastos-spec/bastos-arc-chantiers</a>, dossier <code>pnp/</code>, neuf fichiers, Lean 4.32.0. <a href="/arc/dossiers/lire/P_versus_NP_Is_a_Question_False_by_Structure_v1_0_en/">English edition</a>. Filipe Bastos · Corpus ARC · CC BY 4.0.</p>
 <p><strong>Résumé.</strong> La question P contre NP demande si tout problème dont une solution se vérifie vite se règle vite. Ce mémoire soutient qu’elle est fausse par structure : elle prête à l’objet une difficulté que la structure place ailleurs, dans le pli qui jette le tour et dans le compte qui dit combien sans dire qui, et elle demande le prix de retrouver un registre que son propre outil a jeté. Il procède comme les mémoires sur Birch et Swinnerton-Dyer et sur Hodge. Neuf étapes compilées en Lean 4, sans bibliothèque et sans l’axiome qui porte le raisonnement par l’absurde, établissent : que mettre au carré est un geste et que la racine a deux faces, que seul le compte des tours distingue ; que trois ne rentre pas dans deux, parce que le compte de trois a une retenue et un chiffre et que le compte ne donne pas toujours l’adresse ; et que toute instance finie se règle par une marche finie, l’exposant n’appartenant à aucune. Le mémoire explique ensuite pourquoi leur cadre ne peut pas répondre : trois de leurs propres théorèmes déclarent impuissantes trois familles entières de leurs outils, et leur seul moyen de certifier une difficulté est le pli qui jette les tours. Il dit enfin comment la frontière se lit avec les neuf positions : par le compte de trois, et par la question que l’énoncé ne pose pas, qui paie. Il travaille au sous-sol de leur cadre, sur leurs propres objets, et n’a pas à monter à l’étage où se tranche l’égalité. Ce qui le distingue est dit dès la portée : il ne conclut pas par l’absurde, il explique le pourquoi.</p>
 <p><strong>Mots-clés.</strong> P contre NP ; certificat ; racine carrée ; retenue ; preuves naturelles ; relativisation ; preuve par l’absurde ; numération sans zéro ; Lean 4 ; corpus ARC.</p>
 <p><strong>Statuts.</strong> <strong>[Lean]</strong> : énoncé compilé. <strong>[Th]</strong> : compte exact ou théorème du corpus, refait. <strong>[F]</strong> : résultat déjà su, avec son nom et sa date. <strong>[Corpus]</strong> : lecture de l’auteur, sous les axiomes du corpus. <strong>[A]</strong> : axiome de l’auteur.</p>
@@ -480,7 +480,7 @@
 <li>OpenAI, dépôt public <code>openai/math</code>, état du 19 décembre 2026 (compte de 5.5).</li>
 </ol>
 <p><strong>Reproduction.</strong> Les neuf fichiers n’importent rien : ils se vérifient avec Lean seul, en quelques secondes. Ils sont dans le dépôt public <code>fbastos-spec/bastos-arc-chantiers</code>, dossier <code>pnp/</code>, et compilent avec Lean 4.32.0 ; le script <code>verifier_hodge_pnp.py</code> relit leurs axiomes à chaque envoi et refuse <code>sorry</code> et <code>Classical.choice</code>.</p>
-<p><strong>Journal des versions.</strong> Version 0.1, 20 décembre 2026 : première charpente. Version 0.2, 20 décembre 2026 : sur la demande de l’auteur, la portée dit d’abord ce qui distingue le mémoire, expliquer le pourquoi, avec les cinq pourquoi et leurs adresses. Rien d’autre n’est changé. Version 0.3, 20 décembre 2026 : sur la correction de l’auteur, le mémoire ne dit plus qu’il regarde leur cadre « du dehors » ; il dit qu’il passe par en bas et travaille au sous-sol de leur cadre, sur leurs propres objets (0.3, portée, 8.6). Version 0.4, 20 décembre 2026 : la portée reçoit la définition des mathématiques de l’auteur, sa phrase sur la reproduction, leurs témoins (Vico, Feynman, Thurston) et le compte des lignes. Version 0.5, 20 décembre 2026 : sur la demande de l’auteur (« isolé chaque formule et refait les pas »), section 5 bis : leurs gestes un par un, de 1936 à 2000, et l’étape 4 compilée (le pire cas, le oui ou non, l’étiquette polynomiale). Rien d’autre n’est changé, hormis les comptes de lignes et d’énoncés. Version 0.6, 20 décembre 2026 : sur une relecture extérieure remise par l’auteur, section 4.4 (le pont entre les étapes 2 et 3, le compte sur Schaefer, la descente sans aucun axiome ; étape 5 compilée) et trois objections ajoutées à la section 9 (le circuit fini, 2⁵⁰⁰, les deux négations de Russell). Non repris de cette relecture : son écriture du pli par les opérateurs de division, qui n’est pas dans les objets du corpus, et ses parallèles (revêtements, 2-adiques, Landauer, Bennett), non vérifiés ici. Version 0.7, 20 décembre 2026 : corrections, sur une seconde relecture extérieure remise par l’auteur. (1) L’énoncé <code>the_bits_are_the_turns</code> inscrivait une adresse nulle à la clôture ; il est récrit avec les adresses de 1 à 16, la clôture gardée (règle première du corpus : jamais de 0), et <code>the_closure_stays_the_closure</code> est ajouté. (2) 4.1 précise la grille. (3) 4.2 : « pas toujours qui ». (4) Section 2 et section 9 : la borne de circuit mise à jour. (5) 5.5 : le compte de <code>False.elim</code> séparé de celui de <code>by_contra</code>. Ces cinq fautes étaient du scribe. La thèse de 8.4 n’est pas touchée. Version 0.8, 20 décembre 2026 : sur la correction de l’auteur (« la règle qui se répète est une structure »), 8.4 et 8.4 bis sont récrites : la thèse s’appuie sur la structure compilée à tout rang et sur le registre jeté, non plus sur la file sans fin. L’ancienne raison est inscrite aux retraits (8.5) ; la charge de 8.5, le résumé, la portée et une précision datée aux sections 3 et 5.3 suivent. Version 0.9, 20 décembre 2026 : section 4.5 et étape 6 compilée (le compte des relations rend l’adresse ; le retrait d’une ligne donne l’absent). La lecture vient de la note de ChatGPT du même jour, remise par l’auteur ; les comptes ont été refaits, compilés et écrits ici, dans la langue du mémoire. La ligne de 8.2 qui disait encore « à l’infini » est corrigée. Version 0.10, 20 décembre 2026 : sur la demande de l’auteur (« regardons ailleurs », puis « tout est écrit, va lire »), sections 4.6 et 4.7 et étapes 7 et 8 compilées. 4.6 : aucune moitié lue seule ne donne l’adresse, pour toute instance ; compte exhaustif à 4, 5 et 6 joueurs. 4.7 : une règle seule ne brise pas tard, et elle brise exactement quand une paire est cachée dans le trio ; 36 règles comptées jusqu’à 1 000. La section 7 et 8.4 bis renvoient à 4.6. Version 0.11, 20 décembre 2026 : sur une relecture extérieure de la v0.10 remise par l’auteur, recomptée ici. Corrections du scribe : 4.7 (les comptes à 10 joueurs, la borne à 1 034, « à 8 joueurs au plus ») ; 4.5 (la famille au-delà de 4 joueurs n’est plus « un sur trois ») ; 4.6 (le tiers compilé pour toute instance, deux énoncés ajoutés à l’étape 7) ; la source des totaux de l’archive Riemann ; la fin de la section 9, qui s’appuyait encore sur une raison retirée. Sur le fond : 4.6 reçoit le compte des retenues gardées ; 8.1, 8.4 bis et la charge de 8.5 nomment les deux endroits, le tour jeté par le pli et le compte qui dit combien sans dire qui ; troisième retrait inscrit. Non repris : les trois fichiers Lean proposés par cette relecture (non recompilés ici) et sa remarque sur la section 0.5, laissée à l’auteur. Version 0.12, 20 décembre 2026 : sur le « go » de l’auteur, 8.4 est enrichie. Elle nomme les deux structures compilées (le doublement à tout rang, les contraintes pour toute instance), dit pour chacune ce qui est dit dur, et renvoie aux sections 4.5, 4.7 et 5 bis.2. Sa dernière phrase couvre les deux cas. Version 0.13, 20 décembre 2026 : sur la demande de l’auteur (« les exceptions, on peut les trouver, les définir et expliquer la règle »), section 4.8 et étape 9 compilée. Toutes les instances sans adresse à 4, 5 et 6 joueurs entrent dans trois niveaux : le tiers seul, le tiers local, le joueur compté sous rien. Le point de départ à quatre joueurs vient d’une note de ChatGPT du même jour, recomptée ; son passage par une moyenne n’est pas repris. 8.3 est alignée sur 8.4, et 8.4 renvoie à 4.8. Version 1.0, 23 décembre 2026 : version officielle. Le texte est celui de la version 0.13 du 20 décembre 2026. Les neuf fichiers sont déposés dans <code>fbastos-spec/bastos-arc-chantiers</code> et compilent avec Lean 4.32.0, la version épinglée du dépôt ; ils portent la marque de l’auteur. Sous cette version, le compte des axiomes est refait : trente et un énoncés sans aucun axiome, onze du seul <code>propext</code> (4 et section 10) ; aucun ne dépend de <code>Classical.choice</code>. Le script <code>niveau3.py</code> cité en 4.8 est refait et joint. Titre de la version 1.0 : <em>P contre NP est une question fausse par structure</em> ; l’ancien titre de travail était <em>P contre NP, la preuve finale : la racine a deux faces</em>.</p>
+<p><strong>Journal des versions.</strong> Version 0.1, 20 décembre 2026 : première charpente. Version 0.2, 20 décembre 2026 : sur la demande de l’auteur, la portée dit d’abord ce qui distingue le mémoire, expliquer le pourquoi, avec les cinq pourquoi et leurs adresses. Rien d’autre n’est changé. Version 0.3, 20 décembre 2026 : sur la correction de l’auteur, le mémoire ne dit plus qu’il regarde leur cadre « du dehors » ; il dit qu’il passe par en bas et travaille au sous-sol de leur cadre, sur leurs propres objets (0.3, portée, 8.6). Version 0.4, 20 décembre 2026 : la portée reçoit la définition des mathématiques de l’auteur, sa phrase sur la reproduction, leurs témoins (Vico, Feynman, Thurston) et le compte des lignes. Version 0.5, 20 décembre 2026 : sur la demande de l’auteur (« isolé chaque formule et refait les pas »), section 5 bis : leurs gestes un par un, de 1936 à 2000, et l’étape 4 compilée (le pire cas, le oui ou non, l’étiquette polynomiale). Rien d’autre n’est changé, hormis les comptes de lignes et d’énoncés. Version 0.6, 20 décembre 2026 : sur une relecture extérieure remise par l’auteur, section 4.4 (le pont entre les étapes 2 et 3, le compte sur Schaefer, la descente sans aucun axiome ; étape 5 compilée) et trois objections ajoutées à la section 9 (le circuit fini, 2⁵⁰⁰, les deux négations de Russell). Non repris de cette relecture : son écriture du pli par les opérateurs de division, qui n’est pas dans les objets du corpus, et ses parallèles (revêtements, 2-adiques, Landauer, Bennett), non vérifiés ici. Version 0.7, 20 décembre 2026 : corrections, sur une seconde relecture extérieure remise par l’auteur. (1) L’énoncé <code>the_bits_are_the_turns</code> inscrivait une adresse nulle à la clôture ; il est récrit avec les adresses de 1 à 16, la clôture gardée (règle première du corpus : jamais de 0), et <code>the_closure_stays_the_closure</code> est ajouté. (2) 4.1 précise la grille. (3) 4.2 : « pas toujours qui ». (4) Section 2 et section 9 : la borne de circuit mise à jour. (5) 5.5 : le compte de <code>False.elim</code> séparé de celui de <code>by_contra</code>. Ces cinq fautes étaient du scribe. La thèse de 8.4 n’est pas touchée. Version 0.8, 20 décembre 2026 : sur la correction de l’auteur (« la règle qui se répète est une structure »), 8.4 et 8.4 bis sont récrites : la thèse s’appuie sur la structure compilée à tout rang et sur le registre jeté, non plus sur la file sans fin. L’ancienne raison est inscrite aux retraits (8.5) ; la charge de 8.5, le résumé, la portée et une précision datée aux sections 3 et 5.3 suivent. Version 0.9, 20 décembre 2026 : section 4.5 et étape 6 compilée (le compte des relations rend l’adresse ; le retrait d’une ligne donne l’absent). La lecture vient de la note de ChatGPT du même jour, remise par l’auteur ; les comptes ont été refaits, compilés et écrits ici, dans la langue du mémoire. La ligne de 8.2 qui disait encore « à l’infini » est corrigée. Version 0.10, 20 décembre 2026 : sur la demande de l’auteur (« regardons ailleurs », puis « tout est écrit, va lire »), sections 4.6 et 4.7 et étapes 7 et 8 compilées. 4.6 : aucune moitié lue seule ne donne l’adresse, pour toute instance ; compte exhaustif à 4, 5 et 6 joueurs. 4.7 : une règle seule ne brise pas tard, et elle brise exactement quand une paire est cachée dans le trio ; 36 règles comptées jusqu’à 1 000. La section 7 et 8.4 bis renvoient à 4.6. Version 0.11, 20 décembre 2026 : sur une relecture extérieure de la v0.10 remise par l’auteur, recomptée ici. Corrections du scribe : 4.7 (les comptes à 10 joueurs, la borne à 1 034, « à 8 joueurs au plus ») ; 4.5 (la famille au-delà de 4 joueurs n’est plus « un sur trois ») ; 4.6 (le tiers compilé pour toute instance, deux énoncés ajoutés à l’étape 7) ; la source des totaux de l’archive Riemann ; la fin de la section 9, qui s’appuyait encore sur une raison retirée. Sur le fond : 4.6 reçoit le compte des retenues gardées ; 8.1, 8.4 bis et la charge de 8.5 nomment les deux endroits, le tour jeté par le pli et le compte qui dit combien sans dire qui ; troisième retrait inscrit. Non repris : les trois fichiers Lean proposés par cette relecture (non recompilés ici) et sa remarque sur la section 0.5, laissée à l’auteur. Version 0.12, 20 décembre 2026 : sur le « go » de l’auteur, 8.4 est enrichie. Elle nomme les deux structures compilées (le doublement à tout rang, les contraintes pour toute instance), dit pour chacune ce qui est dit dur, et renvoie aux sections 4.5, 4.7 et 5 bis.2. Sa dernière phrase couvre les deux cas. Version 0.13, 20 décembre 2026 : sur la demande de l’auteur (« les exceptions, on peut les trouver, les définir et expliquer la règle »), section 4.8 et étape 9 compilée. Toutes les instances sans adresse à 4, 5 et 6 joueurs entrent dans trois niveaux : le tiers seul, le tiers local, le joueur compté sous rien. Le point de départ à quatre joueurs vient d’une note de ChatGPT du même jour, recomptée ; son passage par une moyenne n’est pas repris. 8.3 est alignée sur 8.4, et 8.4 renvoie à 4.8. Version 1.0, 23 décembre 2026 : version officielle. Le texte est celui de la version 0.13 du 20 décembre 2026. Les neuf fichiers sont déposés dans <code>fbastos-spec/bastos-arc-chantiers</code> et compilent avec Lean 4.32.0, la version épinglée du dépôt ; ils portent la marque de l’auteur. Sous cette version, le compte des axiomes est refait : trente et un énoncés sans aucun axiome, onze du seul <code>propext</code> (4 et section 10) ; aucun ne dépend de <code>Classical.choice</code>. Le script <code>niveau3.py</code> cité en 4.8 est refait et joint. Titre de la version 1.0 : <em>P contre NP est une question fausse par structure</em> ; l’ancien titre de travail était <em>P contre NP, la preuve finale : la racine a deux faces</em>. Le 23 décembre 2026, les commentaires des étapes 1 à 3 du code Lean sont passés en anglais, dans le dépôt comme ici ; les énoncés ne changent pas.</p>
 <p><em>Modèle, questions, lectures et règles : Filipe Bastos. Scribe : Claude, sous la contradiction de l’auteur. Calculs, formulations et audits assistés par IA (ChatGPT, Gemini, DeepSeek, GLM), à sa demande.</em></p>
 <h1 id="annexe-a.-le-code-lean-de-la-chaîne">Annexe A. Le code Lean de la chaîne</h1>
 <h2 id="pnpstep1.lean"><code>PnpStep1.lean</code></h2>
@@ -492,39 +492,39 @@ ORCID 0009-0003-6671-1323 · Lean formalisation with Claude (Anthropic).
 -/
 
 /-
-P contre NP, étape 1 (20 décembre 2026) : la racine a deux faces.
-Un cercle de 16 pas. Mettre au carré, c&#39;est doubler l&#39;adresse (la paire marche deux pas quand
-la position en marche un : La Figure fondamentale, 4.7 quinquies). Les tours sont gardés :
-un nombre est (tours, adresse), 16 × tours + adresse.
-Lean seul, sans Mathlib, sans tactique de décision par l&#39;absurde. Aucun énoncé sur le coût d&#39;un calcul n&#39;est fait ici.
+P vs NP, step 1 (20 December 2026): a root has two faces.
+A circle of 16 steps. Squaring is doubling the address (the pair walks two steps when
+the position walks one: The Fundamental Figure, 4.7 quinquies). The turns are kept:
+a number is (turns, address), 16 × turns + address.
+Lean alone, no Mathlib, no tactic of proof by contradiction. No statement on the cost of a computation is made here.
 -/
 namespace Bastos.ARC.Pnp1
 
-/-- (a) Monter est un seul geste, et il ne confond rien tant que les tours sont gardés. -/
+/-- (a) Climbing is a single gesture, and it confuses nothing as long as the turns are kept. -/
 theorem doubling_keeps_everything (a b : Nat) (h : 2 * a = 2 * b) : a = b :=
   Nat.eq_of_mul_eq_mul_left (by decide) h
 
-/-- (b) Une position et son opposée (huit pas plus loin) ont le même carré, à un tour près :
-    la racine a deux faces, et c&#39;est le tour qui les distingue. -/
+/-- (b) A position and its opposite (eight steps further) have the same square, up to one turn:
+    a root has two faces, and it is the turn that tells them apart. -/
 theorem a_root_has_two_faces (k : Nat) : 2 * (k + 8) = 2 * k + 16 * 1 := by
   rw [Nat.mul_add]
 
-/-- (c) 1/16 et 9/16 sont opposés ; leurs carrés, 1/8 et 9/8, sont la même direction à un tour d&#39;écart. -/
+/-- (c) 1/16 and 9/16 are opposite; their squares, 1/8 and 9/8, are the same direction one turn apart. -/
 theorem one_eighth_and_nine_eighths_again : 9 = 1 + 8 ∧ 2 * 9 = 2 * 1 + 16 ∧ 2 * 1 = 2 := by decide
 
-/-- (d) Après n montées, 2^n positions ont la même adresse : elles ne diffèrent que par les tours.
-    Pour tout pas c et tout j, la position k + j × c monte sur celle de k, plus j fois (2^n × c). -/
+/-- (d) After n climbs, 2^n positions have the same address: they differ only by the turns.
+    For every step c and every j, the position k + j × c climbs onto that of k, plus j times (2^n × c). -/
 theorem after_n_squarings (n k j c : Nat) :
     2 ^ n * (k + j * c) = 2 ^ n * k + j * (2 ^ n * c) := by
   rw [Nat.mul_add, Nat.mul_left_comm]
 
-/-- (e) Les bits sortis par le pli sont l&#39;écriture du compte des tours (Volume 5, [8.4]).
-    Les adresses vont de 1 à 16 ; 16 est la clôture et reste 16, jamais 0.
-    Si 2^n × x = 16 × w + r avec r de 1 à 16, doubler donne 16 × (2w) + 2r tant que 2r
-    ne dépasse pas la clôture, et 16 × (2w + 1) + (2r − 16) dès qu&#39;il la dépasse.
-    Dans les deux cas la nouvelle adresse est encore de 1 à 16.
-    (Correction du 20 décembre 2026 : la première écriture inscrivait un tour dès l&#39;égalité
-    et une adresse nulle. Règle première du corpus : jamais de 0.) -/
+/-- (e) The bits put out by the fold are the writing of the count of turns (Volume 5, [8.4]).
+    Addresses run from 1 to 16; 16 is the closure and stays 16, never 0.
+    If 2^n × x = 16 × w + r with r from 1 to 16, doubling gives 16 × (2w) + 2r as long as 2r
+    does not exceed the closure, and 16 × (2w + 1) + (2r − 16) as soon as it does.
+    In both cases the new address is again from 1 to 16.
+    (Correction of 20 December 2026: the first writing recorded a turn at equality already
+    and a zero address. First rule of the corpus: never 0.) -/
 theorem the_bits_are_the_turns (w r : Nat) (h1 : 1 ≤ r) (h16 : r ≤ 16) :
     (2 * r ≤ 16 ∧ 1 ≤ 2 * r ∧ 2 * (16 * w + r) = 16 * (2 * w) + 2 * r) ∨
     (16 &lt; 2 * r ∧ 1 ≤ 2 * r - 16 ∧ 2 * r - 16 ≤ 16 ∧
@@ -539,11 +539,11 @@ theorem the_bits_are_the_turns (w r : Nat) (h1 : 1 ≤ r) (h16 : r ≤ 16) :
     · rw [Nat.mul_add 2, Nat.mul_left_comm, Nat.mul_add 16, Nat.mul_one, Nat.add_assoc,
         Nat.add_sub_of_le (Nat.le_of_lt h)]
 
-/-- (e bis) À la clôture même : le double de 8 est 16, et 16 reste 16. Aucun tour ne s&#39;écrit. -/
+/-- (e bis) At the closure itself: the double of 8 is 16, and 16 stays 16. No turn is written. -/
 theorem the_closure_stays_the_closure (w : Nat) : 2 * (16 * w + 8) = 16 * (2 * w) + 16 := by
   rw [Nat.mul_add, Nat.mul_left_comm]
 
-/-- (f) Avec le compte des tours en main, la descente est un seul geste et n&#39;a qu&#39;une réponse. -/
+/-- (f) With the count of turns in hand, the way down is a single gesture and has one answer. -/
 theorem with_the_turns_the_way_back_is_unique (n x y : Nat) (h : 2 ^ n * x = 2 ^ n * y) : x = y :=
   Nat.eq_of_mul_eq_mul_left (Nat.pow_pos (by decide)) h
 
@@ -564,10 +564,10 @@ ORCID 0009-0003-6671-1323 · Lean formalisation with Claude (Anthropic).
 -/
 
 /-
-P contre NP, étape 2 (20 décembre 2026) : trois ne rentre pas dans deux.
-Le compte de trois bits a deux chiffres, la retenue et le chiffre : 3 = 2 × 1 + 1.
-Une porte n&#39;en rend qu&#39;un. Et le compte dit combien, pas toujours qui.
-Volume 5, [8.9], [8.11], [8.15], [8.16]. Lean seul, sans Mathlib.
+P vs NP, step 2 (20 December 2026): three does not fit into two.
+The count of three bits has two digits, the carry and the digit: 3 = 2 × 1 + 1.
+A gate gives back only one. And the count says how many, not always who.
+Volume 5, [8.9], [8.11], [8.15], [8.16]. Lean alone, no Mathlib.
 -/
 namespace Bastos.ARC.Pnp2
 
@@ -575,25 +575,25 @@ def n (b : Bool) : Nat := if b then 1 else 0
 def maj (a b c : Bool) : Bool := (a &amp;&amp; b) || (a &amp;&amp; c) || (b &amp;&amp; c)
 def mino (a b c : Bool) : Bool := xor (xor a b) c
 
-/-- (a) Le compte de trois : la majorité est la retenue, la minorité est le chiffre. -/
+/-- (a) The count of three: the majority is the carry, the minority is the digit. -/
 theorem count_of_three : ∀ a b c : Bool, n a + n b + n c = 2 * n (maj a b c) + n (mino a b c) := by
   decide
 
-/-- (b) Le compte de deux : le ET est la retenue, le OU exclusif est le chiffre. -/
+/-- (b) The count of two: AND is the carry, exclusive OR is the digit. -/
 theorem count_of_two : ∀ a b : Bool, n a + n b = 2 * n (a &amp;&amp; b) + n (xor a b) := by decide
 
-/-- (c) Trois est une retenue et un chiffre : 3 = 2 × 1 + 1. Aucun bit seul ne le porte. -/
+/-- (c) Three is a carry and a digit: 3 = 2 × 1 + 1. No single bit carries it. -/
 theorem three_is_a_carry_and_a_digit : 3 = 2 * 1 + 1 ∧ ∀ b : Bool, n b ≠ 3 ∧ n b ≠ 2 := by
   refine ⟨rfl, ?_⟩; decide
 
-/-- (d) La retenue seule ne rend pas le compte, le chiffre seul non plus :
-    110 et 111 ont la même retenue ; 100 et 111 ont le même chiffre. -/
+/-- (d) The carry alone does not give back the count, nor does the digit alone:
+    110 and 111 have the same carry; 100 and 111 have the same digit. -/
 theorem neither_half_gives_the_count :
     (maj true true false = maj true true true ∧ n true + n true + n false ≠ n true + n true + n true) ∧
     (mino true false false = mino true true true ∧ n true + n false + n false ≠ n true + n true + n true) := by
   decide
 
-/-- (e) Le compte dit combien, non qui : 100, 010, 001 ont même compte, même retenue, même chiffre. -/
+/-- (e) The count says how many, not who: 100, 010, 001 have the same count, carry and digit. -/
 theorem the_count_does_not_give_the_address :
     n true + n false + n false = 1 ∧ n false + n true + n false = 1 ∧ n false + n false + n true = 1 ∧
     maj true false false = maj false true false ∧ maj false true false = maj false false true ∧
@@ -615,21 +615,21 @@ ORCID 0009-0003-6671-1323 · Lean formalisation with Claude (Anthropic).
 -/
 
 /-
-P contre NP, étape 3 (20 décembre 2026) : le fini se règle toujours, et l&#39;exposant n&#39;est à personne.
-Une instance est finie. La marche qui la règle a 2^n cases, et elle est écrite ici en entier.
-Avec l&#39;adresse en main, vérifier est une lecture. Volume 5, [8.16] à [8.18].
-Lean seul, sans Mathlib. Aucun énoncé sur une file sans fin n&#39;est fait ici.
+P vs NP, step 3 (20 December 2026): the finite is always settled, and the exponent belongs to no one.
+An instance is finite. The walk that settles it has 2^n cells, and it is written here in full.
+With the address in hand, checking is a reading. Volume 5, [8.16] to [8.18].
+Lean alone, no Mathlib. No statement on an endless file is made here.
 -/
 namespace Bastos.ARC.Pnp3
 
 def n (b : Bool) : Nat := if b then 1 else 0
 
-/-- Toutes les attributions de k bits, écrites une à une. -/
+/-- All assignments of k bits, written one by one. -/
 def walk : Nat → List (List Bool)
   | 0 =&gt; [[]]
   | k + 1 =&gt; (walk k).map (fun l =&gt; false :: l) ++ (walk k).map (fun l =&gt; true :: l)
 
-/-- (a) La marche a exactement 2^k cases : un nombre fini, écrit, pour chaque k. -/
+/-- (a) The walk has exactly 2^k cells: a finite number, written, for each k. -/
 theorem the_walk_has_two_to_the_k_places (k : Nat) : (walk k).length = 2 ^ k := by
   induction k with
   | zero =&gt; rfl
@@ -637,28 +637,28 @@ theorem the_walk_has_two_to_the_k_places (k : Nat) : (walk k).length = 2 ^ k := 
     show ((walk k).map _ ++ (walk k).map _).length = 2 ^ (k + 1)
     rw [List.length_append, List.length_map, List.length_map, ih, Nat.pow_succ, Nat.mul_two]
 
-/-- Leur contrainte « exactement un sur trois ». -/
+/-- Their constraint &quot;exactly one in three&quot;. -/
 def oneInThree (a b c : Bool) : Bool := n a + n b + n c == 1
 
-/-- (b) Avec l&#39;adresse en main, vérifier est une lecture : sur les huit triplets,
-    trois passent, et ce sont les trois adresses 100, 010, 001. -/
+/-- (b) With the address in hand, checking is a reading: of the eight triples,
+    three pass, and they are the three addresses 100, 010, 001. -/
 theorem checking_is_one_reading :
     ((walk 3).filter (fun l =&gt; match l with | [a, b, c] =&gt; oneInThree a b c | _ =&gt; false)) =
       [[false, false, true], [false, true, false], [true, false, false]] := by decide
 
-/-- Une instance : quatre joueurs w x y z, trois contraintes (w,x,y), (x,y,z), (w,y,z). -/
+/-- An instance: four players w x y z, three constraints (w,x,y), (x,y,z), (w,y,z). -/
 def instanceOK (l : List Bool) : Bool :=
   match l with
   | [w, x, y, z] =&gt; oneInThree w x y &amp;&amp; oneInThree x y z &amp;&amp; oneInThree w y z
   | _ =&gt; false
 
-/-- (c) L&#39;instance se règle en marchant ses seize cases : une seule attribution la ferme,
-    et elle est nommée. Le fini se règle. -/
+/-- (c) The instance is settled by walking its sixteen cells: a single assignment closes it,
+    and it is named. The finite is settled. -/
 theorem the_finite_is_settled :
     (walk 4).length = 16 ∧ (walk 4).filter instanceOK = [[false, false, true, false]] := by decide
 
-/-- (d) Toute famille bornée a un seul plafond : pour k ≤ N, la marche tient dans 2^N cases.
-    L&#39;exposant ne grandit que si la file ne finit pas. -/
+/-- (d) Every bounded family has a single ceiling: for k ≤ N, the walk fits in 2^N cells.
+    The exponent grows only if the file does not end. -/
 theorem a_bounded_family_has_one_ceiling (N k : Nat) (h : k ≤ N) : (walk k).length ≤ 2 ^ N := by
   rw [the_walk_has_two_to_the_k_places]
   exact Nat.pow_le_pow_right (by decide) h
