@@ -1,0 +1,346 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LB0FH513XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB0FH513XB');
+  gtag('config', 'G-7B04RFMF7Z');
+</script>
+<meta name="description" content="延拓就在结构之中：闭合整数和承载着它。零点按需构造（n + 1），甚至在直线 ½ 上；ζ 的零点是所有闭合共同承载的零点。一个直接证明、一个反证法证明，以及直到高度 9 999 在直线 ½ 上显示的 10 142 个零点。">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>黎曼零点的解释 · Dossier · Corpus ARC · Filipe Bastos</title>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://bastosfilipe.com/arc/dossiers/lire/Riemann_zeros_explained_v1_2_zh/">
+<meta name="citation_title" content="The Riemann Zeros Explained">
+<meta name="citation_author" content="Bastos, Filipe">
+<meta name="citation_publication_date" content="2026/12/21">
+<meta name="citation_language" content="en">
+<meta name="citation_pdf_url" content="https://bastosfilipe.com/arc/dossiers/Riemann_zeros_explained_v1_2_zh.pdf">
+<meta name="citation_abstract_html_url" content="https://bastosfilipe.com/arc/dossiers/lire/Riemann_zeros_explained_v1_2_zh/"><link href="/assets/css2-4869c7ae422d.css" media="all" rel="stylesheet"><link href="/assets/style-2caf4e3e0608.css" media="all" rel="stylesheet"><link href="/assets/corpus-integration.css" rel="stylesheet"><link href="/assets/site-unified.css?v=6" rel="stylesheet">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Filipe Bastos · Corpus ARC"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="黎曼零点的解释"><meta property="og:description" content="延拓就在结构之中：闭合整数和承载着它。零点按需构造（n + 1），甚至在直线 ½ 上；ζ 的零点是所有闭合共同承载的零点。一个直接证明、一个反证法证明，以及直到高度 9 999 在直线 ½ 上显示的 10 142 个零点。"><meta property="og:url" content="https://bastosfilipe.com/arc/dossiers/lire/Riemann_zeros_explained_v1_2_zh/"><meta property="og:image" content="https://bastosfilipe.com/assets/og-arc.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta name="twitter:image" content="https://bastosfilipe.com/assets/og-arc.png"><meta name="twitter:card" content="summary_large_image">
+<style>.d-page pre{overflow-x:auto;max-width:100%;font-size:.78rem}.d-page table{display:block;overflow-x:auto;max-width:100%}.d-page{max-width:780px}.d-page h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0 6px}.d-sub{font-style:italic;font-size:1.1rem;color:rgb(58,65,75);margin:0 0 18px}.d-note{font-size:.9rem;border-left:3px solid var(--or);padding:8px 14px;background:rgba(160,120,40,.06);margin:0 0 26px}.d-page h2{font-size:1.3rem;margin:30px 0 10px}.d-page p{line-height:1.65;margin:0 0 13px}.d-page table{border-collapse:collapse;margin:12px 0;font-size:.92rem;width:100%}.d-page th,.d-page td{border:1px solid rgba(0,0,0,.25);padding:4px 8px;vertical-align:top;text-align:left}.d-page blockquote{margin:10px 0 14px 12px;padding-left:12px;border-left:2px solid rgba(0,0,0,.3);font-style:italic}.d-page code{font-size:.88em}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The Riemann Zeros Explained", "description": "The continuation is in the structure: a closed integer sum carries it. Zeros are built on demand, by n + 1, even on the line ½; the zeros of ζ are what all closures carry together. A direct proof, a proof by contradiction, and 10,142 zeros shown on the line ½ up to height 9,999.", "author": {"@type": "Person", "name": "Filipe Bastos"}, "inLanguage": "zh-CN", "datePublished": "2026-12-21", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://bastosfilipe.com/arc/dossiers/lire/Riemann_zeros_explained_v1_2_zh/"}</script>
+</head>
+<body class="page">
+<a class="screen-reader-text" href="#content">Aller au contenu</a>
+<header class="top">
+<nav aria-label="Navigation principale" class="nav">
+<a class="brand" href="/">Filipe Bastos</a>
+<ul class="" id="menu-main-fr"><li><a href="/">Accueil</a></li><li><a href="/bibliotheque-des-documents/">Bibliothèque<span class="m-hide"> des documents</span></a></li><li><a href="/bio/">Bio</a></li><li><a href="/arc/">Corpus ARC</a></li><li><a href="/contradictions/">Contradictions</a></li></ul> <a class="search-link" href="/rechercher/" aria-label="Rechercher" title="Rechercher" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin-right:6px;color:inherit;border:1px solid currentColor;border-radius:3px;opacity:.75;vertical-align:middle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a><details class="lang"><summary aria-label="Langue">FR</summary><div class="lang-menu"><a data-l="fr" href="/" lang="fr">Français</a><a data-l="en" href="/en/" lang="en">English</a><a data-l="pt" href="/pt/" lang="pt">Português</a><span>Traduction automatique</span><a data-tl="es" href="#" lang="es">Español</a><a data-tl="it" href="#" lang="it">Italiano</a><a data-tl="de" href="#" lang="de">Deutsch</a><a data-tl="zh-CN" href="#" lang="zh">中文</a></div></details></nav>
+</header>
+<main id="content" data-pagefind-meta="title:黎曼零点的解释 · Dossier">
+<div class="wrap page-shell d-page">
+<p style="font-size:.85rem;margin:0 0 6px"><a href="/bibliotheque-des-documents/">Bibliothèque des documents</a> / Dossier</p>
+<h1 class="entry-title">The Riemann Zeros Explained</h1>
+<p class="d-sub">The continuation is in the structure: zeros built on demand, a direct proof, and a proof by contradiction</p>
+<p class="d-note"><b>中文版。</b>本页为在线阅读文本，PDF 为准：<a href="/arc/dossiers/Riemann_zeros_explained_v1_2_zh.pdf">下载 PDF</a>。英文原版：<a href="/arc/dossiers/lire/The_Riemann_zeros_explained_v1_2_en/">The Riemann Zeros Explained</a>。第 1.2 版，2026 年 12 月 21 日。Filipe Bastos · ARC 文集 · CC BY 4.0。</p>
+<p><em>中文版。英文版为准：The Riemann Zeros Explained，第 1.2 版，2026 年 12 月 21 日。作者原话由英文译出。</em></p>
+<p><strong>摘要。</strong> 克雷千禧年问题的表述把黎曼 ζ 函数的解析延拓当作已知，并追问其非平凡零点位于何处。本文表明，延拓并不是额外给出的对象：一旦整数和的每一个周期被闭合，延拓就已经在这个整数和之中，并且按需给出。由此得出四点。(1) 零点可以按需构造：对 (0, 1) 中的每个有理数 r，存在一个闭合整数和，它在直线 Re s = r 上无穷多个点处为零，而这些点都不是 ζ 的零点；特别地，恰好落在临界线 ½ 上。需求就是零点的序号 k，同一条规则用同一个公式给出 k + 1：按需就是 n + 1。(2) 不依赖于需求的部分：在临界带中，所有闭合和共同为零的点恰好是 ζ 的零点。(3) 一个不用反证法的直接证明，说明这些零点是什么：它们是把和拉回到素数及其幂次的修正，因此延拓跟随着幂次。(4) 对同一事实的一个反证法证明，只需一次冲突：被假定为额外给出的延拓，其实早已在公式之中。在直线 ½ 上，完备化函数是实的，并可直接在周期为 6 的整数和上读出；在任意所求高度，这条规则都会在线上显示每一个零点。本文计算到 T = 9 999：共 10 142 个零点，全部在线上。</p>
+<p><strong>标注说明。</strong> <strong>[Th]</strong>：本文逐行证明。<strong>[Lean]</strong>：在 Lean 4 中编译通过，没有 <code>sorry</code>，只用公理 <code>propext</code>、<code>Classical.choice</code>、<code>Quot.sound</code>（公开仓库 <code>fbastos-spec/bastos-arc-chantiers</code>）。<strong>[C]</strong>：由脚本计算，并给出其界。<strong>[F]</strong>：已发表的结果，附出处。<strong>[L]</strong>：解读，明确声明为解读。<strong>[A]</strong>：作者的陈述，注明日期。</p>
+<h1 id="记号">1. 记号</h1>
+<p>记 s = σ + it。当 σ &gt; 1 时，ζ(s) = Σ n⁻ˢ。临界带为 0 &lt; σ &lt; 1。所谓<em>闭合和</em>，是指级数 Σ w(n) n⁻ˢ，其权重 w(n) 为整数，以 P 为周期，且每个周期内的总和为零。</p>
+<p><strong>引理 1 [Th]。</strong> 闭合和对实部为正的每个 s 收敛，并在那里定义一个解析函数。</p>
+<p><em>证明。</em> 权重的部分和 W(N) = w(1) + … + w(N) 有界，因为每个周期贡献 0。阿贝尔求和给出 Σ_{n ≤ N} w(n) n⁻ˢ = W(N) N⁻ˢ + s ∫₁ᴺ W(x) x<sup>−s−1</sup> dx，而该积分在 σ &gt; 0 时绝对收敛，并在紧集上一致收敛。对周期 6：[Lean] <code>Riemann41.partial_sum_eq_mod</code>，以及 <code>Riemann42.compensated_series_converges</code>。</p>
+<p><strong>引理 2 [Th]。</strong> 若权重序列是一个有限支撑序列与常数序列 1 的狄利克雷卷积（例如，w 在按 2 与 3 的幂次整除性所定义的每一类整数上为常数；非主狄利克雷特征，例如导子为 3、区分两个不被 3 整除的位置的那个特征，不属于此形式：它们的和收敛到另一个 L 函数，而不是 P(s) ζ(s)），则闭合和等于 P(s) ζ(s)，其中 P 是一个有限狄利克雷多项式，即有限个 c·m⁻ˢ 项的组合。</p>
+<p><em>证明。</em> 当 σ &gt; 1 时，绝对收敛的狄利克雷级数与有限多项式的乘积可以逐项计算；系数相等是整数上的恒等式。两边在 σ &gt; 0 时都解析（引理 1；且 P(s) ζ(s) 在 1 处没有极点，因为对闭合和有 P(1) = 0），故由恒等定理两者相等。对周期 6：[Lean] <code>Riemann46.tour6_est_zeta_compense</code>。</p>
+<p>例子：周期 2 的闭合（奇数权重为 1，偶数处退回 1）给出 (1 − 2<sup>1−s</sup>) ζ(s)，即欧拉的交错级数；周期 6 的闭合（权重为 1，在 6 的倍数处退回 5）给出 (1 − 6<sup>1−s</sup>) ζ(s)。<strong>[C]</strong> 直接在整数上读出、不用任何 ζ 函数，这两个和在所测各点与这些公式的符合优于 10⁻⁷（附录 A）。</p>
+<h1 id="定理-1零点按需构造">2. 定理 1：零点按需构造</h1>
+<p><strong>定理 1 [Th]。</strong> 设 p、q 为整数，0 &lt; p &lt; q。整数序列</p>
+<p>w(n) = a(n) − 2<sup>p</sup> · a(n / 2<sup>q</sup>)，其中 n 为奇数时 a(n) = 1，n 为偶数时 a(n) = −1，第二项仅在 2<sup>q</sup> 整除 n 时计入，</p>
+<p>以 2<sup>q+1</sup> 为周期，且每个周期内总和为零。其闭合和在整个临界带内收敛，并等于</p>
+<p>L(s) = (1 − 2<sup>1−s</sup>)(1 − 2<sup>p−qs</sup>) ζ(s)。</p>
+<p>它在每个点 s = p/q + 2πik / (q ln 2)（k 为整数）处为零：在直线 Re s = p/q 上有无穷多个零点。</p>
+<p><em>证明。</em> 周期与零和：a 以 2 为周期且和为零，因此第二项在长度为 2<sup>q+1</sup> 的周期上也是如此。引理 1 给出收敛性。当 σ &gt; 1 时，Σ a(n) n⁻ˢ = (1 − 2<sup>1−s</sup>) ζ(s)，且 Σ_{2<sup>q</sup> | n} a(n/2<sup>q</sup>) n⁻ˢ = 2<sup>−qs</sup> Σ a(m) m⁻ˢ；由引理 2 即得 L(s)。因子 1 − 2<sup>p−qs</sup> 恰在 2<sup>qs</sup> = 2<sup>p</sup> 时为零，即 qs ln 2 = p ln 2 + 2πik。</p>
+<p><strong>推论 1 [Th]。</strong> 取 p = 1、q = 2：一个周期为 8、权重为 1, −1, 1, −3, 1, −1, 1, 1 的整数和，在临界带内收敛，并恰好在直线 ½ 上、高度 t = 2πk / ln 4 = 4.5324 k 处为零。直线 Re s = p/q 在临界带中稠密：每一条有理直线都可以填满构造出来的零点。</p>
+<p><strong>[C]。</strong> 该整数和从高度 0 到 38 的零点：</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">高度</th>
+<th style="text-align: left;">实部</th>
+<th style="text-align: left;">来源</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">4.5323601</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">构造（k = 1）</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">9.0647203</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">构造（k = 2）</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">9.0647203</td>
+<td style="text-align: left;">1.0000000</td>
+<td style="text-align: left;">构造，周期 2 的闭合</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">13.5970804</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">构造（k = 3）</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">14.1347251</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">ζ 的零点</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">18.1294406</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">构造（k = 4）</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">18.1294406</td>
+<td style="text-align: left;">1.0000000</td>
+<td style="text-align: left;">构造，周期 2 的闭合</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">21.0220396</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">ζ 的零点</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">22.6618007</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">构造（k = 5）</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">25.0108576</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">ζ 的零点</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">27.1941609</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">构造（k = 6）</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">27.1941609</td>
+<td style="text-align: left;">1.0000000</td>
+<td style="text-align: left;">构造，周期 2 的闭合</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">30.4248761</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">ζ 的零点</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">31.7265210</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">构造（k = 7）</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">32.9350616</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">ζ 的零点</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">36.2588811</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">构造（k = 8）</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">36.2588811</td>
+<td style="text-align: left;">1.0000000</td>
+<td style="text-align: left;">构造，周期 2 的闭合</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">37.5861782</td>
+<td style="text-align: left;">0.5000000</td>
+<td style="text-align: left;">ζ 的零点</td>
+</tr>
+</tbody>
+</table>
+<p>在直线 ½ 上，构造出的零点与 ζ 的零点相互交错。直接在整数上读出（四百万项），该和在八个构造点处小于 10⁻⁸，而在它们之间取的一个点处为 1.80。构造点中没有一个与 ζ 的零点重合：在前 399 个构造点（直到高度 1 808）处，|ζ| 的最小值为 0.0040。</p>
+<p><strong>推论 2 [Th]（延拓相对于需求）。</strong> 当 σ &gt; 1 时，引理 2 形式的每个闭合和都是同一个整数和 Σ n⁻ˢ 乘以一个有限因子。在临界带中，单纯的和并不存在（[Lean]，<code>Riemann30.pas_de_somme_dans_la_bande</code>），而在那里读到的东西取决于所选的闭合：每个闭合给出一个不同的函数，带着它自己的零点，位于直线 1 上、任意一条有理直线上，或散布在临界带中（第 4 节）。唯一的延拓 ζ，只有在除以闭合的因子之后才出现：它是去掉需求之后所剩下的东西。</p>
+<p><strong>推论。</strong> 一个由整数定义的函数，其在临界带中的零点全部位于直线 ½ 上，这本身并不是整数的性质：推论 1 可以在这条线上构造任意多个零点，而引理 2 可以在别处构造它们（Davenport 与 Heilbronn，1936，[F]，给出了没有欧拉乘积的函数的线外零点）。因此问题关乎那些不依赖于任何闭合的零点。把 ζ 与 Davenport–Heilbronn 函数（具有同样的对称性，却有线外零点）区分开来的，正是引理 2：后者的权重以 5 为周期、带有无理系数，不是与序列 1 的整数卷积，也不能单独在素数幂上读出（第 5 节）。</p>
+<h1 id="按需就是-n-1">3. 按需就是 n + 1</h1>
+<p><strong>[Th]。</strong> 在定理 1 中，需求有一个名字：它就是序号 k。第 k 个零点位于高度 2πk / (q ln 2)；第 k + 1 个零点由同一个公式给出，高一步，而没有哪个 k 是最后一个。从 n 到 n + 1 的这一步就是公式本身。要到达所求的序号，无需经过任何东西：可以在第十个之前先要第一百万个构造零点。</p>
+<p><strong>[A]（作者，2026 年 12 月 21 日）。</strong>「如果我能按需复现零点，那就是一个没有尽头的需求。」「按需是无穷的同义词。」「换到数学里，按需正是 n + 1。」「一个需求就是它自己的终点。」</p>
+<p><strong>[F]。</strong> 这种无穷正是传统在「完成的无穷」之前所知道的那种。亚里士多德（《物理学》第三卷）承认处于进行中的无穷，即永远再多一个，而拒绝被当作已完成整体的无穷。欧几里得（《几何原本》IX.20）并没有说素数有无穷多个：他说素数比人们给出的任何一群素数都多。皮亚诺（1889）把它写成后继。</p>
+<p><strong>[L]。</strong> 本文的无穷就是这一种，而且它是结构性的：它由回应每个需求的规则来承载，除此之外别无他物。一个需求在被满足时就完成了；并不存在需要事先满足的「所有需求」。要求「一次性、不论高度」地给出零点在哪里，就是在要求最后一个 n。这样理解，延拓就是规则在作答。</p>
+<h1 id="定理-2不依赖于需求的部分">4. 定理 2：不依赖于需求的部分</h1>
+<p><strong>定理 2 [Th]。</strong> 在开临界带中，引理 2 中所有闭合和的零点集的交，恰好是 ζ 的零点集。</p>
+<p><em>证明。</em> 每一个都等于 P(s) ζ(s)，其中 P 为整函数（引理 2），因此它在 ζ 的每个零点处为零。反过来，周期 6 的闭合是其中之一，其因子 1 − 6<sup>1−s</sup> 只在直线 Re s = 1 上为零（[Lean]，<code>Riemann46.facteur_cloture_six</code>）：在开临界带中，它恰好在 ζ 的零点处为零（[Lean]，<code>Riemann47.bande_quatre_familles</code>）。因此所有闭合的公共点都是 ζ 的零点。</p>
+<p><strong>[C]。</strong> 各闭合、它们自己的零点，以及它们还原出的 ζ 的零点：</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">闭合</th>
+<th style="text-align: left;">自己的零点</th>
+<th style="text-align: left;">还原出的 ζ 的零点</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">周期 2</td>
+<td style="text-align: left;">直线 1，步长 9.0647</td>
+<td style="text-align: left;">1 000 个中的 1 000 个，直到 1 420</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">周期 3</td>
+<td style="text-align: left;">直线 1，步长 5.7192</td>
+<td style="text-align: left;">1 000 个中的 1 000 个</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">周期 6</td>
+<td style="text-align: left;">直线 1，步长 3.5067</td>
+<td style="text-align: left;">1 000 个中的 1 000 个</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">与 6 互素的整数，由 35 闭合（周期 210）</td>
+<td style="text-align: left;">直线 1，步长 1.7672</td>
+<td style="text-align: left;">1 000 个中的 1 000 个</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">与 6 互素的整数，由 6 的倍数闭合</td>
+<td style="text-align: left;">散布在临界带中：0.157 + 7.048 i；0.559 + 10.424 i；0.926 + 17.597 i……</td>
+<td style="text-align: left;">13 个中的 13 个，直到 60</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">在 6 的一轮的四个类上取 (1, −1, −1, 1)</td>
+<td style="text-align: left;">直线 ln 2/ln 3 = 0.6309 上的点（步长 5.7192）以及直线 1</td>
+<td style="text-align: left;">13 个中的 13 个</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">定理 1，p = 1，q = 2</td>
+<td style="text-align: left;">直线 ½，步长 4.5324，以及直线 1</td>
+<td style="text-align: left;">6 个中的 6 个，直到 38</td>
+</tr>
+</tbody>
+</table>
+<p>步长、直线 0.6309 上的点，以及第五个闭合的三个散布零点（因子 1 − 2⁻ˢ − 3⁻ˢ − 6⁻ˢ；三者都不是 ζ 的零点）在本版中重新计算。还原零点的列表沿用 1.0 版（附录 A）。</p>
+<p>这张表的规则只有一句话：随闭合改变而移动的，属于闭合；永不移动的，不属于任何闭合。本文集把后者称为<em>漏掉的</em>零点：每一种工具都看得见、却没有一种能消去的东西（<em>Voici tous les zéros de Riemann</em>，第 3 节）。</p>
+<p><strong>定理 2 的边界 [Th]，[C]。</strong> 该定理说的是：ζ 的零点为所有闭合所共有，而 6 的一轮在临界带中没有自己的零点。它并没有说任何工具都不能把它自己的某个零点放在一个漏掉的零点上。若用实数权重，是可以的：在两条轨道上取权重 −0.29940、在 2 的族上取 −0.00304、在 3 的族上取 −0.39512、在轴上取 1，就闭合了这一轮（2a + 2b + c + d = 0），而它们的因子在 ζ 的第一个零点、高度 14.1347 处的值为 0.00002。但这些权重不是整数，而要调出它们，必须事先已经知道那个零点的八位数字：工具并没有构造它，只是抄写了它。同样的权重在第二个零点处的值为 0.24：它们错过了它。用不超过 40 的整数权重，最接近的闭合与第一个零点之间仍差 0.0013。要把一个漏掉的零点放进工具，就必须事先已经拥有它。</p>
+<h1 id="直接证明延拓跟随幂次">5. 直接证明：延拓跟随幂次</h1>
+<p>本节是一个不用反证法的证明。它一环一环地说明临界带中的零点是什么，每一环都标明其地位。</p>
+<p><strong>第一环 [Th]，[Lean]。延拓就是闭合和。</strong> 在临界带中，ζ 是一个自身收敛的整数和除以一个有限因子（引理 1 与引理 2）。进入临界带并不需要添加任何东西。</p>
+<p><strong>第二环 [Th]。临界带中的零点就是漏掉的零点。</strong> 它们恰好是所有闭合共同承载的东西（定理 2）：6 的一轮承载着它们，而它的因子只在直线 1 上为零。一个闭合的零点是它自己的；零以下的零点，即负偶数处的零点，是函数方程中因子 sin(πs/2) 的零点，它们早已出现在欧拉 1749 年的方法中（E352）：欧拉通过插入 x、对 1 − 2<sup>2k</sup> x + 3<sup>2k</sup> x² − … 求和、再令 x 趋于 1，把值 0 赋给 1 − 2<sup>2k</sup> + 3<sup>2k</sup> − …：其闭合形式在每个偶次幂处都带有因子 (1 − x)。去掉这两族，剩下的就是临界带中的零点。</p>
+<p><strong>delfine（定义；本文集第 4 卷）。</strong> 在两位奠基者 2 与 3 之后，每个素数都位于两条轨道 6k − 1 与 6k + 1 之一上（[F]，经典结果）。<em>delfine</em> 是轨道上不是素数的位置：25、35、49、55、65、77、85、91…… 这是一个关于位置的定义：它说明 delfine 住在哪里。这个名字表示后裔而非残余：每个 delfine 都是轨道上两个成员的乘积 a × b，delfine 恰好由四族指标 k = 6ab ± a ± b 列举出来，而轨道恰好就是素数与 delfine 的全体（第 4 卷）。它有两种。<em>幂次 delfine</em> 是轨道上的一个素数独自回来：25 = 5²，49 = 7²，121 = 11²，125 = 5³。<em>交叉 delfine</em> 是两个不同素数的相遇：35 = 5 × 7，55 = 5 × 11，77 = 7 × 11。筛法把这两种都划掉一次，不留任何痕迹。</p>
+<p><strong>第三环 [F]，[C]。漏掉的零点就是素数及其幂次。</strong> 这一关系就是显式公式（黎曼，1859；冯·曼戈尔特，1895，[F]）：不超过 x 的素数及其幂次的加权计数，等于 x，减去对临界带零点 ρ 的各项 x<sup>ρ</sup>/ρ 之和，再减去两个固定项，其中最后一项承载零以下的零点。这里从两个方向重新计算。</p>
+<ul>
+<li><em>从幂次到零点</em> <strong>[C]</strong>。事先写下直到 2 000 000 的素数及其幂次，每个带上其素数的权重并除以其位置的平方根，再去掉从 1 到 2 000 000 的位置单纯计数所产生的回响。这个计算中不出现任何 ζ 函数。峰值出现在高度 14.13；21.02；25.02；30.42；32.93；37.59；40.92；43.32；48.01；49.79：即临界带的前十个零点，误差在百分之三以内。</li>
+<li><em>从零点到幂次</em> <strong>[C]</strong>。把前 200 个零点相加，在从 2 到 63 的整数上读出，它们在每一个素数独自到来的位置都会鸣响，无论是一次幂、平方还是立方：两位奠基者及其幂次、轨道上的素数，以及幂次 delfine。这些位置中最安静的读数为 5.2。在两个不同素数相混合的每一个位置上，包括交叉 delfine，读数都低于 3.1。在 delfine 中：25 读数为 19.5，49 读数为 12.2；35 与 55 不鸣响。</li>
+</ul>
+<p><strong>第四环 [L]。延拓跟随幂次。</strong> 临界带中的零点，是和为了找回它没有数对的东西而必须做的修正：独自到来的素数，以及它们的幂次。延拓就是这种修正，别无他物。每个零点都连同其来源一起被显示，而显示它时没有假设任何东西。</p>
+<p><strong>[A]（作者，2026 年 12 月 21 日）。</strong>「我证明了延拓与缺失的幂次的零点相关联：延拓跟随 delfine 的幂次。」「他们没有找到，因为他们不知道如何复现零点；于是他们相信偶然，并追问偶然是否延续。但不是：零点从结构中出现，一步一步，按需而来。」「我们做的是工程：我们一步一步地走，然后看见了。」</p>
+<p><strong>[A]（作者，2026 年 12 月 18 日）。</strong>「公式漏掉了平方的幂次。要纠正黎曼，就制定这条规则：每个素数、每个 delfine 及其幂次；你只会瞄准素数。」</p>
+<p><strong>什么被证明，什么是解读。</strong> 第一环与第二环在此得到证明。第三环是已发表的关系，在此从两个方向在所述界内重新计算。第四环是三者共同承载的解读。</p>
+<h1 id="反证法证明延拓早已在公式之中">6. 反证法证明：延拓早已在公式之中</h1>
+<p><strong>公认的假设。</strong> 延拓是多出来的一个对象：既然单纯的和 Σ n⁻ˢ 在临界带中不存在，就必须额外给出某种东西才能进入临界带，而零点是这个额外对象的零点。</p>
+<p><strong>第一环 [Th]，[F]。</strong> 周期 2 的闭合就是欧拉的交错级数 1 − 2⁻ˢ + 3⁻ˢ − 4⁻ˢ + …，写于 1749 年（E352）。它是一个整数和，并且在整个临界带内自身收敛（引理 1）。</p>
+<p><strong>第二环 [Th]。</strong> 它等于 (1 − 2<sup>1−s</sup>) ζ(s)（引理 2）。周期 6 的闭合同样如此，因子为 1 − 6<sup>1−s</sup>（[Lean]，<code>Riemann46.tour6_est_zeta_compense</code>）。</p>
+<p><strong>第三环 [Th]。</strong> 因子 1 − 2<sup>1−s</sup> 与 1 − 6<sup>1−s</sup> 是有限的，并且只在直线 1 上为零。因此在临界带中，ζ 是一个整数和除以一个在那里不为零的有限因子。延拓在临界带中所「添加」的一切，早已在一个闭合整数和之中。</p>
+<p><strong>冲突。</strong> 假设说「多出一个对象」。公式说「早已在那里」。假设倒下：延拓就在结构之中，而每个闭合按需给出它的一种读法。</p>
+<p><strong>[A]（作者，2026 年 12 月 21 日）。</strong>「你们的延拓早已在你们的公式里。」</p>
+<p><strong>这个矛盾闭合了什么。</strong> 它闭合了奖项表述的第一个词：「延拓的」。第二环的恒等式是经典的（[F]）；把它读作针对「被当作已知的延拓」的矛盾，并把它推广到每一个闭合，是本文的工作。零点落在哪里，是第 5 节与第 8 节的内容。</p>
+<h1 id="完整的规则在它的第一轮就显示一切">7. 完整的规则在它的第一轮就显示一切</h1>
+<p><strong>[A]（作者，2026 年 12 月 19 日）。</strong>「在每一个克雷问题里，他们到处都要你给出一个永远成立的证明。那是不可能的。你可以让结构说话，而它会重复。它是分形的。」以及：「如果一个序列里的一切都是完整的，那么一个到 1000 都不破裂的序列不可能在后来破裂。」</p>
+<p><strong>陈述 [Th]。</strong> 若一个序列由一条具有闭合轮 q 的规则给出（其值只依赖于地址，n = q × 轮数 + 地址），那么它所能做的一切都出现在它的第一轮中，n ≤ q。本文的闭合和就属于这一类：它们的权重具有闭合轮，并且每一轮的总和为零（引理 1）。</p>
+<p><strong>第一次计数 [C]：一个没有闭合轮的序列。</strong> 波利亚的平衡 L(n) = Σ_{k ≤ n} λ(k)，其中 λ(k) 按 k 的素因子个数（计重数）为偶数或奇数而取 1 或退回 1。波利亚（1919）提出，从 n = 2 起 L(n) 始终位于轴上或轴下；Haselgrove（1958）证明并非如此，而 Tanaka（1980）找到了第一次穿越，在 906 150 257（[F]）。这里对直到 906 150 300 的每个 n 重新计算（C 语言分段筛，19 秒）：</p>
+<ul>
+<li>L 在 2、4、6、10、16、26、40、96 与 586 处触及轴；</li>
+<li>它在 587、589 与 591 处回到离轴一步之处；</li>
+<li>从 592 到 906 150 254，它从未回到离轴两步以内；</li>
+<li>它在 906 150 256 处触及轴，并在 906 150 257 处穿越它。</li>
+</ul>
+<p>所有撞击轴的情形都位于前 591 个数之中。因子的奇偶性没有闭合轮：它只保留每个数关系的一半，而没有什么能把它带回自身。前六次触及遵循加法（2 + 4 = 6，4 + 6 = 10，6 + 10 = 16，10 + 16 = 26）；下一次应为 42，而平衡在 40 处触及（观察所得，此处未加解释）。</p>
+<p><strong>第二次计数 [C]：一条轮很大的完整规则。</strong> n¹⁷ + 9 与 (n + 1)¹⁷ + 9 的最大公约数，对直到 8 424 432 925 592 889 329 288 197 322 308 900 672 459 420 460 792 433 的每个 n 都是 1，而在这个 n 处等于 8 936 582 237 915 716 659 950 962 253 358 945 635 793 453 256 935 559。这个数是素数，并且恰好是这两个多项式的结式；以它为模，这两个多项式有一个且仅有一个公共根，即上面的 n（全部在此重新计算）。因此这条规则有一个轮，即这个 52 位的素数，而它的破裂落在这一轮的某个地址上，就在第一轮之内。陈述成立：一切都显示在第一轮中。只是这里的轮并不小。</p>
+<p><strong>这对本文意味着什么 [L]。</strong>「永远成立」不是靠走到尽头来证明的。它分两步证明：先在第一轮中看见规则，再证明这一轮在每个尺度上复制自身（本文集的尺度投影，第 4 卷）。定理 1 与定理 2 具有这种形式：闭合具有闭合轮（2、3、6、8、210），而它们产生的东西在第一轮中读出。定理 3 在所求高度读出同一条规则，要多高就多高。一个在没有看见轮的情况下作出的「永远成立」的证明只有一条路，即反证法：在远处假设相反的情形，然后寻找冲突。本文让结构说话。「它是分形的」这一读法属于作者。</p>
+<h1 id="定理-3直线-½在每一个所求高度">8. 定理 3：直线 ½，在每一个所求高度</h1>
+<p><strong>在整数和上读出 [Th]。</strong> 在直线 s = ½ + it 上，周期 6 闭合的因子等于 1 − √6 <span class="math inline"><em>e</em><sup>−<em>i</em><em>t</em>ln 6</sup></span>。把闭合和 S₆ 乘以它的共轭以及相位 <span class="math inline"><em>e</em><sup><em>i</em><em>ϑ</em>(<em>t</em>)</sup></span>，其中 ϑ 是函数方程中通常的伽马相位：</p>
+<p>Z̃₆(t) = <span class="math inline"><em>e</em><sup><em>i</em><em>ϑ</em>(<em>t</em>)</sup></span> (1 − √6 <span class="math inline"><em>e</em><sup><em>i</em><em>t</em>ln 6</sup></span>) S₆(½ + it) = (7 − 2√6 cos(t ln 6)) Z(t)。</p>
+<p>由于 2√6 &lt; 7，前置因子在每个高度都保持在 (√6 − 1)² = 2.101 与 (√6 + 1)² = 11.899 之间：Z̃₆ 是实的，与 Z 有完全相同的零点和变号，并且是在周期为 6 的整数和上读出的，无需延拓，也无需除以闭合因子。<strong>[C]</strong> 在 t = 14.134725；20；33.3 处检验：两边一致，虚部小于 10⁻²⁴。</p>
+<p><strong>为什么 [Th]。</strong> 完备化函数 Λ(s) = π<sup>−s/2</sup> Γ(s/2) ζ(s) 满足 Λ(1 − s) = Λ(s)（黎曼，1859，[F]）以及 Λ(s̄) = conj Λ(s)。在直线 ½ 上，1 − s = s̄：逆与镜像是同一个点，因此 Λ 在那里是实的。这是它为实的唯一一条竖直线（它在实轴上也是实的，但实轴不是竖直的）。用 t 写出，它就成为实函数 Z(t)，其模与 ζ(½ + it) 相同。因此在线上，一个零点就是一个实函数的一次简单变号：只需一个条件。在线外，函数是复的，一个零点需要同时有两个消去。</p>
+<p><strong>怎样 [Th]。</strong> 两次计数就够了，两者都不用反证法。</p>
+<ul>
+<li><em>线上的零点。</em> 若 Z 在两个高度之间变号，则由介值定理，Z 在它们之间为零：一个恰好位于直线 ½ 上的零点，没有任何近似。</li>
+<li><em>临界带中的全部零点。</em> 临界带中高度在 0 与 T 之间的 ζ 的零点个数 N(T) 由辐角原理给出（黎曼与冯·曼戈尔特的公式，[F]），并且是在高度 T 本身计算的，无需扫过下面的高度（附录 A）。</li>
+</ul>
+<p>如果 Z 在 0 与 T 之间的变号次数等于 N(T)，那么临界带中直到高度 T 的每一个零点都位于直线 ½ 上：每个零点都在它所在之处被显示出来，而总数说明没有别的零点。</p>
+<p><strong>[C]。</strong> 在本版中重新计算。直到 T = 1 420：1 000 次变号，N(1 420) = 1 000。直到 T = 5 515.108：5 072 次变号，N = 5 072。直到 T = 9 999.177（序号为 10 141 的格拉姆点）：10 142 次变号，N = 10 142。前 10 142 个零点恰好位于直线 ½ 上。Z 每隔 0.004 取样一次；读数过于接近轴的 2 413 次穿越都用精确函数逐一确认，没有一个被否定。</p>
+<p><strong>需求 [Th]。</strong> 这条规则不依赖于任何高度。对任意所求窗口 [T₁, T₂]，都能得到从 0 起算的精确序号 N(T₂)，而 Z̃₆ 的变号会在直线 ½ 上展示该窗口中的每一个零点。从 0 开始扫描与询问任意一个界是同一条规则，而在任何界之后都可以要下一个：这就是第 3 节的 n + 1。本文计算到 9 999。</p>
+<p><strong>[A]（作者，2026 年 12 月 18 日）。</strong> 反证法证明在一个被假定为已完成的无穷上排除线外零点，却不解释延拓，也不展示任何一个零点。这里，除了所求的界之外，不存在任何无穷；在任意所求的界，规则都会计数并显示。</p>
+<h1 id="逐点回答奖项表述">9. 逐点回答奖项表述</h1>
+<p>千禧年奖的表述（克雷数学研究所，2000 年，Bombieri 撰写的官方描述）要求证明：解析延拓后的 ζ 函数的非平凡零点全部具有实部 ½。它建立在三个词上：「延拓的」、「非平凡的」、「实部 ½」。本文逐一回答，并给出表述没有要求的东西：零点是什么，以及它们从哪里来。</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">表述所要求的</th>
+<th style="text-align: left;">本文所给出的</th>
+<th style="text-align: left;">位置</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ζ 在临界带中的延拓，被当作已知</td>
+<td style="text-align: left;">它并非额外给出：它是一个闭合整数和，在整个临界带内自身收敛，再除以一个有限因子。直接证明，也用反证法证明</td>
+<td style="text-align: left;">引理 1 与 2，推论 2，第 5、6 节</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">「非平凡」零点，按约定被分开</td>
+<td style="text-align: left;">用一条规则来分开：零以下的零点属于欧拉的方法（因子 sin(πs/2)）；一个闭合的零点是它自己的，按需构造，按 n + 1，在任何地方，甚至在直线 ½ 上；ζ 的零点是所有闭合共同承载的零点</td>
+<td style="text-align: left;">定理 1 与 2，第 3、5 节</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">实部 ½</td>
+<td style="text-align: left;">为什么：在直线 ½ 这条它为实的唯一竖直线上，完备化函数是实的，并在那里在整数和上读出（Z̃₆）。怎样：在任意所求高度，两次计数在线上显示每一个零点，并说明没有别的零点。计算到 9 999：10 142 个零点</td>
+<td style="text-align: left;">定理 3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">（无）</td>
+<td style="text-align: left;">零点是什么：把和拉回到素数及其幂次的修正。延拓跟随幂次</td>
+<td style="text-align: left;">第 5 节</td>
+</tr>
+</tbody>
+</table>
+<p><strong>延拓弱于规则 [Th]。</strong> 没有规则，延拓就是一个其零点没有可见来源的对象：谜团就诞生在这里。有了规则，每个零点都有其来源（定理 1 与 2），而延拓只是规则的一个情形：去掉闭合之后所读到的东西。它只依赖于两样东西：需求（所选的闭合）与规则（闭合、求和、读出）。</p>
+<p><strong>[A]（作者，2026 年 12 月 18 日）。</strong>「这证明了延拓弱于规则。没有规则，延拓就变得神秘；因此延拓只相对于需求与规则。」本文就是这个证明，逐点满足：延拓由规则保证，而规则可以用到十亿乃至更远，这是纯粹的逻辑。这超出了奖项表述的要求。</p>
+<p><strong>[A]（作者，2026 年 12 月 21 日）。</strong>「我证明了延拓就在结构之中，并且按需而无尽。」「我通过解剖黎曼，完整地解决了它。」</p>
+<h1 id="结论">10. 结论</h1>
+<p>每一个基本闭合 (1 − m<sup>1−s</sup>) ζ(s) 都把它自己的零点保留在直线 1 上，即临界带之外。其中，周期 6 = 2 × 3 的闭合是同时闭合两位奠基者 2 与 3 的最小闭合：它分离出两条轨道 6k + 1 与 6k + 5，它们承载 3 之后的每一个素数和每一个 delfine，环绕着把五个归还的第六个位置。这第六个位置正是同余记为 0 的那个位置（[Lean]，<code>Riemann52.the_axis_is_what_they_write_zero</code>）。这项工作使人得以为它命名：3-6-9 轴。它一点也不平凡：它是结构性的。</p>
+<h1 id="附录-a.-检验与可复现性">附录 A. 检验与可复现性</h1>
+<ul>
+<li><code>zeros_v1_2_verif.py</code>（Python 3、numpy、mpmath、sympy）：四十二项检验，全部符合。周期 6 与 8 的闭合和以及类闭合直接在整数上与其公式对照；定理 1 的权重；八个构造点；各闭合的步长；三个散布零点；399 个构造点；表中的六个零点；Z̃₆ 在三个高度的值；Z 的变号与 N(T) 在 1 420、5 515.108 与 9 999.177 处；直到 2 000 000 的素数及其幂次；在从 2 到 63 的整数上读出的 200 个零点；52 位素数、其素性、唯一公共根与结式；抄写第一个零点的实数权重、不超过 40 的整数权重、直线 0.6309 上的因子，以及逐轮计数的零以下的和。</li>
+<li><code>polya.c</code>：波利亚的平衡，直到 906 150 300 的每个 n。</li>
+<li>用公认的语言来说，在给定高度计算 N(T)、并在一小段格拉姆点上固定其余项，就是图灵方法（1953）。</li>
+<li>沿用 1.0 版、本版未重新计算的内容：由周期 2、3、6 与 210 的闭合还原的四个 1 000 零点列表，两两之间的最大偏差为 3.4 × 10⁻⁵（在一百万项处截断），以及另外三个闭合的 13 个与 6 个零点的列表。</li>
+<li>前 1 000 个零点的列表：<em>Voici tous les zéros de Riemann</em>，v1.0，附录 A（法文）。</li>
+<li>Lean：仓库 <code>fbastos-spec/bastos-arc-chantiers</code>，分支 <code>main</code>；第 30、41、42、46、47 与 52 步。</li>
+</ul>
+<p><strong>参考文献。</strong> 亚里士多德，《物理学》第三卷。欧几里得，《几何原本》IX.20。欧拉，E352（1749 年写成，1768 年发表）。黎曼（1859）。皮亚诺（1889）。冯·曼戈尔特（1895）。波利亚（1919）。Davenport 与 Heilbronn（1936）。图灵（1953）。Haselgrove（1958）。Tanaka（1980）。Bombieri，官方问题描述，克雷数学研究所（2000）。</p>
+<hr />
+<p>模型、问题、解读与规则：Filipe Bastos。记录者：Claude，在作者的反驳下工作。计算、措辞与审校由人工智能（ChatGPT、Gemini、DeepSeek、GLM）应作者要求协助。中文版由 Claude 自英文版译出。ARC 文集，CC BY 4.0。</p>
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap footgrid">
+<span class="sceau">Filipe Bastos · ARC</span>
+<p>© 2026 · Architecture de la Cohérence Relationnelle · CC BY 4.0</p>
+<p class="mono">φ(x) = 9 − x · k = 1/2</p>
+</div>
+</footer>
+
+
+
+
+
+<script src="/assets/lang.js?v=5" defer></script>
+</body></html>
