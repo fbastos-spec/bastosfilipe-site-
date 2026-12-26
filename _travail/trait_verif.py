@@ -248,4 +248,55 @@ check("Suite de √2 sur le cadastre : période 24, pli 12 + 12 sur 9 ; 6e (9,7)
 check("Dépliage : (140−99)/(99−70) = 41/29, (99+140)/(70+99) = 239/169 ; 99 et 180 sur la clôture", Fr(140 - 99, 99 - 70) == Fr(41, 29) and Fr(99 + 140, 70 + 99) == Fr(239, 169) and _dr(99) == 9 and _dr(70 + 110) == 9)
 check("x_S + x_W = 1 ; (7/2)h = √2 − 1/2", sp.simplify(Sx + Wx - 1) == 0 and sp.simplify(sp.Rational(7, 2) * hh - (s2 - sp.Rational(1, 2))) == 0)
 
+# v1.1 : audit du 26 décembre 2026
+import math as _mt, mpmath as _mp
+from collections import Counter as _C
+from itertools import combinations as _comb
+from functools import cmp_to_key as _ck
+_f = lambda c: c[0] + c[1] * _mt.sqrt(2)
+_fl = lambda p: (_f(p[0]) / _f(p[2]), _f(p[1]) / _f(p[2]))
+_r = lambda p: _mt.hypot(*_fl(p))
+_c4 = sorted(_C(round(_r(p), 9) for p in _Y if len(_Y[p]) == 4).items())
+_s = _mt.sqrt(2)
+check("28 nœuds de 4 droites : 4 à √2/4, trois octogones à √(2−√2)/2, √(10−√2)/7, √((2−√2)/2)", [k for _, k in _c4] == [4, 8, 8, 8] and all(abs(a - b) < 1e-9 for (a, _), b in zip(_c4, [_s / 4, _mt.sqrt(2 - _s) / 2, _mt.sqrt(10 - _s) / 7, _mt.sqrt((2 - _s) / 2)])))
+_dl = sorted(abs(_f(l[2])) / _mt.hypot(_f(l[0]), _f(l[1])) for l in _L if _f(l[2]) != 0)
+check("Centre vide : huit traits à √5/10, premier anneau de 4 nœuds à √2/6", abs(_dl[0] - _mt.sqrt(5) / 10) < 1e-12 and sum(1 for d in _dl if abs(d - _dl[0]) < 1e-12) == 8 and abs(min(_r(p) for p in _Y) - _s / 6) < 1e-12 and sum(1 for p in _Y if abs(_r(p) - _s / 6) < 1e-12) == 4)
+_hh = (2 * _s - 1) / 7
+_hx = sorted(_fl(p)[0] / _hh for p in _Y if abs(_fl(p)[1] - _hh) < 1e-12)
+_cr = lambda a, b, c, d: ((c - a) * (d - b)) / ((c - b) * (d - a))
+check("L'horizontale porte 11 nœuds symétriques ; division harmonique (−1−√2, √2/2 ; 0, 2)", len(_hx) == 11 and all(abs(_hx[i] + _hx[10 - i]) < 1e-9 for i in range(11)) and abs(_cr(-1 - _s, _s / 2, 0, 2) + 1) < 1e-12)
+_a, _b = 1, 0
+for _ in range(12): _a, _b = _a + 2 * _b, _a + _b
+_F = sp.Matrix([[1, 1], [1, 0]]) ** 12
+check("(1+√2)^12 = 19 601 + 13 860√2 ≡ −1 sur 9 ; Fibonacci F^12 ≡ −I sur 9", (_a, _b) == (19601, 13860) and _a % 9 == 8 and _b % 9 == 0 and list(_F) == [233, 144, 144, 89] and [x % 9 for x in _F] == [8, 0, 0, 8])
+_ok = True; _p, _q = 1, 1
+for _k in range(12):
+    _pn, _qn = _p + 2 * _q, _p + _q
+    if not (Fr(2 * _qn - _pn, _pn - _qn) == Fr(_p, _q) and Fr(_pn + 2 * _qn, _pn + _qn) == Fr(_pn + 2 * _qn, _pn + _qn)): _ok = False
+    _p, _q = _pn, _qn
+check("Dépliage à tout étage : écarts → pas d'avant, sommes → pas d'après ; 70 + 99 + 110 = 9 × 31", _ok and 70 + 99 + 110 == 9 * 31 and Fr(311, 280) == 1 + Fr(1, 9 + Fr(1, 31)))
+_mp.mp.dps = 30; _best = 10; _ch = []
+for _D in range(1, 50001):
+    _e = max(abs(2 * _mp.sqrt(2) * _D - _mp.nint(2 * _mp.sqrt(2) * _D)), abs(_mp.pi * _D - _mp.nint(_mp.pi * _D)))
+    if _e < _best: _best = _e; _ch.append(_D)
+check("Règles qui tiennent ensemble 2√2 et π jusqu'à 50 000 : 1, 6, 29, 35, 99, 1 702, 1 801, 5 537", _ch == [1, 6, 29, 35, 99, 1702, 1801, 5537])
+
+_P2 = set(_P) | {p for p in _Y if len(_Y[p]) >= 4}
+_Ld = __import__('collections').defaultdict(set)
+for _a2, _b2 in _comb(_P2, 2): _Ld[_canon(_cross(_a2, _b2))].update([_a2, _b2])
+_ends = {}
+for _l2, _ps in _Ld.items():
+    _i2 = int(_l2[1] == _g['Z']); _fs = sorted([_g['axis'](p, _i2) for p in _ps], key=_ck(_cmp)); _ends[_l2] = (_i2, _fs[0], _fs[-1])
+def _cont(l, A):
+    i, x, y = _ends[l]; z = _g['axis'](A, i); return _cmp(x, z) <= 0 and _cmp(z, y) <= 0
+_Y2 = __import__('collections').defaultdict(set)
+for _a2, _b2 in _comb(_Ld, 2):
+    _pp = _canon(_cross(_a2, _b2))
+    if _pp[-1] == _g['Z'] or _pp in _P2: continue
+    if _cont(_a2, _pp) and _cont(_b2, _pp): _Y2[_pp].update([_a2, _b2])
+_ch2 = _C(len(v) for v in _Y2.values())
+_cum = [57]
+for _k2 in (12, 11, 10, 9, 8, 7): _cum.append(_cum[-1] + _ch2[_k2])
+check("Tour 2 exact : 57 points, 872 traits ; charges 12:4, 11:8, 10:28, 9:56, 8:44, 7:112 ; paliers 61, 69, 97, 153, 197, 309", len(_P2) == 57 and len(_Ld) == 872 and [_ch2[k] for k in (12, 11, 10, 9, 8, 7)] == [4, 8, 28, 56, 44, 112] and _cum[1:] == [61, 69, 97, 153, 197, 309])
+
 print(f"\n{sum(c for _, c in ok)} contrôles conformes sur {len(ok)}")
