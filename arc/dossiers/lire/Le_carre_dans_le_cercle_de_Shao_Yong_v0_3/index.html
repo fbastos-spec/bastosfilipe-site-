@@ -1,0 +1,230 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LB0FH513XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB0FH513XB');
+  gtag('config', 'G-7B04RFMF7Z');
+</script>
+<meta name="description" content="Le diagramme des 64 hexagrammes reçu par Leibniz en 1703, lu exactement : la diagonale Qian-Kun est la table du 9, l&#x27;autre la table du 7, les diamètres font 63 = 9 × 7, et le centre vaut 7 × 4,5 = 9 × 3,5. Énoncés compilés en Lean 4.">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>Le carré dans le cercle de Shao Yong · Dossier · Corpus ARC · Filipe Bastos</title>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://bastosfilipe.com/arc/dossiers/lire/Le_carre_dans_le_cercle_de_Shao_Yong_v0_3/">
+<meta name="citation_keywords" content="Yi Jing, Shao Yong, Leibniz, Bouvet, hexagrammes, arithmétique binaire, carré inscrit dans le cercle, racine numérique, 22/7, corpus ARC">
+<meta name="citation_title" content="Le carré dans le cercle de Shao Yong">
+<meta name="citation_author" content="Bastos, Filipe">
+<meta name="citation_publication_date" content="2026/12/30">
+<meta name="citation_language" content="fr">
+<meta name="citation_pdf_url" content="https://bastosfilipe.com/arc/dossiers/Le_carre_dans_le_cercle_de_Shao_Yong_v0_3.pdf">
+<meta name="citation_abstract_html_url" content="https://bastosfilipe.com/arc/dossiers/lire/Le_carre_dans_le_cercle_de_Shao_Yong_v0_3/"><link href="/assets/css2-4869c7ae422d.css" media="all" rel="stylesheet"><link href="/assets/style-2caf4e3e0608.css" media="all" rel="stylesheet"><link href="/assets/corpus-integration.css" rel="stylesheet"><link href="/assets/site-unified.css?v=6" rel="stylesheet">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Filipe Bastos · Corpus ARC"><meta property="og:locale" content="fr_CA"><meta property="og:title" content="Le carré dans le cercle de Shao Yong"><meta property="og:description" content="Le diagramme des 64 hexagrammes reçu par Leibniz en 1703, lu exactement : la diagonale Qian-Kun est la table du 9, l&#x27;autre la table du 7, les diamètres font 63 = 9 × 7, et le centre vaut 7 × 4,5 = 9 × 3,5. Énoncés compilés en Lean 4."><meta property="og:url" content="https://bastosfilipe.com/arc/dossiers/lire/Le_carre_dans_le_cercle_de_Shao_Yong_v0_3/"><meta property="og:image" content="https://bastosfilipe.com/assets/og-arc.png"><meta name="twitter:card" content="summary_large_image">
+<style>.d-page pre{overflow-x:auto;max-width:100%;font-size:.78rem}.d-page table{display:block;overflow-x:auto;max-width:100%}.d-page{max-width:780px}.d-page h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0 6px}.d-sub{font-style:italic;font-size:1.1rem;color:rgb(58,65,75);margin:0 0 18px}.d-note{font-size:.9rem;border-left:3px solid var(--or);padding:8px 14px;background:rgba(160,120,40,.06);margin:0 0 26px}.d-page h2{font-size:1.3rem;margin:30px 0 10px}.d-page p{line-height:1.65;margin:0 0 13px}.d-page table{border-collapse:collapse;margin:12px 0;font-size:.92rem;width:100%}.d-page th,.d-page td{border:1px solid rgba(0,0,0,.25);padding:4px 8px;vertical-align:top;text-align:left}.d-page blockquote{margin:10px 0 14px 12px;padding-left:12px;border-left:2px solid rgba(0,0,0,.3);font-style:italic}.d-page code{font-size:.88em}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Le carré dans le cercle de Shao Yong", "description": "Le diagramme des 64 hexagrammes reçu par Leibniz en 1703, lu exactement : la diagonale Qian-Kun est la table du 9, l'autre la table du 7, les diamètres font 63 = 9 × 7, et le centre vaut 7 × 4,5 = 9 × 3,5. Énoncés compilés en Lean 4.", "author": {"@type": "Person", "name": "Filipe Bastos"}, "inLanguage": "fr", "datePublished": "2026-12-30", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://bastosfilipe.com/arc/dossiers/lire/Le_carre_dans_le_cercle_de_Shao_Yong_v0_3/"}</script>
+</head>
+<body class="page">
+<a class="screen-reader-text" href="#content">Aller au contenu</a>
+<header class="top">
+<nav aria-label="Navigation principale" class="nav">
+<a class="brand" href="/">Filipe Bastos</a>
+<ul class="" id="menu-main-fr"><li><a href="/">Accueil</a></li><li><a href="/bibliotheque-des-documents/">Bibliothèque<span class="m-hide"> des documents</span></a></li><li><a href="/bio/">Bio</a></li><li><a href="/arc/">Corpus ARC</a></li><li><a href="/contradictions/">Contradictions</a></li></ul> <a class="search-link" href="/rechercher/" aria-label="Rechercher" title="Rechercher" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin-right:6px;color:inherit;border:1px solid currentColor;border-radius:3px;opacity:.75;vertical-align:middle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a><details class="lang"><summary aria-label="Langue">FR</summary><div class="lang-menu"><a data-l="fr" href="/" lang="fr">Français</a><a data-l="en" href="/en/" lang="en">English</a><a data-l="pt" href="/pt/" lang="pt">Português</a><span>Traduction automatique</span><a data-tl="es" href="#" lang="es">Español</a><a data-tl="it" href="#" lang="it">Italiano</a><a data-tl="de" href="#" lang="de">Deutsch</a><a data-tl="zh-CN" href="#" lang="zh">中文</a></div></details></nav>
+</header>
+<main id="content" data-pagefind-meta="title:Le carré dans le cercle de Shao Yong">
+<div class="wrap page-shell d-page">
+<p style="font-size:.85rem;margin:0 0 6px"><a href="/bibliotheque-des-documents/">Bibliothèque des documents</a> / Dossier</p>
+<h1 class="entry-title">Le carré dans le cercle de Shao Yong</h1>
+<p class="d-sub">Le 9 sur une diagonale, le 7 sur l&#x27;autre, le 63 sur chaque diamètre</p>
+<p class="d-note">Version 0.3 · 30 décembre 2026 · <a href="/arc/dossiers/Le_carre_dans_le_cercle_de_Shao_Yong_v0_3.pdf">PDF</a> · <a href="https://github.com/fbastos-spec/bastos-arc-chantiers">Lean</a></p>
+<p><strong>Ce que montre la pièce.</strong> Le diagramme des 64
+hexagrammes que Shao Yong range au XIe siècle, et que Leibniz reçoit de
+Chine en 1703, pose les mêmes 64 figures deux fois : en cercle autour,
+en carré de 8 × 8 au milieu. On le lit exactement. La diagonale du carré
+qui joint Qian à Kun est la table du 9 ; l’autre diagonale est la table
+du 7 ; et deux hexagrammes opposés sur le cercle font toujours 63 = 9 ×
+7. En racine numérique, une diagonale ne quitte jamais le 9, l’autre
+passe une fois et une seule par chacune des huit autres positions du
+cadastre. Le carré dans le cercle porte ainsi, dans sa construction
+même, le 9 et les 8.</p>
+<p><strong>Statuts.</strong> F, fait connu, avec son auteur et sa date ;
+Th, compte refait au script <code>verif_shao.py</code> ou compilé dans
+<code>ShaoYong.lean</code> ; L, lecture de l’auteur, citée et datée ; G,
+glose du scribe. Les énoncés suivis d’un nom entre crochets sont écrits
+en Lean.</p>
+<p><strong>D’où vient la pièce.</strong> Une image reçue par l’auteur le
+30 décembre 2026, intitulée « The I Ching Is Basically Binary »,
+montrait la planche envoyée à Leibniz. <strong>L.</strong> « C’est le
+carré dans le cercle surtout » (17 h 39). La lecture des diagonales et
+des diamètres a été faite ensuite, et recomptée.</p>
+<h1 id="la-planche">1. La planche</h1>
+<p><strong>F.</strong> Shao Yong (1011-1077), lettré de la dynastie
+Song, range les 64 hexagrammes du <em>Yi Jing</em> dans l’ordre qu’on
+dit « antérieur au ciel » et qu’on attribue à Fuxi. Chaque hexagramme
+est fait de six traits, plein ou brisé ; il y en a donc 2⁶ = 64. La même
+planche les pose en cercle et en carré, selon la formule ancienne : le
+ciel est rond, la terre est carrée.</p>
+<p><strong>F.</strong> Le jésuite Joachim Bouvet, en Chine, envoie la
+planche à Leibniz avec une lettre datée du 4 novembre 1701 ; Leibniz la
+reçoit en 1703. Il y reconnaît l’arithmétique binaire qu’il pratiquait
+depuis 1679 et publie la même année, dans les <em>Mémoires de l’Académie
+royale des sciences</em>, l’<em>Explication de l’arithmétique
+binaire</em>, où il fait remonter le binaire à Fuxi. Il y lit le trait
+plein 1 et le trait brisé 0.</p>
+<p><strong>G, le trait brisé n’est pas un vide.</strong> Dans le <em>Yi
+Jing</em>, le trait brisé est le yin : une ligne présente, coupée en
+deux moitiés, et non une absence. Le 0 est la lecture de Leibniz. Le
+cadastre du corpus n’écrit pas 0 ; il lit 0 comme 9. Kun, l’hexagramme
+des six traits brisés, que Leibniz écrit 0, se lit ici 9, et on l’écrit
+9* dans la figure pour le signaler.</p>
+<figure>
+<img src="shao_fig.png" style="width:78.0%"
+alt="Le cercle des 64 et le carré de 8 × 8, lus 8 × (haut) + (bas). En bleu, la diagonale de Qian (63) à Kun (9*) : la table du 9. En rouge, l’autre diagonale : la table du 7. Sur le cercle, deux nombres opposés font toujours 63." />
+<figcaption aria-hidden="true">Le cercle des 64 et le carré de 8 × 8,
+lus 8 × (haut) + (bas). En bleu, la diagonale de Qian (63) à Kun (9*) :
+la table du 9. En rouge, l’autre diagonale : la table du 7. Sur le
+cercle, deux nombres opposés font toujours 63.</figcaption>
+</figure>
+<h1 id="comment-on-lit-un-hexagramme">2. Comment on lit un
+hexagramme</h1>
+<p><strong>Th.</strong> Un hexagramme est un trigramme posé sur un
+autre. Il y a 8 trigrammes, de 0 à 7. On lit l’hexagramme 8 × (trigramme
+du haut) + (trigramme du bas), de 0 à 63. Le carré de Shao Yong range le
+trigramme du haut par lignes et celui du bas par colonnes, dans le même
+ordre : c’est un tableau de 8 × 8 où chaque case a sa ligne et sa
+colonne. On l’oriente avec Qian (63) en haut à gauche ; à l’orientation
+près et au sens de lecture des traits près, tout ce qui suit reste vrai
+(contrôle 11).</p>
+<h1 id="la-diagonale-du-9">3. La diagonale du 9</h1>
+<p><strong>Th.</strong> Sur la diagonale qui joint Qian à Kun, la ligne
+et la colonne portent le même trigramme : chaque case est un trigramme
+doublé, et elle vaut 8<em>t</em> + <em>t</em> =
+<strong>9<em>t</em></strong>. On y lit, de Qian à Kun, <strong>63, 54,
+45, 36, 27, 18, 9, et Kun</strong>. Les huit trigrammes doublés, les
+huit « purs » du <em>Yi Jing</em>, sont exactement la table du 9. En
+racine numérique, toutes valent <strong>9</strong>, Kun compris.
+<strong>[<code>the_diagonal_of_nine</code>]</strong></p>
+<h1 id="la-diagonale-du-7">4. La diagonale du 7</h1>
+<p><strong>Th.</strong> Sur l’autre diagonale, la ligne et la colonne
+portent deux trigrammes complémentaires : haut + bas = 7. La case vaut
+8<em>u</em> + (7 − <em>u</em>) = <strong>7(<em>u</em> + 1)</strong>. On
+y lit <strong>56, 49, 42, 35, 28, 21, 14, 7</strong>, la table du 7. Ses
+coins sont les deux hexagrammes de la paix et de l’obstruction, la terre
+sur le ciel et le ciel sur la terre.
+<strong>[<code>the_diagonal_of_seven</code>]</strong></p>
+<p><strong>Th, ce que donnent ses racines.</strong> Les racines
+numériques de cette diagonale sont 2, 4, 6, 8, 1, 3, 5, 7 :
+<strong>chacune des huit positions autres que le 9, une fois et une
+seule</strong>. Une diagonale reste sur le 9, l’autre fait le tour des
+huit. <strong>[<code>the_diagonal_of_seven</code>]</strong></p>
+<p><strong>G.</strong> Le carré inscrit porte donc le partage même de
+<em>Le 8 et le 9</em> : le 9 sur un trait, les 8 sur l’autre, croisés au
+centre.</p>
+<h1 id="les-diamètres-du-63">5. Les diamètres du 63</h1>
+<p><strong>Th.</strong> Sur le cercle, les 64 hexagrammes vont de 63 à
+32 d’un côté, de Kun à 31 de l’autre. Deux hexagrammes diamétralement
+opposés sont toujours <strong>complémentaires</strong> : chaque trait
+plein de l’un est brisé dans l’autre. Leur somme vaut donc toujours
+<strong>63</strong>. Les 32 diamètres portent le même nombre.
+<strong>[<code>the_diameters_of_sixty_three</code>]</strong></p>
+<p><strong>Th.</strong> 63 = <strong>9 × 7</strong>, et sa racine est 9.
+Le cercle porte ainsi le produit des deux diagonales du carré qu’il
+contient.</p>
+<h1 id="bis.-le-centre-est-un-demi-v0.2-réécrit-en-v0.3">5 bis. Le
+centre est un demi (v0.2, réécrit en v0.3)</h1>
+<p><strong>L.</strong> « Le centre est 4,5. 3,5 × 9, c’est le centre des
+diagonales » (18 h 43). « C’est le 7 × 4,5, c’est la diagonale × le 4,5
+» (20 h 17). « Oui, car 11/3,5. Le 3,5 n’est pas une ligne secondaire »
+(20 h 18).</p>
+<p><strong>Th.</strong> Le centre du carré ne tombe sur aucune case : il
+est entre les quatre cases du milieu, <strong>36, 35, 28 et 27</strong>,
+et il vaut <strong>31,5</strong>, la moitié de 63. Les deux diagonales
+s’y croisent, 36 + 27 = 63 sur l’une, 35 + 28 = 63 sur l’autre.
+<strong>[<code>the_centre_is_a_half</code>]</strong></p>
+<p><strong>Th, la diagonale fois le 4,5.</strong> La diagonale du 7
+compte de 1 à 8 fois 7, sans 0 au départ ; son milieu est le 4,5, le
+centre du 1-9 dans le corpus. Le centre du carré est donc <strong>7 ×
+4,5 = 31,5</strong> : la diagonale fois le 4,5.</p>
+<p><strong>Th, et le 3,5 qui est la moitié du 7.</strong> Le même centre
+vaut <strong>9 × 3,5</strong>, et 3,5 = 7/2. Les deux lectures se
+répondent exactement : 31,5 = 7 × 9/2 = 9 × 7/2. <strong>Chaque
+diagonale, multipliée par la moitié de l’autre, donne le
+centre.</strong> Le 4,5 est la moitié du 9, le 3,5 la moitié du 7, et
+aucun n’est second.</p>
+<p><strong>Th, le 3,5 et le 22/7.</strong> 11 / 3,5 =
+<strong>22/7</strong>, la jonction de π dans le corpus (<em>La Figure
+fondamentale</em>). Le 3,5 qui fait le centre du carré dans le cercle
+est le même demi-7 que π porte sous le 11. Et, de l’autre côté, 11 / 4,5
+= 22/9.</p>
+<p><strong>G.</strong> Le centre du carré dans le cercle n’est pas un
+hexagramme. C’est la moitié du 63, que portent ensemble le 7 par la
+moitié du 9 et le 9 par la moitié du 7 ; et la moitié du 7 est celle qui
+revient dans 22/7.</p>
+<h1 id="ce-que-la-pièce-relie">6. Ce que la pièce relie</h1>
+<p><strong>G.</strong> Trois documents du corpus renvoient ici.</p>
+<ul>
+<li><strong><em>Le 8 et le 9</em>.</strong> Le carré de Shao Yong est le
+8 au carré, et ses deux diagonales lisent le 9 et les 8 : le même
+partage que les deux figures superposées.</li>
+<li><strong><em>La Figure fondamentale</em>.</strong> Un carré inscrit
+dans un cercle, ses diagonales qui sont des diamètres : la même figure,
+tracée en Chine au XIe siècle et chargée de nombres.</li>
+<li><strong><em>On cache l’invisible</em> et <em>Avant toute base, le
+1-9</em>.</strong> Le <em>Yi Jing</em> n’écrit pas le vide ; il écrit
+deux moitiés. Le 0 est venu avec la lecture de Leibniz.</li>
+</ul>
+<p><strong>L.</strong> « Ce que je remarque moi, c’est que 24 et son
+inverse 42 sont très importants » (16 h 16). Le 42 est sur la diagonale
+du 7, à la troisième case depuis le coin du ciel sur la terre.</p>
+<h1 id="annexe-vérification">Annexe, vérification</h1>
+<p><code>ShaoYong.lean</code>, 5 énoncés, Lean 4.32.0 sans Mathlib et
+sans <code>sorry</code>, tout par <code>decide</code>, sans
+<code>xor</code> (le complément est écrit trait par trait). Les trois
+énoncés de la v0.1 sont compilés le 30 décembre 2026 sans erreur sur le
+dépôt <code>bastos-arc-chantiers</code> : deux n’emploient aucun axiome,
+le troisième emploie <code>propext</code>, l’axiome standard de Lean sur
+l’égalité des propositions. L’énoncé de la v0.2 est poussé, en attente
+de compilation. <code>verif_shao.py</code> : 16 contrôles, aucun
+écart.</p>
+<h1 id="sources">Sources</h1>
+<p>Shao Yong, <em>Huangji jingshi shu</em>, XIe siècle. J. Bouvet,
+lettre à Leibniz, Pékin, 4 novembre 1701. G. W. Leibniz, « Explication
+de l’arithmétique binaire », <em>Mémoires de l’Académie royale des
+sciences</em>, 1703. Corpus ARC : <em>Le 8 et le 9</em>, v0.6 ; <em>La
+Figure fondamentale</em>, v2.8 ; <em>On cache l’invisible</em>, v0.10 ;
+<em>Avant toute base, le 1-9</em>, v0.4.</p>
+<h1 id="journal-des-versions">Journal des versions</h1>
+<p><strong>v0.1, 30 décembre 2026.</strong> Première version.</p>
+<p><strong>v0.2, 30 décembre 2026.</strong> Sur une lecture de l’auteur
+(18 h 43) : le centre est un demi, 31,5 = 9 × 3,5 = 7 × 4,5 (section 5
+bis). Un énoncé Lean et trois contrôles ajoutés. Rien d’effacé.</p>
+<p><strong>v0.3, 30 décembre 2026.</strong> Sur deux lectures de
+l’auteur (20 h 17 et 20 h 18) : le centre lu comme la diagonale du 7
+fois le 4,5 ; le 3,5 comme moitié du 7, à égalité avec le 4,5, chaque
+diagonale fois la moitié de l’autre ; et 11 / 3,5 = 22/7 (section 5
+bis). Corrigé : la version 0.2 laissait entendre que le 3,5 venait d’un
+compte commencé à 0 ; c’est la moitié du 7. La faute est du scribe. Un
+énoncé Lean et deux contrôles ajoutés.</p>
+<div class="colophon">
+Modèle, figure, questions, lectures et règles : Filipe Bastos. Scribe :
+Claude, sous la contradiction de l’auteur. Version 0.3, 30 décembre
+2026.
+</div>
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap footgrid">
+<span class="sceau">Filipe Bastos · ARC</span>
+<p>© 2026 · Architecture de la Cohérence Relationnelle · CC BY 4.0</p>
+<p class="mono">φ(x) = 9 − x · k = 1/2</p>
+</div>
+</footer>
+
+
+
+
+
+<script src="/assets/lang.js?v=5" defer></script>
+</body></html>

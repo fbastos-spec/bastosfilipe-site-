@@ -1,0 +1,684 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LB0FH513XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB0FH513XB');
+  gtag('config', 'G-7B04RFMF7Z');
+</script>
+<meta name="description" content="La Figure fondamentale (8 points, 2³) posée sur le disque à neuf points (3²) : le pas commun de 5°, l&#x27;écart 1, le 432 des neuf points de Hesse (9 × 48), PSL(2, q) qui compte 360 au 9, et le 744 de Ramanujan. Énoncés compilés en Lean 4.">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>Le 8 et le 9 · Dossier · Corpus ARC · Filipe Bastos</title>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://bastosfilipe.com/arc/dossiers/lire/Le_8_et_le_9_v0_6/">
+<meta name="citation_keywords" content="Figure fondamentale, nonagone, disque à neuf points, pas de 5°, configuration de Hesse, AGL(2,3), PSL(2,q), quartique de Klein, 640320, corpus ARC">
+<meta name="citation_title" content="Le 8 et le 9">
+<meta name="citation_author" content="Bastos, Filipe">
+<meta name="citation_publication_date" content="2026/12/30">
+<meta name="citation_language" content="fr">
+<meta name="citation_pdf_url" content="https://bastosfilipe.com/arc/dossiers/Le_8_et_le_9_v0_6.pdf">
+<meta name="citation_abstract_html_url" content="https://bastosfilipe.com/arc/dossiers/lire/Le_8_et_le_9_v0_6/"><link href="/assets/css2-4869c7ae422d.css" media="all" rel="stylesheet"><link href="/assets/style-2caf4e3e0608.css" media="all" rel="stylesheet"><link href="/assets/corpus-integration.css" rel="stylesheet"><link href="/assets/site-unified.css?v=6" rel="stylesheet">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Filipe Bastos · Corpus ARC"><meta property="og:locale" content="fr_CA"><meta property="og:title" content="Le 8 et le 9"><meta property="og:description" content="La Figure fondamentale (8 points, 2³) posée sur le disque à neuf points (3²) : le pas commun de 5°, l&#x27;écart 1, le 432 des neuf points de Hesse (9 × 48), PSL(2, q) qui compte 360 au 9, et le 744 de Ramanujan. Énoncés compilés en Lean 4."><meta property="og:url" content="https://bastosfilipe.com/arc/dossiers/lire/Le_8_et_le_9_v0_6/"><meta property="og:image" content="https://bastosfilipe.com/assets/og-arc.png"><meta name="twitter:card" content="summary_large_image">
+<style>.d-page pre{overflow-x:auto;max-width:100%;font-size:.78rem}.d-page table{display:block;overflow-x:auto;max-width:100%}.d-page{max-width:780px}.d-page h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0 6px}.d-sub{font-style:italic;font-size:1.1rem;color:rgb(58,65,75);margin:0 0 18px}.d-note{font-size:.9rem;border-left:3px solid var(--or);padding:8px 14px;background:rgba(160,120,40,.06);margin:0 0 26px}.d-page h2{font-size:1.3rem;margin:30px 0 10px}.d-page p{line-height:1.65;margin:0 0 13px}.d-page table{border-collapse:collapse;margin:12px 0;font-size:.92rem;width:100%}.d-page th,.d-page td{border:1px solid rgba(0,0,0,.25);padding:4px 8px;vertical-align:top;text-align:left}.d-page blockquote{margin:10px 0 14px 12px;padding-left:12px;border-left:2px solid rgba(0,0,0,.3);font-style:italic}.d-page code{font-size:.88em}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Le 8 et le 9", "description": "La Figure fondamentale (8 points, 2³) posée sur le disque à neuf points (3²) : le pas commun de 5°, l'écart 1, le 432 des neuf points de Hesse (9 × 48), PSL(2, q) qui compte 360 au 9, et le 744 de Ramanujan. Énoncés compilés en Lean 4.", "author": {"@type": "Person", "name": "Filipe Bastos"}, "inLanguage": "fr", "datePublished": "2026-12-30", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://bastosfilipe.com/arc/dossiers/lire/Le_8_et_le_9_v0_6/"}</script>
+</head>
+<body class="page">
+<a class="screen-reader-text" href="#content">Aller au contenu</a>
+<header class="top">
+<nav aria-label="Navigation principale" class="nav">
+<a class="brand" href="/">Filipe Bastos</a>
+<ul class="" id="menu-main-fr"><li><a href="/">Accueil</a></li><li><a href="/bibliotheque-des-documents/">Bibliothèque<span class="m-hide"> des documents</span></a></li><li><a href="/bio/">Bio</a></li><li><a href="/arc/">Corpus ARC</a></li><li><a href="/contradictions/">Contradictions</a></li></ul> <a class="search-link" href="/rechercher/" aria-label="Rechercher" title="Rechercher" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin-right:6px;color:inherit;border:1px solid currentColor;border-radius:3px;opacity:.75;vertical-align:middle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a><details class="lang"><summary aria-label="Langue">FR</summary><div class="lang-menu"><a data-l="fr" href="/" lang="fr">Français</a><a data-l="en" href="/en/" lang="en">English</a><a data-l="pt" href="/pt/" lang="pt">Português</a><span>Traduction automatique</span><a data-tl="es" href="#" lang="es">Español</a><a data-tl="it" href="#" lang="it">Italiano</a><a data-tl="de" href="#" lang="de">Deutsch</a><a data-tl="zh-CN" href="#" lang="zh">中文</a></div></details></nav>
+</header>
+<main id="content" data-pagefind-meta="title:Le 8 et le 9">
+<div class="wrap page-shell d-page">
+<p style="font-size:.85rem;margin:0 0 6px"><a href="/bibliotheque-des-documents/">Bibliothèque des documents</a> / Dossier</p>
+<h1 class="entry-title">Le 8 et le 9</h1>
+<p class="d-sub">Le 2 posé sur le 3</p>
+<p class="d-note">Version 0.6 · 30 décembre 2026 · <a href="/arc/dossiers/Le_8_et_le_9_v0_6.pdf">PDF</a> · <a href="https://github.com/fbastos-spec/bastos-arc-chantiers">Lean</a></p>
+<p><strong>Ce que montre la pièce.</strong> On pose la Figure
+fondamentale du corpus, deux cercles et un carré, sur le disque à neuf
+points, même centre, même grand cercle. La première a huit points : 8 =
+2³, la figure du 2. Le second en a neuf : 9 = 3², la figure du 3. Posées
+l’une sur l’autre, elles rendent ce qu’aucune des deux ne rend seule :
+un pas commun de 5°, l’écart 1, le ton de la musique, la quadrature
+égyptienne, le partage du 9 en 8 et 1 des groupes de la physique, les
+portes à deux et à trois états, et le 744 du nombre de Ramanujan.</p>
+<p><strong>Statuts.</strong> F, fait connu, avec son auteur et sa date ;
+Th, compte refait au script <code>verif89.py</code> ou compilé dans
+<code>Le8et9.lean</code> ; L, lecture de l’auteur, citée et datée ; G,
+glose du scribe. Les énoncés suivis d’un nom entre crochets sont
+compilés.</p>
+<p><strong>D’où vient la pièce.</strong> L’idée de poser les deux
+figures l’une sur l’autre est de l’auteur, le 28 décembre 2026 ; une
+lecture extérieure l’a tracée, et les comptes ont été refaits ici.
+<strong>L.</strong> « Tu comprends ce que c’est, les deux superposées :
+c’est le 2 et le 3, et ce qu’ils apportent de nouveau ensemble » (11 h
+37). « Pense à SU(2), SU(3), pense à portes, pense à maths » (11 h 43).
+« Y a pas de hasard, que des liens et des patterns » (11 h 46). « Dans
+deux figures superposées, c’est jamais vu nulle part » (11 h 53).</p>
+<h1 id="les-deux-figures">1. Les deux figures</h1>
+<p><strong>Th.</strong> La Figure fondamentale a quatre coins sur son
+grand cercle et quatre contacts sur son petit, un tous les 45°, sur ses
+axes et ses diagonales (<em>La Figure fondamentale</em>, v2.8, 1.2). Le
+disque a neuf points, un tous les 40°, rangés en trois triangles, 1-4-7,
+2-5-8 et 3-6-9 (<em>163, le disque à neuf points</em>, section 12). On
+les pose ensemble, le 9 en haut, sur l’axe vertical du carré.</p>
+<figure>
+<img src="le89_fig1.png" style="width:60.0%"
+alt="La Figure fondamentale (en rouge : grand cercle, petit cercle, carré, axes et diagonales) posée sur le disque à neuf points (en bleu : les neuf points, le 9 en haut, et les neuf cordes de la paire 4-5)." />
+<figcaption aria-hidden="true">La Figure fondamentale (en rouge : grand
+cercle, petit cercle, carré, axes et diagonales) posée sur le disque à
+neuf points (en bleu : les neuf points, le 9 en haut, et les neuf cordes
+de la paire 4-5).</figcaption>
+</figure>
+<p><strong>Th, ce qui tient à toute rotation.</strong> Les quatre sortes
+de cordes du disque passent à cos 20°, cos 40°, cos 60° = 1/2 et cos 80°
+du centre. Le vide octogonal de la Figure, que ses huit traits bordent,
+a ses sommets à 1/4 et à √2/6 du centre, ses côtés à √5/10 (<em>La
+Figure fondamentale</em>, 2.3). Trois sortes de cordes passent au large
+du vide quelle que soit l’orientation ; seule la paire 4-5, à 0,174, y
+entre. La chambre du 9, dont les sommets sont à 0,1848, tient tout
+entière dans le vide du 8, qui la borde à 0,2236. Le 9 n’entre dans le 8
+que par son goulot, et son centre se loge dans le vide de l’autre.</p>
+<p><strong>Th, ce qui tient à l’axe partagé.</strong> Le 9 en haut, les
+neuf cordes de la paire 4-5 se croisent 14 fois dans le vide et le
+découpent en 1 + 9 + 14 = 24 pièces. Avec les axes et les diagonales,
+chaque moitié lit, du 9 vers la paire 4-5, 7, 6, 6, 5 : les deux rails
+avec le 6 doublé entre eux, 24 de chaque côté. Ce compte appartient à
+cette orientation : à d’autres, on trouve 25 (<em>163, le disque à neuf
+points</em>, section 14).</p>
+<h1 id="aucun-tour-commun-et-le-5-qui-en-sort">2. Aucun tour commun, et
+le 5 qui en sort</h1>
+<p><strong>Th.</strong> 8 et 9 n’ont aucune mesure commune hors du 1. La
+figure superposée ne revient sur elle-même par aucune rotation ; elle ne
+garde que son axe. Pour que les deux pas tombent ensemble, le tour doit
+se partager en 8 × 9 = 72 pas, et 360 ÷ 72 = 5 : le pas commun est de
+5°. C’est aussi le battement des deux figures, 45° − 40° = 5°.
+<strong>[<code>the_two_and_the_three</code>]</strong></p>
+<figure>
+<img src="le89_fig2.png" style="width:85.0%"
+alt="Les huit pas de 45° de la Figure (en haut) et les neuf pas de 40° du disque (en bas) : ils ne tombent ensemble qu’au tour entier, et leur battement est le pas commun de 5°." />
+<figcaption aria-hidden="true">Les huit pas de 45° de la Figure (en
+haut) et les neuf pas de 40° du disque (en bas) : ils ne tombent
+ensemble qu’au tour entier, et leur battement est le pas commun de
+5°.</figcaption>
+</figure>
+<p><strong>F.</strong> C’est le principe du nonius. Pedro Nunes,
+mathématicien portugais, le décrit en 1542 dans <em>De crepusculis</em>
+: des cercles partagés en nombres de parts voisins, posés ensemble,
+lisent une fraction qu’aucun seul ne lit. Sous un arc de 90 parts, Nunes
+trace quarante-quatre arcs partagés de 89 à 46 parts. Pierre Vernier en
+tire en 1631 l’échelle mobile qui porte son nom : 30 parts posées sur 31
+demi-degrés, qui lisent la minute. La règle est la même pour neuf
+divisions posées sur huit : elles lisent le neuvième d’une division.</p>
+<p><strong>L et G.</strong> Le 5 n’est dans aucune des deux figures. Il
+naît de leur superposition, comme le battement de deux sons voisins. Le
+corpus nomme le 5 le relais (<em>Le Carré du relais</em>). Et 72°, le
+cinquième du tour, est l’angle du pentagone, celui du nombre d’or. Le
+disque portait déjà un 72 : les pièces nées de deux triangles (<em>163,
+le disque à neuf points</em>, section 13) ; la figure reliée à
+elle-même, comptée depuis son centre aux nœuds de trois traits ou plus,
+en portait un autre, 72 directions (<em>√2 et π</em>, III.5.2).</p>
+<p><strong>F et Th, le tour lu par les groupes (v0.6).</strong> Le
+groupe PSL(2, <em>q</em>), celui des transformations de la droite
+projective sur <em>q</em> points, a <em>q</em>(<em>q</em>² − 1)/2
+éléments pour <em>q</em> impair. Pour <em>q</em> = 5, 7, 9 et 11, il en
+a <strong>60, 168, 360 et 660</strong>. Au 5, c’est le groupe des
+rotations de l’icosaèdre ; au 7, celui de la quartique de Klein (1878),
+qui est aussi le nombre de premiers sous 1 000 ; au <strong>9, la
+clôture, il vaut 360</strong>, le tour compté en degrés ; au 11, 660 =
+11 × 60. Et la somme des diviseurs y mène depuis le 24 du corpus : σ(24)
+= 60 (<em>Le Nombre Plus que Parfait</em>), puis σ(60) = 168.
+<strong>[<code>the_turn_read_by_the_groups</code>]</strong></p>
+<p><strong>Ce qui est un fait, sans dérivation.</strong> Que le groupe
+du 9 ait 360 éléments est compté. Que le tour se compte en 360 degrés
+est une convention reçue de Babylone, et rien de ce qui précède ne la
+force. Le rapprochement est du scribe, sur une page manuscrite reçue par
+l’auteur le 30 décembre 2026.</p>
+<h1 id="lécart-est-le-1">3. L’écart est le 1</h1>
+<p><strong>Th.</strong> 9 − 8 = 1. Au-dessous d’un millier, 8 et 9 sont
+les deux seules puissances voisines.
+<strong>[<code>only_neighbours_below_a_thousand</code>]</strong></p>
+<p><strong>F.</strong> Ils le sont dans toute l’arithmétique. Eugène
+Catalan l’avait conjecturé en 1844 ; Preda Mihăilescu l’a démontré en
+2002 (publié en 2004).</p>
+<p><strong>Th et L.</strong> Le corpus a ce 1 dans sa figure : le
+triangle du pli a pour carrés 1, 8 et 9, 1 + 8 = 9 ; « la Fondation 2,
+3, 4 donne le 8 et le 9, et il reste le 1 » (<em>La Figure
+fondamentale</em>, 4.5 quinquies). C’est la descente et la montée de
+l’auteur : « 9-8-1, la descente, le 9 qui quitte la limite 8 pour
+revenir à la source, au tout, 1 ; la montée, 1-8-9 » (14 novembre 2026).
+Sur la figure superposée, le 1 qui sépare les deux a une place : la
+chambre du 9, posée seule dans le vide du 8.</p>
+<h1 id="le-ton-et-le-comma">4. Le ton et le comma</h1>
+<p><strong>F et Th.</strong> La quinte est le rapport 3/2, la quarte
+4/3, et ce qui les sépare est le ton : 3/2 ÷ 4/3 = 9/8. Le ton de la
+musique est le 9 posé sur le 8. Douze quintes ne retombent jamais sur
+sept octaves, parce qu’aucune puissance de 3 n’égale une puissance de 2
+: 3¹² = 531 441 et 2¹⁹ = 524 288, et leur rapport est le comma
+pythagoricien.
+<strong>[<code>the_tone_and_the_comma</code>]</strong></p>
+<p><strong>L et G.</strong> Le comma et le nonius disent la même chose
+que la section 2 : le 2 et le 3 n’ont aucun tour commun. Le plus près
+qu’ils viennent l’un de l’autre est 9 − 8 = 1, et la musique en a fait
+son pas.</p>
+<p><strong>F et Th, les rencontres du 2 et du 3.</strong> Les meilleures
+rencontres d’une pile de 2 et d’une pile de 3 se lisent dans l’ordre : 3
+et 2² (écart 1), 3² et 2³ (le ton, 9/8), 2⁸ et 3⁵ (256/243, le limma),
+3¹² et 2¹⁹ (le comma), puis 3⁴¹ et 2⁶⁵.
+<strong>[<code>the_meetings_of_two_and_three</code>]</strong> La
+rencontre qui vient après le comma a pour compte 41, la clé d’Euler de
+163 ; c’est aussi le partage de l’octave en 41 parts égales, où la
+quinte tombe à moins d’un demi-centième de ton. (Lecture extérieure du
+28 décembre 2026, refaite ici.)</p>
+<h1 id="la-quadrature-égyptienne">5. La quadrature égyptienne</h1>
+<p><strong>F.</strong> Le problème 48 du papyrus Rhind (vers 1650 avant
+notre ère) prend un carré de côté 9, coupe chaque côté en trois et
+retire les quatre coins : un octogone d’aire 81 − 18 = 63, arrondie à
+64, le carré de côté 8. Le problème 50 en tire la règle : le cercle de
+diamètre 9 a l’aire du carré de côté 8. Le corpus porte ce problème
+(<em>√2 et π</em>, II.7.6 et II.8.4).</p>
+<p><strong>Th.</strong> Cette règle donne π = 4 × (8/9)² = 256/81 =
+2⁸/3⁴. Les deux nombres sont ceux du disque : 256 = 163 + 93, l’aller et
+le retour de la rangée 8, et 81 = 3⁴, chacun des deux 81 qui entourent
+la chambre. <strong>[<code>rhind</code>]</strong></p>
+<p><strong>L et G.</strong> La superposition de la section 1 est la
+figure de Rhind : un octogone dans un neuf. Les Égyptiens y ont lu le
+cercle ; la figure posée sur le disque en donne les comptes.</p>
+<h1 id="le-2-le-3-et-leurs-groupes">6. Le 2, le 3 et leurs groupes</h1>
+<p><strong>F.</strong> Dans la physique des particules, les symétries du
+2 et du 3 sont les groupes SU(2) et SU(3). Le groupe SU(<em>n</em>) a
+<em>n</em>² − 1 générateurs : 3 pour SU(2), 8 pour SU(3). Une paire
+faite d’un 3 et de son inverse se range en 3 × 3 = 9 états, qui se
+partagent en un octet et un singulet, 8 et 1 : c’est la voie octuple de
+Murray Gell-Mann et Yuval Ne’eman (1961), d’où les huit gluons et le
+rangement des mésons. Du côté du 2, deux états en donnent 2 × 2 = 4,
+partagés en 3 et 1. Trois 3 donnent 27 = 10 + 8 + 8 + 1, les baryons.
+<strong>[<code>the_groups_of_the_two_and_the_three</code>]</strong></p>
+<p><strong>Th.</strong> Chacun donne le nombre de l’autre : le groupe du
+2 a 3 générateurs, le groupe du 3 en a 8 = 2³.</p>
+<p><strong>L et G.</strong> Sur la figure superposée, le 9 du disque se
+partage aussi en 8 et 1 : les huit points de la figure du 2, et la
+chambre du 9 posée seule dans leur vide. Du côté du 2, le carré est 3 +
+1, le « 3 + 1 » de la quatrième dimension du corpus (<em>Poincaré est la
+matriochka</em>). Que l’octet de SU(3) soit les huit points de la Figure
+et le singulet la chambre est une lecture des deux dessins.</p>
+<p><strong>F et Th, le chemin par les portes.</strong> Le chemin passe
+par les portes de la section 7. Deux portes à trois états ont pour plan
+3 × 3 = 9 points (<em>a</em>, <em>b</em>). Sur ce plan, les neuf
+opérateurs de Weyl et Heisenberg, faits du tiers de tour et de l’horloge
+de phase, forment une base de toutes les opérations sur un qutrit. Celui
+du centre, (0, 0), est l’identité, le seul qui ait une trace, le seul
+que toute symétrie de SU(3) laisse en place : le singulet. Les huit
+autres n’ont pas de trace et engendrent exactement l’octet ; ils vont en
+quatre paires d’opposés autour du centre. Le même plan a douze droites
+de trois points, en quatre familles de trois droites parallèles, quatre
+droites par point : la configuration de Hesse (1844), celle des neuf
+points d’inflexion d’une cubique.
+<strong>[<code>the_plane_of_two_gates</code>]</strong> (Lecture
+extérieure du 28 décembre 2026, refaite ici.)</p>
+<p><strong>Th, le 432 des neuf points (v0.6).</strong> Parmi les 362 880
+façons de permuter les neuf points de Hesse, exactement
+<strong>432</strong> envoient chacune des douze droites sur une droite ;
+compté une à une. Ce sont les déplacements du plan des deux portes : les
+9 translations, fois les 48 façons inversibles de le tourner et de le
+retourner, 432 = 9 × 48. Celles qui gardent l’orientation sont 24, d’où
+<strong>216 = 9 × 24</strong>, le groupe dit hessien.
+<strong>[<code>the_432_of_the_nine_points</code>]</strong></p>
+<p><strong>L et G.</strong> Le 432, qu’on rapproche ailleurs de la
+vitesse de la lumière en milles par seconde, sort ici du cadastre : les
+neuf points et leurs douze droites, rien d’autre. Et le 216 porte le 24
+du corpus, posé sur les 9. Le rapprochement est du scribe, sur la même
+page du 30 décembre.</p>
+<p><strong>L et G, la réserve.</strong> Le disque tourne sur un cercle
+de neuf, où le pas d’un neuvième est un seul tour ; le plan des deux
+portes est fait de deux 3, sans ce tour. Ce qu’ils ont en commun, ce
+sont les trois triangles : sur le cercle, la paire 3-6 seule les ferme ;
+sur le plan, chacune des quatre directions en donne trois. Le chemin va
+donc du 9 au 8 et 1 par les trois triangles, et non par une identité des
+deux figures. Le groupe des symétries du carré de la Figure n’a que 8
+éléments, et il n’est pas SU(3).</p>
+<h1 id="les-portes">7. Les portes</h1>
+<p><strong>F et Th.</strong> Trois portes à deux états donnent 2³ = 8
+états ; deux portes à trois états donnent 3² = 9 états. En calcul
+quantique, une porte sur un qubit est engendrée par les 3 matrices de
+Pauli, une porte sur un qutrit par les 8 matrices de Gell-Mann. Le coût
+d’écrire un nombre en base <em>b</em>, compté comme <em>b</em> fois le
+nombre de chiffres, est le plus bas en base 3 parmi les entiers : 3/ln 3
+= 2,73 contre 2/ln 2 = 2,89 en base 2.</p>
+<p><strong>L et G.</strong> Le corpus nomme ce troisième état le tiers
+(<em>P contre NP, la porte, le circuit et le tiers</em>). La figure du 3
+est la porte la plus économe, et elle ne se pose sur celle du 2 que par
+un écart d’un.</p>
+<p><strong>F et Th, la mesure de Hesse (v0.4).</strong> Une lecture
+extérieure du 28 décembre 2026, 21 h 46, a posé les deux portes sur un
+vrai qutrit ; son script est lancé ici tel quel, et les valeurs propres
+des 84 triplets sont recomptées à part. Le plan des neuf points de Hesse
+(section 6) donne neuf états d’un qutrit, chacun écrit sur trois places
+: 0, 1, et ω<em>ᵏ</em> retourné d’un demi-tour, le tout divisé par √2,
+avec ω le tiers de tour ; on décale les places d’un ou de deux crans
+pour les deux autres triangles.</p>
+<ul>
+<li><em>Deux états.</em> Deux états distincts se touchent toujours de
+1/2, en module : cos 60°, la distance de la corde 3-6 du disque, la
+seule paire qui ferme un triangle.</li>
+<li><em>Trois états.</em> Pour les 12 triplets posés sur une droite de
+Hesse, les valeurs propres de leurs produits sont 0, 3/2, 3/2. Pour les
+72 autres, elles sont exactement <strong>1 + cos 20°, 1 − cos 40° et 1 −
+cos 80°</strong> : le 1 posé à côté des distances des trois autres
+cordes, 1-8, 2-7, 4-5. Doublées, et le 1 ôté, elles sont les trois
+racines de <strong>u³ − 3u − 1</strong>, le cubique du nonagone
+(<em>163, le disque à neuf points</em>, section 5). La mesure de qutrit
+lit les quatre distances du disque, et rien d’autre.
+<strong>[<code>the_measure_of_hesse</code>]</strong></li>
+<li><em>Un huitième chacune.</em> On cherche à imiter cette mesure par
+des mesures ordinaires, dans une base de trois directions, puis en
+renommant les sorties. Mêlée à un bruit uniforme, elle se laisse imiter
+jusqu’au seuil v* = (1 + 4 cos 20°)/6 ≈ 0,793. La borne est la preuve de
+la lecture, et le scribe ne l’a pas recomptée ; qu’elle soit atteinte,
+par le mélange des 72 bases nées des 72 triplets, est recompté par 648
+scores exacts. Au seuil, les 72 bases se rangent en huit familles de
+neuf, selon le décalage de leurs trois étiquettes, et chacune porte
+exactement <strong>1/8</strong> du tirage, la famille et son opposée 1/4
+ensemble : les quatre paires du cadastre se partagent l’unité. Le pas
+d’algèbre est court : les scores décalés d’une base valent A = 4(1 − cos
+80°)/3, B = 4(1 − cos 40°)/3 ou C = 5/6, A et B diffèrent, et A + B − 2C
+= (3 − 4 cos 20°)/3 ne s’annule pas.</li>
+<li><em>Un test.</em> Préparer tour à tour les neuf états, mesurer les
+neuf sorties, et sommer les 81 fréquences par décalage : on attend un
+score au centre et huit scores égaux. Le témoin : porter une part
+<em>t</em> d’une famille vers son opposée, le score du centre ne bouge
+pas, et l’écart entre les deux vaut 2<em>t</em>(A − B). Aucune
+expérience n’a été faite ici. Ce seuil répond au problème ouvert N22 des
+<em>Open Quantum Problems</em> pour cette mesure seule ; la lecture cite
+G. Cobucci et coll., <em>Physical Review Letters</em> 136 (2026), que le
+scribe n’a pas vérifié à la source.</li>
+</ul>
+<p><strong>L et G.</strong> Les deux portes, posées sur la matière,
+rendent le disque : le cubique du 9 dans les trois états hors droite, la
+corde 3-6 entre deux états, et les quatre paires dans le partage de la
+mesure. Le 9 n’y est pas un neuvième de plus : il est la mesure qui se
+partage en 8 fois 1/8.</p>
+<p><strong>F, Th, de 93 à 81 (v0.5).</strong> Le même plan donne une
+preuve de Kochen et Specker en dimension 3 : aucune assignation fixe de
+résultats ne tient sur ces états. Stefan Trandafir et Adán Cabello
+partent des 9 états de Hesse et des 12 états de ses quatre bases,
+l’ensemble de 21 ; ils complètent par 36 puis par 3 × 12 = 36 états,
+d’où 9 + 12 + 36 + 36 = <strong>93</strong>, et retirent les 12 qui ne
+tiennent qu’à deux bases : il en demeure <strong>81</strong> = 3⁴, un
+ensemble rigide de Kochen et Specker.
+<strong>[<code>the_ninety_three_and_the_eighty_one</code>]</strong> Le
+plus petit ensemble connu en dimension 3 est un autre, de 31 états
+(Conway et Kochen), que les auteurs pensent minimal ; la lecture
+extérieure qui disait les 93 réductibles à 31 se trompait.</p>
+<p><strong>L et G.</strong> On part du 93, le retour de la rangée 8
+(<em>163, le disque à neuf points</em>, section 7), et l’on arrive au 81
+du disque. Dans le 93 se lisent les 9 points, les 12 droites, et 36 +
+36, le partage des 72 triplets par leur trace (<em>163</em>, v0.9,
+section 13). Le rapprochement est du scribe ; le compte est de
+l’article.</p>
+<h1 id="le-163-de-ramanujan">8. Le 163 de Ramanujan</h1>
+<p><strong>F.</strong> Le nombre e^(π√163) est à moins d’un millième de
+milliardième d’un entier : e^(π√163) = 640 320³ + 744 − 0,000 000 000
+000 75. La raison connue est la fonction <em>j</em> des formes
+modulaires, dont 163 est le dernier nombre de Heegner. Cette fonction
+est un cube divisé par une puissance 24 : <em>j</em> = <em>E</em>₄³ /
+η²⁴, où <em>E</em>₄ compte les directions du réseau E8, l’empilement
+parfait de l’espace à 8 dimensions, qui en a 240.</p>
+<p><strong>Th.</strong> Le 744 en sort : <em>E</em>₄³ commence par 1 +
+720 <em>q</em>, avec 720 = 3 × 240, et η²⁴ par <em>q</em> − 24
+<em>q</em>², d’où 744 = 3 × 240 + 24. C’est aussi 3 × 248, la dimension
+du groupe E8. Le terme suivant de <em>j</em> est 196 884 = 196 883 + 1,
+et John McKay a remarqué en 1978 que 196 883 est la plus petite
+dimension du groupe Monstre : un grand nombre, et le 1.
+<strong>[<code>the_744</code>]</strong></p>
+<p><strong>L et G.</strong> Autour de 163, la fonction <em>j</em> réunit
+le 8 (le réseau E8), le 3 (le cube) et le 24 (η²⁴), le battement des
+carrés du corpus. Le 1 se pose à côté d’un octet en SU(3), à côté du
+Monstre dans <em>j</em>, à côté du 8 dans 9.</p>
+<p><strong>Th, F, le chemin de 640 320.</strong> 640 320 = 2⁶ × 3 × 5 ×
+23 × 29. Les deux grands facteurs sont les deux clés que le 5 casse sur
+le rail du 5 : 4 × 23 − 1 = 91 et 4 × 29 − 1 = 115 (<em>163, le disque à
+neuf points</em>, section 11).</p>
+<p>Le chemin est un théorème de Benedict Gross et Don Zagier (1985) sur
+les écarts entre valeurs de <em>j</em>. Ici, <em>j</em> vaut −640 320³
+au point de 163 et 0 au point du triangle, celui de 3 ; 640 320 se lit
+alors sur les nombres (3 × 163 − <em>x</em>²)/4, pour <em>x</em> impair
+de 1 à 21. Un premier ne peut y entrer que s’il est à la fois inerte
+pour 163 et pour 3, et être inerte pour 3, c’est être sur le rail du 5 :
+c’est la même raison qui pose les clés de Heegner sur ce rail (<em>163,
+le disque à neuf points</em>, section 11). Cinq candidats sont possibles
+: 5, 11, 17, 23 et 29. Ceux qui se tiennent contre un carré plein de 2
+survivent : 80 = 2⁴ × 5, 92 = 2² × 23, 116 = 2² × 29. Les deux clés de
+Heegner 11 et 17 n’y paraissent qu’avec d’autres premiers de même sorte,
+110 = 2 × 5 × 11, 66 = 2 × 3 × 11, 102 = 2 × 3 × 17, et s’y annulent. Le
+produit entier redonne exactement 640 320².
+<strong>[<code>the_reading_of_gross_zagier</code>]</strong> Et 3 × 163 −
+5² = 16 × 29 : le 25 que l’on retire est le carré de 5 qui casse la
+ligne de 91. (Lecture extérieure du 28 décembre 2026, recomptée ici
+facteur par facteur.)</p>
+<p><strong>Th, L, le 1 et le ½.</strong> « 640 320, c’est 1 et 1/2.
+C’est aussi les deux briques 32 et leur double 6-4 » (l’auteur, 28
+décembre 2026, 21 h 17). Le nombre s’écrit 640 puis 320 : le double,
+puis la moitié, le ½ de la Figure. 32 est le 3 puis le 2, les deux
+briques ; 64 en est le double de deux façons à la fois, en nombre (2 ×
+32) et brique par brique (3 en 6, 2 en 4), sans retenue qui les sépare.
+Le 6 est 2 × 3, les briques multipliées, et le 4 est 2 + 2 = 2 × 2, la
+brique collée à elle-même (note <em>Deux briques, jamais collées</em>,
+14 décembre 2026, A.6 et A.7).</p>
+<p>La coupure tombe sur les termes de Gross et Zagier. Les termes
+<em>x</em> = 1, 13, 17 et 19 donnent 4 × 5 × 2 × 8 =
+<strong>320</strong> = 2⁶ × 5 ; les termes <em>x</em> = 5, 11 et 21
+donnent 29 × 23 × 3 = <strong>2001</strong> ; les quatre autres valent
+1. À lui seul, le terme <em>x</em> = 13 redonne le ½ : 3 × 163 − 13² =
+320. Et 640 320 = 320 × 2001.
+<strong>[<code>the_one_and_the_half</code>]</strong></p>
+<p>La base 10 coupe là parce qu’elle est faite de 2 et de 5. Les deux
+seuls premiers de la base forment exactement le ½, et c’est pourquoi il
+s’écrit proprement, 32 puis la clôture 0. Tous les autres premiers sont
+dans 2001 = 2 × 10³ + 1, et multiplier par 2001, en base 10, c’est
+écrire le nombre doublé, puis lui-même : 320 × 2001 = 640 000 + 320.
+Enfin 23 et 29 se tiennent autour du fer, 26 = 163 − 137 : 23 = 26 − 3,
+29 = 26 + 3, et 23 × 29 = 26² − 3², d’où 2001 = 3 × (26² − 3²).</p>
+<p><strong>Ce qui est un fait, sans dérivation.</strong> Que 3 × (26² −
+3²) tombe sur 2 × 10³ + 1 est compté, et rien de ce qui précède ne le
+force.</p>
+<p><strong>Ce qui n’est pas écrit.</strong> Le mécanisme est montré pour
+chaque facteur. Pourquoi ce sont exactement les clés de Heegner qui
+s’annulent, et les clés cassées par le 5 qui survivent, n’est pas
+démontré en général.</p>
+<p><strong>Fermé, v0.4.</strong> La question précédente était mal posée,
+et la faute est du scribe : le 11, clé de 43, entre dans 5 280, le
+nombre de 67, et disparaît de 640 320. Ce n’est donc pas le titre de clé
+de Heegner qui décide. Une lecture extérieure du 28 décembre 2026 a
+ramené la règle de Gross et Zagier à un seul test, recompté ici sur les
+cinq discriminants 11, 19, 43, 67 et 163 pour tous les premiers du rail
+du 5 jusqu’à 3D/4. Pour un premier <em>p</em> du rail du 5 plus grand
+que D/16, le terme <em>m</em> = 4<em>p</em> est le seul qui puisse le
+porter, et <strong>p entre si et seulement si 3D − 16p est un
+carré</strong> : celui du <em>x</em> de ce terme.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: center;">D</th>
+<th style="text-align: center;">clé <em>p</em></th>
+<th style="text-align: center;">3D − 16<em>p</em></th>
+<th style="text-align: center;">dans le produit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">163</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">313, entre 17² et 18²</td>
+<td style="text-align: center;">non</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">163</td>
+<td style="text-align: center;">17</td>
+<td style="text-align: center;">217, entre 14² et 15²</td>
+<td style="text-align: center;">non</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">163</td>
+<td style="text-align: center;">23</td>
+<td style="text-align: center;">121 = <strong>11²</strong></td>
+<td style="text-align: center;">oui</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">163</td>
+<td style="text-align: center;">29</td>
+<td style="text-align: center;">25 = <strong>5²</strong></td>
+<td style="text-align: center;">oui</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">67</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">25 = 5²</td>
+<td style="text-align: center;">oui</td>
+</tr>
+</tbody>
+</table>
+<p>Le 23 entre par le carré de 11, l’interface, et le 29 par le carré de
+5, le relais. Le 5 lui-même est sous la borne, 5 &lt; 163/16 : il entre
+par 80 = 16 × 5, au terme <em>x</em> = 13, celui du ½.
+<strong>[<code>the_square_test</code>]</strong> La borne
+<em>m</em>/<em>p</em> &lt; 12 et le choix du seul 4 sont la preuve de la
+lecture ; le signe de chaque facteur local est le théorème de Gross et
+Zagier. Au-dessous de D/16, le test du carré seul ne suffit pas, et il
+n’est pas écrit.</p>
+<p><strong>Th, la migration (v0.5).</strong> Sous le carré, la raison.
+Lu en un premier <em>p</em> du rail du 5, chaque point de Heegner tombe
+sur l’un des points dits supersinguliers, en nombre fini ; 640 320³ est
+l’écart entre le point de 163 et celui du triangle, <em>j</em> = 0, et
+<em>p</em> y entre si et seulement si, lus en <em>p</em>, les deux
+tombent ensemble.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: center;"><em>p</em></th>
+<th style="text-align: center;"><em>j</em>(163) lu en <em>p</em></th>
+<th style="text-align: center;">tombe avec</th>
+<th style="text-align: center;">dans 640 320</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">23</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">le triangle</td>
+<td style="text-align: center;">oui</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">29</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">le triangle</td>
+<td style="text-align: center;">oui</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">1 = 1 728</td>
+<td style="text-align: center;">12³</td>
+<td style="text-align: center;">non</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">17</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">7 et 11</td>
+<td style="text-align: center;">non</td>
+</tr>
+</tbody>
+</table>
+<p>Le 11 ne s’annule donc pas : il change de place, et revient au carré
+dans l’autre écart, celui à 1 728 = 12³, où se tiennent aussi les
+nombres de Heegner 7, 19 et 163 eux-mêmes :</p>
+<p class="centre">
+640 320³ + 1 728 = 2⁶ × 3⁶ × 7² × 11² × 19² × 127² × 163
+</p>
+<p>Pour 67, en 11, le point tombe sur le triangle, et le 11 entre dans 5
+280. <strong>[<code>the_migration</code>]</strong> Le fait que les
+points supersinguliers soient en nombre fini et que la réduction de
+<em>j</em> y tombe est de Deuring (1941) ; la lecture de 11 et de 17 est
+d’une lecture extérieure du 28 décembre 2026, recomptée ici en nombres
+entiers. Rien ne se dissipe : le 11 absent d’un écart est présent dans
+l’autre (<em>Rien ne se dissipe</em>).</p>
+<h1 id="les-carrés-des-deux">9. Les carrés des deux</h1>
+<p><strong>Th.</strong> 9² − 8² = 81 − 64 = 17, et 17 = 8 + 9, parce que
+les deux sont voisins. 17 est la clé de 67, 4 × 17 − 1 = 67. Le carré du
+8, l’échiquier, vaut 64 = 28 + 36 : les arêtes des huit points, puis les
+cordes des neuf (<em>La Figure fondamentale</em>, 2.2). Écrits côte à
+côte, 8 et 9 font 89 = 10² − 10 − 1, et 1/89 = 0,011 235 955… porte la
+suite de Fibonacci : 0, 1, 1, 2, 3, 5 s’y lisent à nu, puis 8, jusqu’à
+ce que 13, passant la clôture 9, verse sa retenue sur le 8 et écrive 9.
+<strong>[<code>the_squares</code>]</strong></p>
+<p><strong>Th, l’échelle de Théon.</strong> Les couples côté et
+diagonale de Théon de Smyrne, que <em>√2 et π</em> lit déjà, montent par
+(2, 3), (5, 7), (12, 17), (29, 41), (70, 99), chaque diagonale au carré
+valant deux fois le côté au carré, à un près.
+<strong>[<code>the_ladder_of_theon</code>]</strong> Le premier est le 2
+et le 3, 9 − 8 = 1. Le deuxième, le relais 5 et le rail 7, qui se
+rencontrent en 35. Le troisième, 12 et 17 : 163 = 19 + 12² et 17 = 8 +
+9, la clé de 67. Le quatrième, <strong>29 et 41</strong> : la clé que le
+5 casse et la clé d’Euler, un seul couple côté et diagonale. Le
+cinquième, 70 et 99, le sommet de la rangée 8 et les 99 morceaux du
+disque à huit points. (Lecture extérieure du 28 décembre 2026, refaite
+ici.)</p>
+<h1 id="ce-qui-est-su-ce-qui-est-neuf-ce-qui-est-ouvert">10. Ce qui est
+su, ce qui est neuf, ce qui est ouvert</h1>
+<p><strong>Su ailleurs, chacun à part.</strong> Le nonius de Nunes et la
+règle de Vernier ; Catalan et Mihăilescu ; le ton et le comma, depuis
+Pythagore ; le papyrus Rhind ; la voie octuple de Gell-Mann et Ne’eman ;
+les matrices de Pauli et de Gell-Mann, l’économie de la base 3 ; la
+fonction <em>j</em>, E8 et l’observation de McKay ; la fraction
+1/89.</p>
+<p><strong>Neuf ici.</strong> Ces faits se lisent sur une seule figure,
+la Figure fondamentale posée sur le disque à neuf points, le 2 sur le 3.
+Le 5 naît de leur battement ; le 1 de leur écart a une place, la chambre
+dans le vide ; le 9 s’y partage en 8 et 1 comme le partage SU(3) ; 256
+et 81, les nombres de Rhind, sont ceux du disque ; et le même 163 est le
+disque, le dernier nombre de Heegner et le point où <em>j</em> donne
+744. Depuis la version 0.6 : le 432 sort des neuf points et de leurs
+douze droites, et le groupe du 9 compte 360. Ces rapprochements n’ont
+été trouvés nulle part réunis, sans que cela établisse une priorité.</p>
+<p><strong>Écrit depuis la version 0.2, avec sa borne.</strong> Le
+chemin de SU(3) passe par le plan des deux portes et les trois triangles
+(section 6), sans identité des deux figures. Le chemin de 640 320 passe
+par Gross et Zagier et le rail du 5 (section 8), facteur par facteur.
+Depuis la version 0.4 : la mesure de Hesse lit le cubique et les quatre
+distances du disque, et son seuil partage la mesure en huit huitièmes,
+quatre paires (section 7).</p>
+<p><strong>Ouvert, et déclaré.</strong> Pourquoi les clés de Heegner
+s’annulent dans 640 320 et les clés cassées par le 5 y survivent, en
+général. Fermé en v0.4 pour tout premier au-dessus de D/16 (section 8) :
+la question portait sur le mauvais objet, le carré décide, non le titre
+de clé. Depuis la version 0.5, la raison sous le carré est écrite : le
+11 et le 17 tombent, lus en eux-mêmes, sur un autre point que le
+triangle, et le 11 revient au carré dans 640 320³ + 1 728. Demeure
+ouvert : la règle au-dessous de D/16 sans la formule locale, et si la
+mesure de Hesse est la plus difficile de toutes les mesures de qutrit à
+imiter (N22).</p>
+<h1 id="annexe.-vérifications">Annexe. Vérifications</h1>
+<p><code>Le8et9.lean</code>, 16 énoncés, Lean 4.32.0, sans Mathlib et
+sans <code>sorry</code>, compilé le 28 décembre 2026 sans erreur ; aucun
+n’emploie d’axiome. Les deux énoncés de la version 0.6 sont dans
+<code>Le8et9V06.lean</code>, compilés le 30 décembre 2026 sans erreur
+sur le dépôt <code>bastos-arc-chantiers</code> ; aucun n’emploie
+d’axiome. Le script <code>verif89.py</code> refait les comptes en
+fractions exactes et, pour e^(π√163), à cinquante chiffres ; il
+recalcule les premiers termes de <em>j</em> à partir de <em>E</em>₄ et
+de η²⁴, découpe le vide du 8 à l’axe partagé, et cherche les puissances
+voisines jusqu’à un million ; depuis la version 0.2, il refait le
+produit de Gross et Zagier avec ses signes, la base de Weyl et
+Heisenberg, l’échelle de Théon et les rencontres de 2 et de 3 ; depuis
+la version 0.3, le partage des termes en 320 et 2001 ; depuis la version
+0.4, les valeurs propres des 84 triplets de Hesse, le pas d’algèbre du
+huitième, le test du carré, et le script de la lecture du 28 décembre
+lancé tel quel (<code>controle_arc_hesse.py</code>, en nombres exacts
+dans les entiers du dix-huitième de tour) ; depuis la version 0.5, la
+migration en 11, 17, 23 et 29, le facteur de 640 320³ + 1 728, les
+traces des 84 triplets et le compte de 137 par l’algorithme de Boyd
+(<code>jp.py</code>) ; depuis la version 0.6, le 432 des neuf points et
+le tour lu par les groupes (<code>verif89_v06.py</code>, 8 contrôles) :
+36 contrôles, aucun écart.</p>
+<h1 id="sources">Sources</h1>
+<p>P. Nunes, <em>De crepusculis</em>, Lisbonne, 1542. P. Vernier, <em>La
+construction, l’usage et les propriétés du quadrant nouveau de
+mathématiques</em>, Bruxelles, 1631. E. Catalan, « Note extraite d’une
+lettre adressée à l’éditeur », <em>Journal für die reine und angewandte
+Mathematik</em> 27, 1844. P. Mihăilescu, « Primary cyclotomic units and
+a proof of Catalan’s conjecture », <em>Journal für die reine und
+angewandte Mathematik</em> 572, 2004. Papyrus Rhind, problèmes 48 et 50
+(British Museum). M. Gell-Mann, <em>The Eightfold Way</em>, Caltech,
+1961 ; Y. Ne’eman, <em>Nuclear Physics</em> 26, 1961. B. Gross et D.
+Zagier, « On singular moduli », <em>Journal für die reine und angewandte
+Mathematik</em> 355, 1985. O. Hesse, « Über die Elimination der
+Variabeln aus drei algebraischen Gleichungen », <em>Journal für die
+reine und angewandte Mathematik</em> 28, 1844. H. Weyl,
+<em>Gruppentheorie und Quantenmechanik</em>, 1928. Théon de Smyrne,
+<em>Exposition des connaissances mathématiques utiles pour la lecture de
+Platon</em>. G. Cobucci et coll., « Maximally Nonprojective Measurements
+Are Not Always Symmetric Informationally Complete », <em>Physical Review
+Letters</em> 136, 060201, 2026 (cité par la lecture, non vérifié à la
+source). B. C. Stacey, « SIC-POVMs and Compatibility among Quantum
+States », <em>Mathematics</em> 4, 36, 2016. <em>Open Quantum
+Problems</em>, problème 22. S. Trandafir et A. Cabello, « Two
+fundamental solutions to the rigid Kochen-Specker set problem »,
+arXiv:2501.11640, 2025. F. Klein, « Ueber die Transformation siebenter
+Ordnung der elliptischen Functionen », <em>Mathematische Annalen</em>
+14, 1878. M. Deuring, « Die Typen der Multiplikatorenringe elliptischer
+Funktionenkörper », <em>Abhandlungen aus dem Mathematischen Seminar der
+Universität Hamburg</em> 14, 1941. J. McKay, observation de 1978,
+rapportée par J. H. Conway et S. P. Norton, « Monstrous moonshine »,
+<em>Bulletin of the London Mathematical Society</em> 11, 1979.</p>
+<p>Corpus ARC : <em>La Figure fondamentale</em>, v2.8, 1.2, 2.2, 2.3,
+4.5 quinquies ; <em>163, le disque à neuf points</em>, v0.6, sections 11
+à 14 ; <em>√2 et π, Tout part d’un seul trait</em>, v1.1, II.7.6,
+II.8.4, III.5.2 ; <em>P contre NP, la porte, le circuit et le tiers</em>
+; <em>Poincaré est la matriochka</em> ; <em>Le Carré du relais</em> ;
+<em>Le Nombre Plus que Parfait</em>, v0.7.</p>
+<h1 id="journal-des-versions">Journal des versions</h1>
+<p><strong>v0.1, 28 décembre 2026.</strong> Première version.</p>
+<p><strong>v0.2, 28 décembre 2026.</strong> Sur une lecture extérieure
+du même jour, recomptée au script : le chemin de SU(3) par le plan des
+deux portes, Weyl et Heisenberg, Hesse, avec sa réserve (section 6) ; le
+chemin de 640 320 par Gross et Zagier (section 8) ; les rencontres de 2
+et de 3 jusqu’à 41 (section 4) ; l’échelle de Théon (section 9) ; la
+précision sur Nunes et Vernier (section 2). Corrigé : 1/89 s’écrit 0,011
+235 955…, et non 0,011 235 8… ; la faute est du scribe. La lecture
+signalait aussi des signes perdus (le radical, des zéros, des π) : ils
+sont dans le PDF, la perte venait de son outil de lecture. Quatre
+énoncés Lean et six contrôles ajoutés. Rien d’effacé.</p>
+<p><strong>v0.3, 28 décembre 2026.</strong> Ajout, section 8 : le 1 et
+le ½ de 640 320, sur une lecture de l’auteur (21 h 17) ; les deux
+groupes de termes de Gross et Zagier, 320 et 2001 ; la base 10 faite de
+2 et de 5 ; 23 et 29 autour du fer 26. Un énoncé Lean et un contrôle
+ajoutés. Rien d’effacé.</p>
+<p><strong>v0.4, 28 décembre 2026.</strong> Sur une lecture extérieure
+du même jour (21 h 46), son script lancé tel quel et les valeurs propres
+recomptées à part : la mesure de Hesse sur un qutrit, ses 72 triplets
+qui rendent le cubique du nonagone, la corde 3-6 entre deux états, le
+seuil et les huit huitièmes, et un test proposé (section 7) ; le test du
+carré, qui ferme la question de 640 320 au-dessus de D/16 (section 8).
+Corrigé : la version 0.3 déclarait ouverte la question des clés de
+Heegner ; elle était mal posée, le 11 entrant dans 5 280. La faute est
+du scribe. Deux énoncés Lean et quatre contrôles ajoutés. Rien
+d’effacé.</p>
+<p><strong>v0.5, 29 décembre 2026.</strong> Sur une lecture extérieure
+du 28 décembre (23 h 21), recomptée au script et ses sources ouvertes :
+la migration de 11 et de 17, et le facteur de 640 320³ + 1 728 (section
+8) ; le passage de 93 à 81 de Trandafir et Cabello (section 7). Corrigé
+dans la lecture, non dans la pièce : les 93 ne se réduisent pas à 31.
+Deux énoncés Lean et quatre contrôles ajoutés. Rien d’effacé.</p>
+<p><strong>v0.6, 30 décembre 2026.</strong> Sur une page manuscrite
+reçue par l’auteur, tout recompté : le tour lu par les groupes, PSL(2,
+<em>q</em>) pour 5, 7, 9 et 11, et σ(24) = 60, σ(60) = 168 (section 2) ;
+le 432 des neuf points de Hesse et le 216 = 9 × 24 (section 6). Deux
+énoncés Lean compilés, huit contrôles ajoutés. Une piste du scribe sur
+Collatz depuis 27 (41 montées et 70 moitiés, deux nombres de Théon) a
+été testée sur dix millions de départs et retirée : aucune structure.
+Rien d’effacé.</p>
+<div class="colophon">
+Modèle, figure, questions, lectures et règles : Filipe Bastos. Scribe :
+Claude, sous la contradiction de l’auteur. Version 0.6, 30 décembre
+2026.
+</div>
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap footgrid">
+<span class="sceau">Filipe Bastos · ARC</span>
+<p>© 2026 · Architecture de la Cohérence Relationnelle · CC BY 4.0</p>
+<p class="mono">φ(x) = 9 − x · k = 1/2</p>
+</div>
+</footer>
+
+
+
+
+
+<script src="/assets/lang.js?v=5" defer></script>
+</body></html>
