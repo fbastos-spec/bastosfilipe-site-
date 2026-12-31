@@ -3,7 +3,7 @@
   <url><loc>https://bastosfilipe.com/arc/</loc><lastmod>2026-11-11</lastmod><priority>0.9</priority></url>
   <url><loc>https://bastosfilipe.com/bibliotheque-des-documents/</loc><lastmod>2026-11-26</lastmod><priority>0.9</priority></url>
   <url><loc>https://bastosfilipe.com/bio/</loc><lastmod>2026-10-27</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bastosfilipe.com/</loc><lastmod>2026-11-26</lastmod><priority>1.0</priority></url>
+  <url><loc>https://bastosfilipe.com/</loc><lastmod>2026-12-31</lastmod><priority>1.0</priority></url>
   <url><loc>https://bastosfilipe.com/arc/volumes/v00-le-seuil/01-avant-propos</loc><lastmod>2026-10-27</lastmod><priority>0.5</priority></url>
   <url><loc>https://bastosfilipe.com/arc/volumes/v00-le-seuil/02-piece-d-ouverture</loc><lastmod>2026-10-27</lastmod><priority>0.5</priority></url>
   <url><loc>https://bastosfilipe.com/arc/volumes/v00-le-seuil/03-preface-de-l-auteur-comment-j-ai-travaille</loc><lastmod>2026-10-27</lastmod><priority>0.5</priority></url>
@@ -338,7 +338,7 @@
   <url><loc>https://bastosfilipe.com/arc/pdf/ARC_Volume_11_la_cite_et_le_sens.pdf</loc><lastmod>2026-10-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://bastosfilipe.com/assets/quantum_correlations_v3_6-4-e2e413b1a0e9.pdf</loc><lastmod>2026-10-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://bastosfilipe.com/contradictions/</loc><lastmod>2026-11-26</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bastosfilipe.com/en/</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bastosfilipe.com/en/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
   <url><loc>https://bastosfilipe.com/en/about/</loc><lastmod>2026-10-28</lastmod><priority>0.5</priority></url>
   <url><loc>https://bastosfilipe.com/en/library/</loc><lastmod>2026-11-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://bastosfilipe.com/en/arc/</loc><lastmod>2026-11-11</lastmod><priority>0.5</priority></url>
@@ -366,7 +366,7 @@
   <url><loc>https://bastosfilipe.com/en/arc/volumes/v10-la-conscience-et-la-peine/appendix-a-table-of-statements</loc><lastmod>2026-10-28</lastmod><priority>0.5</priority></url>
   <url><loc>https://bastosfilipe.com/en/arc/volumes/v11-la-cite-et-le-sens/</loc><lastmod>2026-10-28</lastmod><priority>0.5</priority></url>
   <url><loc>https://bastosfilipe.com/en/arc/volumes/v11-la-cite-et-le-sens/appendix-a-table-of-statements</loc><lastmod>2026-10-28</lastmod><priority>0.5</priority></url>
-  <url><loc>https://bastosfilipe.com/pt/</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bastosfilipe.com/pt/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
   <url><loc>https://bastosfilipe.com/pt/biografia/</loc><lastmod>2026-10-28</lastmod><priority>0.5</priority></url>
   <url><loc>https://bastosfilipe.com/pt/biblioteca/</loc><lastmod>2026-11-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://bastosfilipe.com/pt/arc/</loc><lastmod>2026-11-11</lastmod><priority>0.5</priority></url>
@@ -497,6 +497,9 @@
   <url><loc>https://bastosfilipe.com/arc/dossiers/lire/Fourier_est_un_ARC_v0_7/</loc><lastmod>2026-11-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://bastosfilipe.com/arc/dossiers/Le_debut_le_centre_et_la_fin_v0_3.pdf</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://bastosfilipe.com/arc/dossiers/lire/Le_debut_le_centre_et_la_fin_v0_3/</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bastosfilipe.com/reperes/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bastosfilipe.com/en/landmarks/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bastosfilipe.com/pt/referencias/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
   <url><loc>https://bastosfilipe.com/carte/</loc><lastmod>2026-11-10</lastmod><priority>0.9</priority></url>
   <url><loc>https://bastosfilipe.com/en/map/</loc><lastmod>2026-11-10</lastmod><priority>0.9</priority></url>
   <url><loc>https://bastosfilipe.com/pt/mapa/</loc><lastmod>2026-11-10</lastmod><priority>0.9</priority></url>
