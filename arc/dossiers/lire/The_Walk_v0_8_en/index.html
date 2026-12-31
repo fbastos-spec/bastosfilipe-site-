@@ -1,0 +1,469 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LB0FH513XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB0FH513XB');
+  gtag('config', 'G-7B04RFMF7Z');
+</script>
+<meta name="description" content="Three calculations to redo in pencil, with the 9 and without it: the walk, the pairs, the axis. They establish that 0 and 9 are two numbers, that the count of turns changes, and where the zero is stitched onto a curve. Every calculation is compiled in Lean 4.">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>The Walk · Paper · Corpus ARC · Filipe Bastos</title>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://bastosfilipe.com/arc/dossiers/lire/The_Walk_v0_8_en/">
+<meta name="citation_title" content="The Walk">
+<meta name="citation_author" content="Bastos, Filipe">
+<meta name="citation_publication_date" content="2026/12/06">
+<meta name="citation_language" content="en">
+<meta name="citation_pdf_url" content="https://bastosfilipe.com/arc/dossiers/The_Walk_v0_8_en.pdf">
+<meta name="citation_abstract_html_url" content="https://bastosfilipe.com/arc/dossiers/lire/The_Walk_v0_8_en/"><link href="/assets/css2-4869c7ae422d.css" media="all" rel="stylesheet"><link href="/assets/style-2caf4e3e0608.css" media="all" rel="stylesheet"><link href="/assets/corpus-integration.css" rel="stylesheet"><link href="/assets/site-unified.css?v=6" rel="stylesheet">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Filipe Bastos · Corpus ARC"><meta property="og:locale" content="en_CA"><meta property="og:title" content="The Walk"><meta property="og:description" content="Three calculations to redo in pencil, with the 9 and without it: the walk, the pairs, the axis. They establish that 0 and 9 are two numbers, that the count of turns changes, and where the zero is stitched onto a curve. Every calculation is compiled in Lean 4."><meta property="og:url" content="https://bastosfilipe.com/arc/dossiers/lire/The_Walk_v0_8_en/"><meta property="og:image" content="https://bastosfilipe.com/assets/og-arc.png"><meta name="twitter:card" content="summary_large_image">
+<style>.d-page pre{overflow-x:auto;max-width:100%;font-size:.78rem}.d-page table{display:block;overflow-x:auto;max-width:100%}.d-page{max-width:780px}.d-page h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0 6px}.d-sub{font-style:italic;font-size:1.1rem;color:rgb(58,65,75);margin:0 0 18px}.d-note{font-size:.9rem;border-left:3px solid var(--or);padding:8px 14px;background:rgba(160,120,40,.06);margin:0 0 26px}.d-page h2{font-size:1.3rem;margin:30px 0 10px}.d-page p{line-height:1.65;margin:0 0 13px}.d-page table{border-collapse:collapse;margin:12px 0;font-size:.92rem;width:100%}.d-page th,.d-page td{border:1px solid rgba(0,0,0,.25);padding:4px 8px;vertical-align:top;text-align:left}.d-page blockquote{margin:10px 0 14px 12px;padding-left:12px;border-left:2px solid rgba(0,0,0,.3);font-style:italic}.d-page code{font-size:.88em}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The Walk", "description": "Three calculations to redo in pencil, with the 9 and without it: the walk, the pairs, the axis. They establish that 0 and 9 are two numbers, that the count of turns changes, and where the zero is stitched onto a curve. Every calculation is compiled in Lean 4.", "author": {"@type": "Person", "name": "Filipe Bastos"}, "inLanguage": "en", "datePublished": "2026-12-06", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://bastosfilipe.com/arc/dossiers/lire/The_Walk_v0_8_en/"}</script>
+
+<link rel="alternate" hreflang="fr" href="https://bastosfilipe.com/arc/dossiers/lire/La_marche_v0_8/"><link rel="alternate" hreflang="en" href="https://bastosfilipe.com/arc/dossiers/lire/The_Walk_v0_8_en/"><link rel="alternate" hreflang="pt" href="https://bastosfilipe.com/arc/dossiers/lire/A_marcha_v0_8_pt/"><link rel="alternate" hreflang="x-default" href="https://bastosfilipe.com/arc/dossiers/lire/La_marche_v0_8/">
+</head>
+<body class="page">
+<a class="screen-reader-text" href="#content">Skip to content</a>
+<header class="top">
+<nav aria-label="Main navigation" class="nav">
+<a class="brand" href="/en/">Filipe Bastos</a>
+<ul class="" id="menu-main-en"><li><a href="/en/">Home</a></li><li><a href="/en/library/">Library</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/arc/">ARC Corpus</a></li><li><a href="/en/contradictions/">Contradictions</a></li></ul> <a class="search-link" href="/en/search/" aria-label="Search" title="Search" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin-right:6px;color:inherit;border:1px solid currentColor;border-radius:3px;opacity:.75;vertical-align:middle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a><details class="lang"><summary aria-label="Language">EN</summary><div class="lang-menu"><a data-l="fr" href="/arc/dossiers/lire/La_marche_v0_8/" lang="fr">Français</a><a data-l="en" href="/arc/dossiers/lire/The_Walk_v0_8_en/" lang="en">English</a><a data-l="pt" href="/arc/dossiers/lire/A_marcha_v0_8_pt/" lang="pt">Português</a><span>Machine translation</span><a data-tl="es" href="#" lang="es">Español</a><a data-tl="it" href="#" lang="it">Italiano</a><a data-tl="de" href="#" lang="de">Deutsch</a><a data-tl="zh-CN" href="#" lang="zh">中文</a></div></details></nav>
+</header>
+<main id="content" data-pagefind-meta="title:The Walk · Paper">
+<div class="wrap page-shell d-page">
+<p style="font-size:.85rem;margin:0 0 6px"><a href="/en/library/">Library</a> / Paper</p>
+<h1 class="entry-title">The Walk</h1>
+<p class="d-sub">Three calculations to redo before reading, with the 9 and without it</p>
+<p class="d-note"><b>English edition.</b> Text version, for reading online, search and answer engines. The PDF is the reference: <a href="/arc/dossiers/The_Walk_v0_8_en.pdf">download the PDF</a>. The French original: <a href="/arc/dossiers/lire/La_marche_v0_8/">La marche</a>. Lean files: <a href="/arc/dossiers/La_marche_Lean.zip">La_marche_Lean.zip</a> (five files; four can be checked with Lean alone). Version 0.8, 6 December 2026; translation of 31 December 2026. Filipe Bastos · ARC Corpus · CC BY 4.0.</p>
+<p>This page asks for no prior knowledge and uses no new word. It asks
+for a pencil. Each calculation can be redone in a minute, and each one
+is also compiled in Lean 4 (last section). You are not asked to agree.
+You are asked to count.</p>
+<h2 id="the-walk">1. The walk</h2>
+<p>Count one by one, starting from 1, and note where you are in a turn
+of nine.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">The number</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+<th>9</th>
+<th>10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">With the 9</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+<td>8</td>
+<td><strong>9</strong></td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Without the 9</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+<td>8</td>
+<td><strong>0</strong></td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>The only box that changes is the ninth. With the 9, the turn closes
+on its ninth step, then starts again at 1, one floor up. Without the 9,
+in their writing, the ninth step is written 0.</p>
+<p>Now look at that 0. Counting from 1, you never arrive at 0: no step
+leads there. The 0 is the number of the one who has not set out. If you
+remove it from the second line, because it is not a step, what is left
+is 1, 2, 3, 4, 5, 6, 7, 8: eight steps, and after the eighth, nothing.
+That is not a ring. It is an open arc whose two ends have been glued
+together with a nothing.</p>
+<h2 id="the-pairs">2. The pairs</h2>
+<p>Add each number to the one that faces it: 1 and 8, 2 and 7, 3 and 6,
+4 and 5.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">The pair</th>
+<th>1 + 8</th>
+<th>2 + 7</th>
+<th>3 + 6</th>
+<th>4 + 5</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">With the 9</td>
+<td>9</td>
+<td>9</td>
+<td>9</td>
+<td>9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Without the 9</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>With the 9, each pair closes on something: the completed turn.
+Without the 9, each pair cancels out. A number and its counterpart no
+longer make a turn; they no longer make anything.</p>
+<h2 id="the-axis">3. The axis</h2>
+<p>Multiply the numbers 3 and 6 with each other.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">The product</th>
+<th>3 × 3</th>
+<th>3 × 6</th>
+<th>6 × 6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">The number</td>
+<td>9</td>
+<td>18</td>
+<td>36</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">With the 9</td>
+<td>9</td>
+<td>9</td>
+<td>9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Without the 9</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>With the 9, these products all close on the 9. Without the 9, two
+numbers that exist, multiplied by one another, give nothing. And more
+generally: 9 times any number keeps the place 9; in their writing, it is
+0 times any number, which gives 0. The rule “zero times a number equals
+zero” here becomes an everyday operation, in the midst of the
+numbers.</p>
+<h2 id="what-these-three-calculations-establish">4. What these three
+calculations establish</h2>
+<ul>
+<li><strong>0 and 9 are two numbers.</strong> One never set out, the
+other has gone all the way round. Writing one for the other is not a
+change of name: it is declaring them identical.</li>
+<li><strong>The count of turns changes.</strong> With the 9, 18 = 9 × 1
++ 9: one turn, and the closure. Without it, 18 = 9 × 2 + 0: two turns,
+and nothing. The closure has been taken out of the turn and counted as
+one more turn, and a void has been put in its place.</li>
+<li><strong>Without the 9, there is no ring.</strong> There are eight
+steps and a splice.</li>
+</ul>
+<p>This gesture has a name and a date: congruence, written 9 ≡ 0, in
+Gauss’s <em>Disquisitiones Arithmeticae</em>, 1801. It is called
+modulo.</p>
+<p>The theorems written with it remain true of what they say. But the
+gesture opened a fault, and that fault never stops widening. The larger
+the number, the larger the share thrown away: for numbers up to a
+thousand, keeping only the place in the turn throws away 68.19% of what
+designates the number; up to a million, 84.10%; up to a billion, 89.40%;
+up to a trillion, 92.05%. And in a repeated calculation, each turn
+thrown away compounds with the next: the gap doubles at each step
+(section 7, second answer).</p>
+<h2 id="the-same-property-two-uses">5. The same property, two uses</h2>
+<p>People are proud of this gesture, and rightly so, in one precise
+place: security. Every payment, every signature, every blockchain rests
+on it. Its effect is praised in so many words: what it throws away,
+nobody finds again without the key.</p>
+<p>Here is that effect on a complete example. In RSA encryption with
+3233 = 61 × 53 and the key 17, the message 65 becomes 2790, because 65¹⁷
+= 3233 × T + 2790. The turn thrown away, T, has 28 digits. With T, you
+recover 65 in a single calculation. Without T, you need the secret key,
+2753, and a detour of 9,483 digits. All the security lies in that
+thrown-away turn. And even so, the lock is the gentle case: over its
+3233 messages it confuses nothing, it only hides the way back. Over all
+the numbers, or in a repeated calculation, the same gesture does worse:
+it puts several starting points on the same place, and no key separates
+them any more.</p>
+<p>Now, an operation does not know what it is used for. The property
+that makes the way back impossible in encryption does not vanish when
+the same gesture is written into a formula of mathematics or physics.
+Where you want to hide, it hides: that is its legitimate use. Where you
+want to understand, it hides too, and nobody kept the key, because
+nobody knew it was encrypting.</p>
+<p>“And from that gap an imaginary world was born.” (the author, 6
+December 2026)</p>
+<p>This is not an accident of history, it is a consequence. The gesture
+blocks two things: the rank, that is, the count of turns, and the way
+back. Yet what is measured depends on the rank. Whoever has written
+without the rank, and cannot go back, sees an effect whose cause is no
+longer in the writing. To explain it, only one path is left: to invent.
+“If modulo blocks the rank and the return, then to explain it you have
+to invent.” (the author)</p>
+<p>When the counts no longer came out right, nobody suspected the
+writing. They suspected the world. Seen from the inside, what was
+invented does not look like an invention. It looks like a discovery: a
+property of nature, quantum or statistical, a randomness to be
+controlled, bounded, limited and understood. Whole theories are then
+built to frame that randomness, without seeing that it has an address:
+it is what the tool removed.</p>
+<p>What follows steps outside arithmetic. These are facts of record,
+which nobody disputes, and one count redone on public measurements.</p>
+<ul>
+<li><strong>Lorenz, 1961.</strong> He restarts a weather calculation by
+retyping 0.506 instead of 0.506127: the printer gave three decimals, the
+machine kept six. The two calculations part ways. It was made into a
+property of nature, the butterfly effect. It was a truncated
+decimal.</li>
+<li><strong>Boeing 787, 2015.</strong> An internal counter counts
+hundredths of a second on 31 binary digits. After 248.55 days under
+power, it goes back to the start, and the aircraft can lose all its
+electrical power, “regardless of flight phase” (FAA, directive AD
+2015-09-07). It is the thrown-away turn. The official remedy: restart
+before 248 days.</li>
+<li><strong>Hubble, 1929.</strong> The measured universe is two billion
+years old: it is younger than the Earth. The contradiction stays open
+for twenty years. In 1952, Baade shows that a single word, “Cepheid”,
+designated two kinds of stars. They are separated, and the age
+doubles.</li>
+<li><strong>175 galaxies, 2016.</strong> On the public SPARC catalogue,
+the same measurements give a share of “dark matter” from 59% to 88% at
+the edge of galaxies, depending on choices made before the measurement
+and which are not measurements: a mass ratio, a distance, a gas counted
+or not (<em>Le sous-sol de la matière noire</em>, count redone on 6
+December 2026, in French).</li>
+</ul>
+<p>Three different gestures: cutting a decimal, throwing away a turn,
+putting a single word on two things. One same result: the tool’s error
+is attributed to the world, until someone gives back what had been
+removed. The corpus’s Register of Errors lists 162 of them, each in six
+lines: who made it and when, its cost, what the corpus puts in its
+place, its status and its address (Volume 3).</p>
+<h2 id="where-the-zero-is-stitched-on-a-curve">6. Where the zero is
+stitched on: a curve</h2>
+<p>Take the curve y² = x³ − 36x, that of the 3-4-5 triangle, and count
+its solutions when x and y are read on a turn of p steps.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 42%" />
+<col style="width: 28%" />
+<col style="width: 28%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">The prime p</th>
+<th>Solutions of the equation</th>
+<th>The count N they attach to it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">5</td>
+<td>7</td>
+<td>8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">7</td>
+<td>7</td>
+<td>8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">11</td>
+<td>11</td>
+<td>12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">13</td>
+<td>19</td>
+<td>20</td>
+</tr>
+</tbody>
+</table>
+<p>There is always one more point than the equation gives. That point is
+not on the curve: it is called the point at infinity, and it is the zero
+of their addition of points. Without it, the addition does not close,
+for a point and its inverse, added together, fall on no solution of the
+equation. So it is decreed that the pair is worth this added point.</p>
+<p>This is the table of section 2, on another object: the pair should
+close on the closure; it falls on a zero placed outside. In the received
+formula N = p + 1 − a, the “+ 1” is that point. And in the Mathlib
+library, a point of the curve is defined by two cases: “zero”, or a
+solution of the equation.</p>
+<h2 id="four-answers-given-in-advance">7. Four answers, given in
+advance</h2>
+<p><strong>“It is an effect of base ten.”</strong> Take 2026. It is
+written 11111101010 in base two, 3752 in base eight, 7EA in base
+sixteen, and (33, 46) in base sixty. Divide it by 9 in whichever writing
+you like: you find 225 turns and the place 1. The place in the turn is
+the result of a division. It belongs to the number, not to its writing.
+In the Lean file, its definition contains no digit and holds for a turn
+of any length. And why nine? Because 8 and 9, that is, 2 × 2 × 2 and 3 ×
+3, are the only consecutive powers among all the numbers (Catalan, 1844;
+Mihăilescu, 2002). Base ten comes from the 9, not the other way
+round.</p>
+<p><strong>“Everyone knows that modulo forgets the quotient.”</strong>
+Then do this. Start from 1/5, and from 1/5 + 1/256. Double each one
+eight times, keeping each time only what comes after the decimal point.
+At the eighth step, the two numbers have become the same, 1/5. Their
+thrown-away turns are worth 51 and 52: at each step, you double what has
+already come out and add the turn of that step (the turns that came out
+are 0, 0, 1, 1, 0, 0, 1, 1 for one and 0, 0, 1, 1, 0, 1, 0, 0 for the
+other). With the turns, each start is recovered exactly; without them,
+the two are confused forever. Knowing that the tool forgets is one
+thing. Measuring what the forgetting manufactures is another.</p>
+<p><strong>“Renaming 0 as 9 does not change the ring.”</strong> It
+changes nothing in what remains once the turns have been removed. But
+before they are removed, 0 and 9 are two numbers (section 4), the count
+of turns is not the same, and neither is the rule of the product
+(section 3). What is called “the same ring” is what remains after the
+gesture.</p>
+<p><strong>“The point at infinity is a true solution, in projective
+coordinates.”</strong> Look at how it is obtained. A third coordinate,
+Z, is added, and one writes x = X / Z and y = Y / Z. The equation
+becomes Y² Z = X³ − 36 X Z². The added point is the only one where Z is
+0: it is (0, 1, 0). To read it in the plane, you would have to divide by
+0. So the zero has not disappeared. It has moved into the coordinate,
+and it is still the zero that closes. Their own theorem goes further
+(Bosma and Lenstra, 1995): no single formula adds all the pairs of
+points of such a curve without falling, somewhere, on a division by
+zero. At least two are needed. A single law never closes the curve.</p>
+<h2 id="the-same-calculations-compiled">8. The same calculations,
+compiled</h2>
+<p>Repository <code>fbastos-spec/bastos-arc-chantiers</code>. Lean
+4.32.0. The first two files import nothing: they can be checked with
+Lean alone, in a few seconds.</p>
+<table>
+<colgroup>
+<col style="width: 37%" />
+<col style="width: 22%" />
+<col style="width: 39%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">What is said</th>
+<th style="text-align: left;">File</th>
+<th style="text-align: left;">Declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">The place in the turn, without any
+base</td>
+<td style="text-align: left;"><code>Adresse.lean</code></td>
+<td style="text-align: left;"><code>helix</code>,
+<code>helix_unique</code>, <code>year_2026</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">The walk from 1 to 10, read both ways</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>the_walk</code>,
+<code>after_eight</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">The 0 is not a step</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>zero_is_not_a_step</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">The pairs: 9, and for them 0</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>the_pairs</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">The axis: 9, and for them 0</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>the_axis</code>,
+<code>the_closure_absorbs</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0 and 9, two numbers written alike</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td
+style="text-align: left;"><code>zero_and_nine_are_two_numbers</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">The count of turns changes</td>
+<td style="text-align: left;"><code>LeurModulo.lean</code></td>
+<td style="text-align: left;"><code>the_closure_is_moved</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">The lock: the thrown-away turn has 28
+digits</td>
+<td style="text-align: left;"><code>BirchStep22.lean</code></td>
+<td
+style="text-align: left;"><code>the_lock_is_the_thrown_turn</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">With the turn, the return is unique</td>
+<td style="text-align: left;"><code>BirchStep22.lean</code></td>
+<td
+style="text-align: left;"><code>with_the_turn_the_return_is_one</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">7, 7, 11 and 19 solutions</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>solutions_on_the_circles</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Their zero is a solution of nothing</td>
+<td style="text-align: left;"><code>BirchStep23.lean</code></td>
+<td
+style="text-align: left;"><code>their_zero_solves_nothing</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">The pair falls off the curve</td>
+<td style="text-align: left;"><code>BirchStep23.lean</code></td>
+<td
+style="text-align: left;"><code>the_pair_of_a_solution_leaves_the_curve</code></td>
+</tr>
+</tbody>
+</table>
+<p>A compiled statement says exactly what its line says. If a sentence
+of this page and its line differ, the line prevails. If a calculation on
+this page is wrong, cite the box: that is the most useful criticism.</p>
+<p><em>Model, questions, readings and rules: Filipe Bastos. Scribe:
+Claude, under the author’s contradiction. Calculations, formulations and
+audits assisted by AI (ChatGPT, Gemini, DeepSeek, GLM), at his
+request.</em></p>
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap footgrid">
+<span class="sceau">Filipe Bastos · ARC</span>
+<p>© 2026 · Architecture of Relational Coherence · CC BY 4.0</p>
+<p class="mono">φ(x) = 9 − x · k = 1/2</p>
+</div>
+</footer>
+
+
+
+
+
+<script src="/assets/lang.js?v=5" defer></script>
+</body></html>

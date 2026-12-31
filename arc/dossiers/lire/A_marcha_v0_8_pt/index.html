@@ -1,0 +1,459 @@
+<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LB0FH513XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB0FH513XB');
+  gtag('config', 'G-7B04RFMF7Z');
+</script>
+<meta name="description" content="Três cálculos para refazer a lápis, com o 9 e sem ele: a marcha, os pares, o eixo. Estabelecem que 0 e 9 são dois números, que a contagem das voltas muda, e onde o zero está cosido numa curva. Cada cálculo está compilado em Lean 4.">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>A marcha · Dossiê · Corpus ARC · Filipe Bastos</title>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://bastosfilipe.com/arc/dossiers/lire/A_marcha_v0_8_pt/">
+<meta name="citation_title" content="A marcha">
+<meta name="citation_author" content="Bastos, Filipe">
+<meta name="citation_publication_date" content="2026/12/06">
+<meta name="citation_language" content="pt">
+<meta name="citation_pdf_url" content="https://bastosfilipe.com/arc/dossiers/A_marcha_v0_8_pt.pdf">
+<meta name="citation_abstract_html_url" content="https://bastosfilipe.com/arc/dossiers/lire/A_marcha_v0_8_pt/"><link href="/assets/css2-4869c7ae422d.css" media="all" rel="stylesheet"><link href="/assets/style-2caf4e3e0608.css" media="all" rel="stylesheet"><link href="/assets/corpus-integration.css" rel="stylesheet"><link href="/assets/site-unified.css?v=6" rel="stylesheet">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Filipe Bastos · Corpus ARC"><meta property="og:locale" content="pt_PT"><meta property="og:title" content="A marcha"><meta property="og:description" content="Três cálculos para refazer a lápis, com o 9 e sem ele: a marcha, os pares, o eixo. Estabelecem que 0 e 9 são dois números, que a contagem das voltas muda, e onde o zero está cosido numa curva. Cada cálculo está compilado em Lean 4."><meta property="og:url" content="https://bastosfilipe.com/arc/dossiers/lire/A_marcha_v0_8_pt/"><meta property="og:image" content="https://bastosfilipe.com/assets/og-arc.png"><meta name="twitter:card" content="summary_large_image">
+<style>.d-page pre{overflow-x:auto;max-width:100%;font-size:.78rem}.d-page table{display:block;overflow-x:auto;max-width:100%}.d-page{max-width:780px}.d-page h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0 6px}.d-sub{font-style:italic;font-size:1.1rem;color:rgb(58,65,75);margin:0 0 18px}.d-note{font-size:.9rem;border-left:3px solid var(--or);padding:8px 14px;background:rgba(160,120,40,.06);margin:0 0 26px}.d-page h2{font-size:1.3rem;margin:30px 0 10px}.d-page p{line-height:1.65;margin:0 0 13px}.d-page table{border-collapse:collapse;margin:12px 0;font-size:.92rem;width:100%}.d-page th,.d-page td{border:1px solid rgba(0,0,0,.25);padding:4px 8px;vertical-align:top;text-align:left}.d-page blockquote{margin:10px 0 14px 12px;padding-left:12px;border-left:2px solid rgba(0,0,0,.3);font-style:italic}.d-page code{font-size:.88em}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A marcha", "description": "Três cálculos para refazer a lápis, com o 9 e sem ele: a marcha, os pares, o eixo. Estabelecem que 0 e 9 são dois números, que a contagem das voltas muda, e onde o zero está cosido numa curva. Cada cálculo está compilado em Lean 4.", "author": {"@type": "Person", "name": "Filipe Bastos"}, "inLanguage": "pt", "datePublished": "2026-12-06", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://bastosfilipe.com/arc/dossiers/lire/A_marcha_v0_8_pt/"}</script>
+
+<link rel="alternate" hreflang="fr" href="https://bastosfilipe.com/arc/dossiers/lire/La_marche_v0_8/"><link rel="alternate" hreflang="en" href="https://bastosfilipe.com/arc/dossiers/lire/The_Walk_v0_8_en/"><link rel="alternate" hreflang="pt" href="https://bastosfilipe.com/arc/dossiers/lire/A_marcha_v0_8_pt/"><link rel="alternate" hreflang="x-default" href="https://bastosfilipe.com/arc/dossiers/lire/La_marche_v0_8/">
+</head>
+<body class="page">
+<a class="screen-reader-text" href="#content">Ir para o conteúdo</a>
+<header class="top">
+<nav aria-label="Navegação principal" class="nav">
+<a class="brand" href="/pt/">Filipe Bastos</a>
+<ul class="" id="menu-main-pt"><li><a href="/pt/">Início</a></li><li><a href="/pt/biblioteca/">Biblioteca</a></li><li><a href="/pt/biografia/">Biografia</a></li><li><a href="/pt/arc/">Corpus ARC</a></li><li><a href="/pt/contradicoes/">Contradições</a></li></ul> <a class="search-link" href="/pt/pesquisar/" aria-label="Pesquisar" title="Pesquisar" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin-right:6px;color:inherit;border:1px solid currentColor;border-radius:3px;opacity:.75;vertical-align:middle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a><details class="lang"><summary aria-label="Idioma">PT</summary><div class="lang-menu"><a data-l="fr" href="/arc/dossiers/lire/La_marche_v0_8/" lang="fr">Français</a><a data-l="en" href="/arc/dossiers/lire/The_Walk_v0_8_en/" lang="en">English</a><a data-l="pt" href="/arc/dossiers/lire/A_marcha_v0_8_pt/" lang="pt">Português</a><span>Tradução automática</span><a data-tl="es" href="#" lang="es">Español</a><a data-tl="it" href="#" lang="it">Italiano</a><a data-tl="de" href="#" lang="de">Deutsch</a><a data-tl="zh-CN" href="#" lang="zh">中文</a></div></details></nav>
+</header>
+<main id="content" data-pagefind-meta="title:A marcha · Dossiê">
+<div class="wrap page-shell d-page">
+<p style="font-size:.85rem;margin:0 0 6px"><a href="/pt/biblioteca/">Biblioteca</a> / Dossiê</p>
+<h1 class="entry-title">A marcha</h1>
+<p class="d-sub">Três cálculos para refazer antes de ler, com o 9 e sem ele</p>
+<p class="d-note"><b>Edição portuguesa.</b> Versão em texto, para leitura em linha, pesquisa e motores de resposta. O PDF faz fé: <a href="/arc/dossiers/A_marcha_v0_8_pt.pdf">descarregar o PDF</a>. O original francês: <a href="/arc/dossiers/lire/La_marche_v0_8/">La marche</a>. Ficheiros Lean: <a href="/arc/dossiers/La_marche_Lean.zip">La_marche_Lean.zip</a> (cinco ficheiros; quatro verificam-se só com o Lean). Versão 0.8, 6 de dezembro de 2026; tradução de 31 de dezembro de 2026. Filipe Bastos · Corpus ARC · CC BY 4.0.</p>
+<p>Esta página não pede nenhum conhecimento e não usa nenhuma palavra
+nova. Pede um lápis. Cada cálculo refaz-se num minuto, e cada um está
+também compilado em Lean 4 (última secção). Não te pedimos que
+concordes. Pedimos-te que contes.</p>
+<h2 id="a-marcha">1. A marcha</h2>
+<p>Conta de 1 em 1, partindo de 1, e anota onde estás numa volta de
+nove.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">O número</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+<th>9</th>
+<th>10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Com o 9</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+<td>8</td>
+<td><strong>9</strong></td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sem o 9</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+<td>8</td>
+<td><strong>0</strong></td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>A única casa que muda é a nona. Com o 9, a volta fecha-se no seu nono
+degrau e recomeça em 1, um andar acima. Sem o 9, na escrita deles, o
+nono degrau escreve-se 0.</p>
+<p>Olha agora para esse 0. Contando a partir de 1, nunca se chega a 0:
+nenhum passo lá vai dar. O 0 é o número de quem não partiu. Se o tirares
+da segunda linha, porque não é um passo, ficam 1, 2, 3, 4, 5, 6, 7, 8:
+oito degraus e, depois do oitavo, nada. Não é um anel. É um arco aberto,
+cujas duas pontas foram coladas com um nada.</p>
+<h2 id="os-pares">2. Os pares</h2>
+<p>Soma cada número com aquele que está à sua frente: 1 e 8, 2 e 7, 3 e
+6, 4 e 5.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">O par</th>
+<th>1 + 8</th>
+<th>2 + 7</th>
+<th>3 + 6</th>
+<th>4 + 5</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Com o 9</td>
+<td>9</td>
+<td>9</td>
+<td>9</td>
+<td>9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sem o 9</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>Com o 9, cada par fecha-se sobre alguma coisa: a volta completa. Sem
+o 9, cada par anula-se. Um número e aquele que o encara já não fazem uma
+volta; já não fazem nada.</p>
+<h2 id="o-eixo">3. O eixo</h2>
+<p>Multiplica entre si os números 3 e 6.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">O produto</th>
+<th>3 × 3</th>
+<th>3 × 6</th>
+<th>6 × 6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">O número</td>
+<td>9</td>
+<td>18</td>
+<td>36</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Com o 9</td>
+<td>9</td>
+<td>9</td>
+<td>9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sem o 9</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>Com o 9, estes produtos fecham-se todos no 9. Sem o 9, dois números
+que existem, multiplicados um pelo outro, dão nada. E, mais em geral: 9
+vezes qualquer número guarda o lugar 9; na escrita deles, é 0 vezes
+qualquer número, o que dá 0. A regra «zero vezes um número é igual a
+zero» torna-se aqui uma operação corrente, no meio dos números.</p>
+<h2 id="o-que-estes-três-cálculos-estabelecem">4. O que estes três
+cálculos estabelecem</h2>
+<ul>
+<li><strong>0 e 9 são dois números.</strong> Um nunca partiu, o outro
+deu a volta. Escrever um pelo outro não é mudar de nome: é declará-los
+idênticos.</li>
+<li><strong>A contagem das voltas muda.</strong> Com o 9, 18 = 9 × 1 +
+9: uma volta, e o fecho. Sem ele, 18 = 9 × 2 + 0: duas voltas, e nada. O
+fecho saiu da volta, foi contado como mais uma volta, e um vazio foi
+posto no seu lugar.</li>
+<li><strong>Sem o 9, não há anel.</strong> Há oito degraus e uma
+emenda.</li>
+</ul>
+<p>Este gesto tem um nome e uma data: a congruência, escrita 9 ≡ 0, nas
+<em>Disquisitiones Arithmeticae</em> de Gauss, 1801. Chama-se
+módulo.</p>
+<p>Os teoremas escritos com ele continuam verdadeiros quanto ao que
+dizem. Mas o gesto abriu uma falha, e ela não para de se alargar. Quanto
+maior é o número, maior é a parte deitada fora: para os números até mil,
+guardar apenas o lugar na volta deita fora 68,19 % do que designa o
+número; até um milhão, 84,10 %; até mil milhões, 89,40 %; até um bilião,
+92,05 %. E, num cálculo repetido, cada volta deitada fora compõe-se com
+a seguinte: a diferença duplica a cada passo (secção 7, segunda
+resposta).</p>
+<h2 id="a-mesma-propriedade-dois-usos">5. A mesma propriedade, dois
+usos</h2>
+<p>Há quem se orgulhe deste gesto, e com razão, num lugar preciso: a
+segurança. Cada pagamento, cada assinatura, cada cadeia de blocos
+assenta nele. O seu efeito é gabado com todas as letras: o que ele deita
+fora, ninguém o encontra sem a chave.</p>
+<p>Eis esse efeito num exemplo completo. Na cifra RSA com 3233 = 61 × 53
+e a chave 17, a mensagem 65 torna-se 2790, porque 65¹⁷ = 3233 × T +
+2790. A volta deitada fora, T, tem 28 algarismos. Com T, recupera-se 65
+com um só cálculo. Sem T, é precisa a chave secreta, 2753, e um desvio
+de 9483 algarismos. Toda a segurança está nessa volta deitada fora. E,
+ainda assim, a fechadura é o caso suave: nas suas 3233 mensagens não
+confunde nada, apenas esconde o regresso. No conjunto dos números, ou
+num cálculo repetido, o mesmo gesto faz pior: põe várias partidas no
+mesmo lugar, e nenhuma chave as separa mais.</p>
+<p>Ora, uma operação não sabe para que serve. A propriedade que torna o
+regresso impossível numa cifra não desaparece quando o mesmo gesto é
+escrito numa fórmula de matemática ou de física. Onde se quer esconder,
+esconde: é o seu uso legítimo. Onde se quer compreender, também esconde,
+e ninguém guardou a chave, porque ninguém sabia que ele cifrava.</p>
+<p>«E dessa diferença nasceu um mundo imaginário.» (o autor, 6 de
+dezembro de 2026)</p>
+<p>Não é um acidente da história, é uma consequência. O gesto bloqueia
+duas coisas: a ordem, isto é, a contagem das voltas, e o caminho de
+regresso. Ora, o que se mede depende dessa ordem. Quem escreveu sem ela,
+e não pode voltar atrás, vê um efeito cuja causa já não está na sua
+escrita. Para o explicar, só lhe resta um caminho: inventar. «Se o
+módulo bloqueia a ordem e o regresso, para o explicar é preciso
+inventar.» (o autor)</p>
+<p>Quando as contas deixaram de bater certo, não se suspeitou da
+escrita. Suspeitou-se do mundo. Visto de dentro, o que foi inventado não
+se parece com uma invenção. Parece-se com uma descoberta: uma
+propriedade da natureza, quântica ou estatística, um acaso que seria
+preciso controlar, delimitar, limitar e compreender. Constroem-se então
+teorias inteiras para enquadrar esse acaso, sem ver que ele tem um
+endereço: é o que a ferramenta retirou.</p>
+<p>O que se segue sai da aritmética. São factos de arquivo, que ninguém
+contesta, e uma contagem refeita sobre medidas públicas.</p>
+<ul>
+<li><strong>Lorenz, 1961.</strong> Relança um cálculo de meteorologia
+digitando 0,506 em vez de 0,506127: a impressora dava três decimais, a
+máquina guardava seis. Os dois cálculos separam-se. Fez-se disso uma
+propriedade da natureza, o efeito borboleta. Era uma decimal
+cortada.</li>
+<li><strong>Boeing 787, 2015.</strong> Um contador interno conta os
+centésimos de segundo em 31 algarismos binários. Ao fim de 248,55 dias
+sob tensão, volta ao início, e o avião pode perder toda a alimentação
+elétrica, «seja qual for a fase do voo» (FAA, diretiva AD 2015-09-07). É
+a volta deitada fora. O remédio oficial: reiniciar antes dos 248
+dias.</li>
+<li><strong>Hubble, 1929.</strong> O universo medido tem dois mil
+milhões de anos: é mais novo do que a Terra. A contradição fica aberta
+durante vinte anos. Em 1952, Baade mostra que uma só palavra, «cefeida»,
+designava dois tipos de estrelas. Separam-se, e a idade duplica.</li>
+<li><strong>175 galáxias, 2016.</strong> No catálogo público SPARC, as
+mesmas medidas dão uma parte de «matéria escura» de 59 % a 88 % na orla
+das galáxias, conforme escolhas feitas antes da medida e que não são
+medidas: uma razão de massa, uma distância, um gás contado ou não
+(<em>Le sous-sol de la matière noire</em>, contagem refeita a 6 de
+dezembro de 2026, em francês).</li>
+</ul>
+<p>Três gestos diferentes: cortar uma decimal, deitar fora uma volta,
+pôr uma só palavra em duas coisas. Um mesmo resultado: o erro da
+ferramenta é atribuído ao mundo, até alguém devolver o que tinha sido
+retirado. O Registo dos erros do corpus recenseia 162, cada um em seis
+linhas: quem o fez e quando, o seu custo, o que o corpus põe no lugar, o
+seu estatuto e o seu endereço (Volume 3).</p>
+<h2 id="onde-o-zero-está-cosido-uma-curva">6. Onde o zero está cosido:
+uma curva</h2>
+<p>Toma a curva y² = x³ − 36x, a do triângulo 3-4-5, e conta as suas
+soluções quando x e y são lidos numa volta de p degraus.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">O primo p</th>
+<th>Soluções da equação</th>
+<th>A contagem N que lhe atribuem</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">5</td>
+<td>7</td>
+<td>8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">7</td>
+<td>7</td>
+<td>8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">11</td>
+<td>11</td>
+<td>12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">13</td>
+<td>19</td>
+<td>20</td>
+</tr>
+</tbody>
+</table>
+<p>Há sempre um ponto a mais do que a equação dá. Esse ponto não está na
+curva: chama-se ponto no infinito, e é o zero da adição de pontos deles.
+Sem ele, a adição não se fecha, pois um ponto e o seu inverso, somados,
+não caem em nenhuma solução da equação. Decreta-se então que o par vale
+esse ponto acrescentado.</p>
+<p>É o quadro da secção 2, noutro objeto: o par devia fechar-se no
+fecho; cai num zero posto fora. Na fórmula recebida N = p + 1 − a, o «+
+1» é esse ponto. E na biblioteca Mathlib, um ponto da curva é definido
+por dois casos: «zero», ou uma solução da equação.</p>
+<h2 id="quatro-respostas-dadas-de-antemão">7. Quatro respostas, dadas de
+antemão</h2>
+<p><strong>«É um efeito da base dez.»</strong> Toma 2026. Escreve-se
+11111101010 em base dois, 3752 em base oito, 7EA em base dezasseis, e
+(33, 46) em base sessenta. Divide-o por 9 na escrita que quiseres:
+encontras 225 voltas e o lugar 1. O lugar na volta é o resultado de uma
+divisão. Pertence ao número, não à sua escrita. No ficheiro Lean, a sua
+definição não contém nenhum algarismo e vale para uma volta de qualquer
+comprimento. E porquê nove? Porque 8 e 9, isto é, 2 × 2 × 2 e 3 × 3, são
+as únicas potências que se seguem entre todos os números (Catalan, 1844;
+Mihăilescu, 2002). A base dez vem do 9, não o inverso.</p>
+<p><strong>«Toda a gente sabe que o módulo esquece o
+quociente.»</strong> Então faz isto. Parte de 1/5, e de 1/5 + 1/256.
+Duplica cada um oito vezes, guardando de cada vez só o que vem depois da
+vírgula. Ao oitavo passo, os dois números tornaram-se o mesmo, 1/5. As
+suas voltas deitadas fora valem 51 e 52: a cada passo, duplica-se o que
+já saiu e soma-se a volta desse passo (as voltas saídas são 0, 0, 1, 1,
+0, 0, 1, 1 para um e 0, 0, 1, 1, 0, 1, 0, 0 para o outro). Com as
+voltas, cada partida recupera-se exatamente; sem elas, as duas ficam
+confundidas para sempre. Saber que a ferramenta esquece é uma coisa.
+Medir o que o esquecimento fabrica é outra.</p>
+<p><strong>«Mudar o nome de 0 para 9 não altera o anel.»</strong> Não
+altera nada no que resta depois de retiradas as voltas. Mas, antes de as
+retirar, 0 e 9 são dois números (secção 4), a contagem das voltas não é
+a mesma, e a regra do produto também não (secção 3). O que se chama «o
+mesmo anel» é o que resta depois do gesto.</p>
+<p><strong>«O ponto no infinito é uma verdadeira solução, em coordenadas
+projetivas.»</strong> Olha como é obtido. Acrescenta-se uma terceira
+coordenada, Z, e escreve-se x = X / Z e y = Y / Z. A equação torna-se Y²
+Z = X³ − 36 X Z². O ponto acrescentado é o único em que Z vale 0: é (0,
+1, 0). Para o ler no plano, seria preciso dividir por 0. O zero,
+portanto, não desapareceu. Passou para a coordenada, e é ainda ele que
+fecha. O próprio teorema deles vai mais longe (Bosma e Lenstra, 1995):
+nenhuma fórmula única soma todos os pares de pontos de uma tal curva sem
+cair, em algum lado, numa divisão por zero. São precisas pelo menos
+duas. Uma só lei nunca fecha a curva.</p>
+<h2 id="os-mesmos-cálculos-compilados">8. Os mesmos cálculos,
+compilados</h2>
+<p>Repositório <code>fbastos-spec/bastos-arc-chantiers</code>. Lean
+4.32.0. Os dois primeiros ficheiros não importam nada: verificam-se só
+com o Lean, em poucos segundos.</p>
+<table>
+<colgroup>
+<col style="width: 37%" />
+<col style="width: 22%" />
+<col style="width: 39%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">O que é dito</th>
+<th style="text-align: left;">Ficheiro</th>
+<th style="text-align: left;">Declaração</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">O lugar na volta, sem nenhuma base</td>
+<td style="text-align: left;"><code>Adresse.lean</code></td>
+<td style="text-align: left;"><code>helix</code>,
+<code>helix_unique</code>, <code>year_2026</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A marcha de 1 a 10, lida das duas
+maneiras</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>the_walk</code>,
+<code>after_eight</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">O 0 não é um passo</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>zero_is_not_a_step</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Os pares: 9, e para eles 0</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>the_pairs</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">O eixo: 9, e para eles 0</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>the_axis</code>,
+<code>the_closure_absorbs</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0 e 9, dois números escritos da mesma
+forma</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td
+style="text-align: left;"><code>zero_and_nine_are_two_numbers</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">A contagem das voltas muda</td>
+<td style="text-align: left;"><code>LeurModulo.lean</code></td>
+<td style="text-align: left;"><code>the_closure_is_moved</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A fechadura: a volta deitada fora tem 28
+algarismos</td>
+<td style="text-align: left;"><code>BirchStep22.lean</code></td>
+<td
+style="text-align: left;"><code>the_lock_is_the_thrown_turn</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Com a volta, o regresso é único</td>
+<td style="text-align: left;"><code>BirchStep22.lean</code></td>
+<td
+style="text-align: left;"><code>with_the_turn_the_return_is_one</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">7, 7, 11 e 19 soluções</td>
+<td style="text-align: left;"><code>LaMarche.lean</code></td>
+<td style="text-align: left;"><code>solutions_on_the_circles</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">O zero deles não é solução de nada</td>
+<td style="text-align: left;"><code>BirchStep23.lean</code></td>
+<td
+style="text-align: left;"><code>their_zero_solves_nothing</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">O par cai fora da curva</td>
+<td style="text-align: left;"><code>BirchStep23.lean</code></td>
+<td
+style="text-align: left;"><code>the_pair_of_a_solution_leaves_the_curve</code></td>
+</tr>
+</tbody>
+</table>
+<p>Um enunciado compilado diz exatamente o que diz a sua linha. Se uma
+frase desta página e a sua linha diferirem, é a linha que faz fé. Se um
+cálculo desta página estiver errado, cita a casa: é a crítica mais
+útil.</p>
+<p><em>Modelo, perguntas, leituras e regras: Filipe Bastos. Escriba:
+Claude, sob a contradição do autor. Cálculos, formulações e auditorias
+assistidos por IA (ChatGPT, Gemini, DeepSeek, GLM), a seu
+pedido.</em></p>
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap footgrid">
+<span class="sceau">Filipe Bastos · ARC</span>
+<p>© 2026 · Arquitetura da Coerência Relacional · CC BY 4.0</p>
+<p class="mono">φ(x) = 9 − x · k = 1/2</p>
+</div>
+</footer>
+
+
+
+
+
+<script src="/assets/lang.js?v=5" defer></script>
+</body></html>
