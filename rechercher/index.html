@@ -9,10 +9,10 @@
   gtag('config', 'G-LB0FH513XB');
   gtag('config', 'G-7B04RFMF7Z');
 </script>
-<meta name="description" content="Rechercher un mot ou une idée dans tout le corpus ARC de Filipe Bastos : les douze volumes, chapitre par chapitre, avec le passage où il apparaît.">
+<meta name="description" content="Rechercher un document du corpus ARC de Filipe Bastos : dossiers, volumes et articles, par titre, puis dans le texte des dossiers.">
 
 <meta content="width=device-width, initial-scale=1" name="viewport">
-<title>Rechercher dans le corpus · Corpus ARC · Filipe Bastos</title>
+<title>Rechercher un document · Corpus ARC · Filipe Bastos</title>
 <meta name="robots" content="noindex, follow">
 
 <link rel="canonical" href="https://bastosfilipe.com/rechercher/"><link href="/assets/css2-4869c7ae422d.css" id="bastos-arc-fonts-css" media="all" rel="stylesheet"><link href="/assets/style-2caf4e3e0608.css" id="bastos-arc-theme-css" media="all" rel="stylesheet"><link href="/assets/corpus-integration.css" rel="stylesheet"><link href="/assets/site-unified.css?v=6" rel="stylesheet">
@@ -22,6 +22,7 @@
 <link rel="alternate" hreflang="fr" href="https://bastosfilipe.com/rechercher/"><link rel="alternate" hreflang="en" href="https://bastosfilipe.com/en/search/"><link rel="alternate" hreflang="pt" href="https://bastosfilipe.com/pt/pesquisar/"><link rel="alternate" hreflang="x-default" href="https://bastosfilipe.com/rechercher/">
 <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
 <style>.pf-wrap{--pagefind-ui-primary:#1f3a5a;--pagefind-ui-text:#1b1f24;--pagefind-ui-background:#f4f2ec;--pagefind-ui-border:#c9c4b8;--pagefind-ui-tag:#e7e3d8;--pagefind-ui-font:inherit;margin-top:24px}</style>
+<link href="/assets/doc-search.css" rel="stylesheet">
 </head>
 <body class="page">
 <a class="screen-reader-text" href="/bio/#content">Aller au contenu</a>
@@ -30,18 +31,22 @@
 <a class="brand" href="/">Filipe Bastos</a>
 <ul class="" id="menu-main-fr"><li><a href="/">Accueil</a></li><li><a href="/bibliotheque-des-documents/">Bibliothèque<span class="m-hide"> des documents</span></a></li><li><a href="/bio/">Bio</a></li><li><a href="/arc/">Corpus ARC</a></li><li><a href="/contradictions/">Contradictions</a></li></ul> <a class="search-link" href="/rechercher/" aria-label="Rechercher" title="Rechercher" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin-right:6px;color:inherit;border:1px solid currentColor;border-radius:3px;opacity:.75;vertical-align:middle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a><details class="lang"><summary aria-label="Langue">FR</summary><div class="lang-menu"><a data-l="fr" href="/" lang="fr">Français</a><a data-l="en" href="/en/" lang="en">English</a><a data-l="pt" href="/pt/" lang="pt">Português</a><span>Traduction automatique</span><a data-tl="es" href="#" lang="es">Español</a><a data-tl="it" href="#" lang="it">Italiano</a><a data-tl="de" href="#" lang="de">Deutsch</a><a data-tl="zh-CN" href="#" lang="zh">中文</a></div></details></nav>
 </header>
-<main id="content" data-pagefind-meta="title:Rechercher dans le corpus" data-pagefind-ignore="all">
+<main id="content" data-pagefind-meta="title:Rechercher un document" data-pagefind-ignore="all">
 <div class="wrap page-shell">
 <span class="sec-eyebrow">Corpus ARC</span>
-<h1 class="entry-title">Rechercher dans le corpus</h1>
-<p>Tapez un mot, une idée ou un nom : la recherche parcourt les douze volumes, chapitre par chapitre, et montre chaque passage où il apparaît.</p>
+<h1 class="entry-title">Rechercher un document</h1>
+<p>Tapez un titre, un mot ou une idée : la recherche trouve d'abord les documents dont le titre le porte, puis les passages des dossiers qui le contiennent. Chaque document n'apparaît qu'une fois, à sa dernière version ; les versions antérieures sont données à la suite.</p>
+<div id="doc-search" data-lang="fr"></div>
+<details class="ds-all"><summary>Chercher dans tout le corpus, volumes compris, passage par passage</summary>
 <div id="search" class="pf-wrap"></div>
+</details>
 </div>
+<script src="/assets/doc-search.js?v=1" defer></script>
 <script src="/pagefind/pagefind-ui.js"></script>
 <script>
 window.addEventListener('DOMContentLoaded',function(){
-  var ui=new PagefindUI({element:'#search',showSubResults:true,showImages:false,resetStyles:false,translations:{placeholder:'Rechercher (ex. intrication, Brahmagupta, 198)'}});
-  try{var q=new URLSearchParams(location.search).get('q'); if(q) ui.triggerSearch(q);}catch(e){}
+  var ui=null,d=document.querySelector('.ds-all');
+  d.addEventListener('toggle',function(){ if(d.open&&!ui){ ui=new PagefindUI({element:'#search',showSubResults:true,showImages:false,resetStyles:false,translations:{placeholder:'Rechercher dans tout le corpus'}}); var v=document.getElementById('ds-q'); if(v&&v.value) ui.triggerSearch(v.value);} });
 });
 </script>
 </main>

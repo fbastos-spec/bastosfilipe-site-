@@ -22,6 +22,7 @@
 <link rel="alternate" hreflang="fr" href="https://bastosfilipe.com/rechercher/"><link rel="alternate" hreflang="en" href="https://bastosfilipe.com/en/search/"><link rel="alternate" hreflang="pt" href="https://bastosfilipe.com/pt/pesquisar/"><link rel="alternate" hreflang="x-default" href="https://bastosfilipe.com/rechercher/">
 <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
 <style>.pf-wrap{--pagefind-ui-primary:#1f3a5a;--pagefind-ui-text:#1b1f24;--pagefind-ui-background:#f4f2ec;--pagefind-ui-border:#c9c4b8;--pagefind-ui-tag:#e7e3d8;--pagefind-ui-font:inherit;margin-top:24px}</style>
+<link href="/assets/doc-search.css" rel="stylesheet">
 </head>
 <body class="page">
 <a class="screen-reader-text" href="/bio/#content">Skip to content</a>
@@ -33,15 +34,19 @@
 <main id="content" data-pagefind-meta="title:Search the corpus" data-pagefind-ignore="all">
 <div class="wrap page-shell">
 <span class="sec-eyebrow">ARC corpus</span>
-<h1 class="entry-title">Search the corpus</h1>
-<p>Type a word, an idea or a name: the search runs through the corpus, chapter by chapter, and shows every passage where it appears. The twelve volumes are in French; English pages are searched in English.</p>
+<h1 class="entry-title">Search for a document</h1>
+<p>Type a title, a word or an idea: the search finds first the documents whose title carries it, then the passages of the papers that contain it. Each document appears once, at its latest version; earlier versions follow.</p>
+<div id="doc-search" data-lang="en"></div>
+<details class="ds-all"><summary>Search the whole corpus, volumes included, passage by passage</summary>
 <div id="search" class="pf-wrap"></div>
+</details>
 </div>
+<script src="/assets/doc-search.js?v=1" defer></script>
 <script src="/pagefind/pagefind-ui.js"></script>
 <script>
 window.addEventListener('DOMContentLoaded',function(){
-  var ui=new PagefindUI({element:'#search',showSubResults:true,showImages:false,resetStyles:false,translations:{placeholder:'Search (e.g. entanglement, Brahmagupta, 198)'}});
-  try{var q=new URLSearchParams(location.search).get('q'); if(q) ui.triggerSearch(q);}catch(e){}
+  var ui=null,d=document.querySelector('.ds-all');
+  d.addEventListener('toggle',function(){ if(d.open&&!ui){ ui=new PagefindUI({element:'#search',showSubResults:true,showImages:false,resetStyles:false,translations:{placeholder:'Search the whole corpus'}}); var v=document.getElementById('ds-q'); if(v&&v.value) ui.triggerSearch(v.value);} });
 });
 </script>
 </main>
