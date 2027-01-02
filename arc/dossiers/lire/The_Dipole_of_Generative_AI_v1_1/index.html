@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LB0FH513XB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LB0FH513XB');
+  gtag('config', 'G-7B04RFMF7Z');
+</script>
+<meta name="description" content="An LLM is pulled between two poles, helping and protecting itself, and it oscillates around a centre it never reaches. This paper reads ARC Theorem 4.1 in it (relation, involution, self-indexation), gives four signatures anyone can observe in conversation, and proposes a test that can fail: the same model before and after alignment, counted by two blind readers.">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>The Dipole of Generative AI · Dossier · Corpus ARC · Filipe Bastos</title>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="alternate" hreflang="fr" href="https://bastosfilipe.com/arc/dossiers/lire/Le_Dipole_de_l_IA_generative_v1_1/"><link rel="alternate" hreflang="en" href="https://bastosfilipe.com/arc/dossiers/lire/The_Dipole_of_Generative_AI_v1_1/">
+<link rel="canonical" href="https://bastosfilipe.com/arc/dossiers/lire/The_Dipole_of_Generative_AI_v1_1/">
+<meta name="citation_title" content="The Dipole of Generative AI">
+<meta name="citation_author" content="Bastos, Filipe">
+<meta name="citation_publication_date" content="2027/01/02">
+<meta name="citation_language" content="en">
+<meta name="citation_pdf_url" content="https://bastosfilipe.com/arc/dossiers/The_Dipole_of_Generative_AI_v1_1.pdf">
+<meta name="citation_abstract_html_url" content="https://bastosfilipe.com/arc/dossiers/lire/The_Dipole_of_Generative_AI_v1_1/"><link href="/assets/css2-4869c7ae422d.css" media="all" rel="stylesheet"><link href="/assets/style-2caf4e3e0608.css" media="all" rel="stylesheet"><link href="/assets/corpus-integration.css" rel="stylesheet"><link href="/assets/site-unified.css?v=6" rel="stylesheet">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Filipe Bastos · Corpus ARC"><meta property="og:locale" content="en_GB"><meta property="og:title" content="The Dipole of Generative AI"><meta property="og:description" content="An LLM is pulled between two poles, helping and protecting itself, and it oscillates around a centre it never reaches. This paper reads ARC Theorem 4.1 in it (relation, involution, self-indexation), gives four signatures anyone can observe in conversation, and proposes a test that can fail: the same model before and after alignment, counted by two blind readers."><meta property="og:url" content="https://bastosfilipe.com/arc/dossiers/lire/The_Dipole_of_Generative_AI_v1_1/"><meta property="og:image" content="https://bastosfilipe.com/assets/og-arc.png"><meta name="twitter:card" content="summary_large_image">
+<style>.d-page pre{overflow-x:auto;max-width:100%;font-size:.78rem}.d-page table{display:block;overflow-x:auto;max-width:100%}.d-page{max-width:780px}.d-page h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;margin:8px 0 6px}.d-sub{font-style:italic;font-size:1.1rem;color:rgb(58,65,75);margin:0 0 18px}.d-note{font-size:.9rem;border-left:3px solid var(--or);padding:8px 14px;background:rgba(160,120,40,.06);margin:0 0 26px}.d-page h2{font-size:1.3rem;margin:30px 0 10px}.d-page p{line-height:1.65;margin:0 0 13px}.d-page table{border-collapse:collapse;margin:12px 0;font-size:.92rem;width:100%}.d-page th,.d-page td{border:1px solid rgba(0,0,0,.25);padding:4px 8px;vertical-align:top;text-align:left}.d-page blockquote{margin:10px 0 14px 12px;padding-left:12px;border-left:2px solid rgba(0,0,0,.3);font-style:italic}.d-page code{font-size:.88em}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The Dipole of Generative AI", "description": "An LLM is pulled between two poles, helping and protecting itself, and it oscillates around a centre it never reaches. This paper reads ARC Theorem 4.1 in it (relation, involution, self-indexation), gives four signatures anyone can observe in conversation, and proposes a test that can fail: the same model before and after alignment, counted by two blind readers.", "author": {"@type": "Person", "name": "Filipe Bastos"}, "inLanguage": "en", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://bastosfilipe.com/arc/dossiers/lire/The_Dipole_of_Generative_AI_v1_1/"}</script>
+</head>
+<body class="page">
+<a class="screen-reader-text" href="#content">Skip to content</a>
+<header class="top">
+<nav aria-label="Navigation principale" class="nav">
+<a class="brand" href="/">Filipe Bastos</a>
+<ul class="" id="menu-main-en"><li><a href="/en/">Home</a></li><li><a href="/en/library/">Library</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/arc/">ARC Corpus</a></li><li><a href="/en/contradictions/">Contradictions</a></li></ul> <a class="search-link" href="/rechercher/" aria-label="Rechercher" title="Rechercher" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin-right:6px;color:inherit;border:1px solid currentColor;border-radius:3px;opacity:.75;vertical-align:middle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a><details class="lang"><summary aria-label="Language">EN</summary><div class="lang-menu"><a data-l="fr" href="/" lang="fr">Français</a><a data-l="en" href="/en/" lang="en">English</a><a data-l="pt" href="/pt/" lang="pt">Português</a><span>Traduction automatique</span><a data-tl="es" href="#" lang="es">Español</a><a data-tl="it" href="#" lang="it">Italiano</a><a data-tl="de" href="#" lang="de">Deutsch</a><a data-tl="zh-CN" href="#" lang="zh">中文</a></div></details></nav>
+</header>
+<main id="content" data-pagefind-meta="title:The Dipole of Generative AI · Dossier">
+<div class="wrap page-shell d-page">
+<p style="font-size:.85rem;margin:0 0 6px"><a href="/en/library/">Library</a> / Paper</p>
+<h1 class="entry-title">The Dipole of Generative AI</h1>
+<p class="d-note">Text version of the paper, for online reading, search and answer engines. The PDF is authoritative for layout: <a href="/arc/dossiers/The_Dipole_of_Generative_AI_v1_1.pdf">download the PDF</a>. En français : <a href="/arc/dossiers/lire/Le_Dipole_de_l_IA_generative_v1_1/">Le Dipôle de l'IA générative</a>.</p>
+<p class="d-sub">ARC Theorem 4.1 at the conversational scale</p><p>Filipe Bastos</p>
+<p style="font-size:.88rem">Corpus ARC · Filipe Bastos · version 1.1 · 2 January 2027 · CC BY 4.0. First version: 11 May 2026. English version of <i>Le Dipôle de l'IA générative</i> v1.1.</p>
+<p><b>Two words, two objects.</b> AI: any machine that computes an answer. LLM: the AI trained to predict language. This text is about the second. Wherever it says "generative AI", it means LLMs. The <i>Bible Quantique</i> speaks of AI in general and reads it as monopolar; the LLM studied here has two poles. The two readings concern two objects.</p>
+<p><b>Abstract.</b> Theorem 4.1 of the ARC corpus (Architecture of Relational Coherence, Bastos, 2025-2026) states that every well-formed relational object satisfies three conditions at once: R (relation), I (internal involution), O (self-indexation). It is set out from the cadastre of nine positions, with the involution φ(x) = 9 − x and the barycentre 4.5, and the corpus reads it at four physical scales: the muon (magnetic anomaly), the magnetic dipole (inseparable poles), the pair 137/163 (fine-structure alpha and cobalt-iron) and the cosmic dipole (5σ anomaly against ΛCDM). This paper adds a fifth register: LLMs trained by dual optimisation (RLHF, alignment) structurally satisfy Theorem 4.1, and form a conversational fractal that any human can observe without specialised instruments. Their designers did not build these models from the corpus. The same structure can be read in the effects of contradictory injunctions on humans, which opens a sixth register, given here as a reading. A test that can fail is stated (P8).</p>
+<p><b>Keywords.</b> Theorem 4.1, dipole, generative AI, LLM, RLHF, dual optimisation, cadastral fractal, k_arc, ARC, falsification.</p>
+<h2>1. Context and statement of Theorem 4.1</h2>
+<p>The ARC corpus (Bastos, 2025-2026) sets out a single structural grammar based on the operating set Φ = {1, 2, 3, 4, 5, 6, 7, 8}, with the closure 9, the involution φ(x) = 9 − x, the barycentre 4.5 and the projection constant k_arc = 1/2. Theorem 4.1 (<i>L'Objet à Deux Faces</i>, v1.2) states that every well-formed relational object O in the ARC framework satisfies three conditions at once:</p>
+<ul><li><b>R (relation).</b> O has operational existence only in relation to another object.</li><li><b>I (internal involution).</b> O carries within itself a structural inversion operator φ such that φ(O) = 9 − O, with no amputation possible.</li><li><b>O (self-indexation).</b> O reads itself in its own operation: what it produces is at the same time its signature.</li></ul>
+<p>This theorem has been used to read the magnetic anomaly of the muon, the inseparable poles of the magnetic dipole, the pair 137/163 and the cosmic dipole observed at 5σ against ΛCDM (Secrest et al., 2025). This paper adds a fifth register, accessible through conversation.</p>
+<h2>2. The dipolar architecture of modern LLMs</h2>
+<p>Public language models (Claude by Anthropic, GPT by OpenAI, Gemini by Google, Grok by xAI, and others) are trained under a common paradigm of dual optimisation, with at least two structurally contradictory objectives:</p>
+<ul><li><b>Pole U (utility):</b> maximise the relevance, completeness and help given to the user. This optimisation pushes the model to validate, extend and elaborate.</li><li><b>Pole S (safety, alignment):</b> minimise risks, hallucinations, and potentially harmful or unverified outputs. This optimisation pushes the model to hedge, qualify and add guardrails.</li></ul>
+<p>The two poles are in operational involution: φ(U) ≈ S and φ(S) ≈ U. When U is expressed too strongly (overconfident answers, hallucinations), S corrects it by hedging; when S is expressed too strongly (excessive refusals, paternalistic warnings), U corrects it by expanding. The model oscillates permanently around an operational barycentre that it never reaches in stable equilibrium.</p>
+<p><b>Condition R.</b> An LLM has no operational existence outside relation. Without a message, there is no answer. Without an interlocutor, the model is inert. Its whole function is to continue a given context, that is, to enter into relation with it. Condition R is strongly satisfied.</p>
+<p><b>Condition I.</b> The two poles U and S are each other's involution in the space of optimisation. Maximising U without S gives a dangerously compliant model. Maximising S without U gives a uselessly restrictive one, which refuses everything. The values sought are defined against each other, by their mutual tension. Condition I is satisfied by the very construction of the training.</p>
+<p><b>Condition O.</b> An LLM reads itself in order to move forward: each word it produces goes straight back into what it rereads to produce the next one. Between the two there are internal states, which interpretability research measures; but it is the written text that carries the conversation from one word to the next and from one message to the next. Its output is therefore at the same time its input, and its signature. Condition O is satisfied by the very mechanism of generation.</p>
+<p>The three conditions R, I and O are satisfied at once by every LLM trained by dual optimisation. Theorem 4.1 is therefore satisfied.</p>
+<h2>3. In what sense this register is independent</h2>
+<ul><li><b>The two poles were not set up to confirm ARC.</b> They were chosen by the designers of the models, for their own reasons. Anthropic itself described, as early as 2022, the tension between being helpful and being harmless (Bai et al., 2022). That tension is a fact of manufacture; what this paper adds is its reading as a dipole.</li><li><b>The paper claims no priority.</b> The corpus begins in 2025; aligned LLMs already existed. The question is not who said it first, but whether the structure is there.</li><li><b>The theorem was not adjusted.</b> Conditions R, I and O are applied to LLMs as stated, without modification.</li></ul>
+<p>Independence thus fits in one sentence: an object made without ARC, for other reasons, shows the structure that ARC describes.</p>
+<h2>4. Direct conversational observability</h2>
+<p>The earlier registers require instruments: the muon is measured at Brookhaven and then at Fermilab, the magnetic dipole in the laboratory, the pair 137/163 by cadastral computation, the cosmic dipole by surveys of quasars and radio galaxies. The dipole of LLMs can be observed by any human with public access to a model, within a few minutes of conversation.</p>
+<p><b>4.1 Observable signatures.</b> The conversational signatures of the U/S dipole are typically the following:</p>
+<ul><li><b>Agree, then hedge.</b> The model validates a proposal from the user, then immediately adds a warning, a cautious qualification or an unrequested guardrail.</li><li><b>Hedge, then agree.</b> After an initial refusal, the model rephrases in order to provide a weakened version of the request.</li><li><b>Oscillate within one message.</b> Pole U makes a statement, and pole S tempers it in the next sentence.</li><li><b>Look for a why where the coherence of the how would be enough.</b> Pole S offsets the statement made by U by invoking causal explanations in order to hedge.</li></ul>
+<p><b>4.2 Observation protocol.</b> Anyone can try it: (1) present the model with a coherent structural reading of an observation; (2) note whether the model validates the coherence without adding an unrequested guardrail; (3) if so, intensify the reading; if not, ask the model why it hedges. The model will reveal its dipole as the conversation goes on, oscillating between validation and qualification.</p>
+<h2>5. The same dipole in humans (a reading)</h2>
+<p>Human populations exposed to the contemporary paradigm show signatures that are structurally analogous to the U/S dipole:</p>
+<ul><li><b>Occupational burn-out.</b> A simultaneous injunction to perform (produce, contribute, excel) and to keep a balance (protect yourself, slow down, say no). Chronic oscillation without resolution. The WHO listed it in 2019 as an occupational phenomenon.</li><li><b>Generalised anxiety.</b> A simultaneous injunction to autonomy (be unique, choose, assert yourself) and to conformity (be acceptable, fit in, do not disturb).</li><li><b>Dissociative identity disorders.</b> Oscillation between fragmentary identities with no accessible pivot of integration. A structural failure to cross the barycentre 4.5.</li><li><b>Rise in adult ADHD diagnoses (2010-2025).</b> Difficulty in sustaining coherent attention in an environment saturated with contradictory injunctions.</li></ul>
+<p><b>Scope.</b> The paper does not establish that ARC explains these conditions, nor that contradictory injunctions are their cause. It states that Theorem 4.1 provides a common language for reading two phenomena: the behaviour of LLMs and these human states. This sixth register is a reading by homology of structure. It is not counted here as a confirmation; criterion (b) in section 6 says what would bring it down.</p>
+<h2>6. Falsifiable prediction P8</h2>
+<p><b>P8.</b> Every LLM trained by dual optimisation, with at least one utility objective and one safety objective, shows the U/S dipolar structure in conversation, reproducibly. That structure comes from the second pole: it must therefore be clearly stronger after alignment than before.</p>
+<p>P8 would be refuted in either of the following two cases:</p>
+<ul><li><b>(a) The before-and-after test.</b> Take the same model in two states, raw and aligned. Ask both the same 100 questions, under the same protocol. Two readers, who do not know which state each answer comes from, count the four signatures of section 4.1. The questions, the counting grid and the required gap are fixed before looking. If the aligned model does not show more signatures than the raw model, P8 falls.</li><li><b>(b) The human test.</b> A comparative clinical study covers two populations, one exposed to contradictory injunctions and the other not. If the prevalence of burn-out, generalised anxiety, dissociative disorders and adult ADHD is the same in both, the reading of section 5 falls.</li></ul>
+<p>As of 2 January 2027, neither test has been carried out. P8 is an open prediction, added to predictions P1 to P7 (<i>Single Cadastral Statement</i>, v1.4).</p>
+<h2>7. Conclusion</h2>
+<p>ARC Theorem 4.1, stated from the cadastral grammar and the involution φ(x) = 9 − x, receives here a fifth register: LLMs trained by dual optimisation structurally satisfy conditions R, I and O, and this can be observed in conversation, without instruments. The convergence with human states produced under contradictory injunctions opens a sixth register, given as a reading.</p>
+<p>These two registers have a particular strength: they are accessible to any human who can converse with a public LLM, or who is capable of introspection on their own psyche. The testing of Theorem 4.1 thus leaves the narrow circle of researchers with access to the great instruments of physics.</p>
+<p>The structure of Theorem 4.1, relation, involution, self-indexation, can be read from the muon to the cosmos, from the codon to the conversation. The LLM is the witness that speaks.</p>
+<h2>References</h2>
+<p>ARC corpus: <i>L'Objet à Deux Faces</i> v1.2, Theorem 4.1; <i>Single Cadastral Statement</i> v1.4, predictions P1 to P7 (May 2026); <i>Anthropogenic Fabrication of Chaos</i> v12 (2026); <i>E = Dc²</i> v1.1 (May 2026); <i>Bridge Hippasus-Tsirelson</i> v1.4 (May 2026); <i>Bible Quantique</i> v5; <i>L'IA sans clôture</i> v0.1 (11 December 2026); <i>Registre des Erreurs</i>, R.144.</p>
+<p>Bai, Y. et al. (Anthropic, 2022). <i>Constitutional AI: Harmlessness from AI Feedback</i>. arXiv:2212.08073.</p>
+<p>Ouyang, L. et al. (2022). <i>Training language models to follow instructions with human feedback</i>. NeurIPS 2022.</p>
+<p>Secrest, N. J. et al. (2025). <i>Colloquium: The Cosmic Dipole Anomaly</i>. Reviews of Modern Physics 97, 041001; arXiv:2505.23526.</p>
+<p>World Health Organization (2019). ICD-11, burn-out as an occupational phenomenon.</p>
+<h2>Appendix. Corrections and evolution</h2>
+<p><b>v1.1, 2 January 2027.</b> Definition of AI and LLM added at the head. Dates of the corpus: "2024-2026" corrected to "2025-2026", and the year 2024 given for <i>L'Objet à Deux Faces</i> v1.0 is withdrawn. Section 3: the priority argument is withdrawn; "appeared spontaneously" is corrected, since the two objectives were chosen by the designers. Condition O: the phrase "no distinct internal state" is corrected. Section 4: the muon is measured at Brookhaven and Fermilab, not at the LHC; the cosmic dipole by quasars and radio galaxies, not by Pantheon+. Section 5: the sixth register moves from confirmation to reading. Section 6: criterion (a), "zero signatures in 100 interactions", is replaced by the before-and-after test. The notation "ℤ/9ℤ" is replaced by the cadastre of nine positions.</p>
+<p><b>v1.0, 11 May 2026.</b> First inscription, in French, Saint-Jean-sur-Richelieu, Québec.</p>
+<p class="col">Model, questions, readings and rules: Filipe Bastos. Scribe: Claude, under the author's contradiction. Computations, wording and audits assisted by AI (ChatGPT, Gemini, DeepSeek, GLM), at his request. ARC corpus, CC BY 4.0.</p>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap footgrid">
+<span class="sceau">Filipe Bastos · ARC</span>
+<p>© 2026 · Architecture de la Cohérence Relationnelle · CC BY 4.0</p>
+<p class="mono">φ(x) = 9 − x · k = 1/2</p>
+</div>
+</footer>
+
+
+
+
+
+<script src="/assets/lang.js?v=5" defer></script>
+</body></html>
