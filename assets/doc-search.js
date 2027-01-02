@@ -124,7 +124,7 @@
     if (extra) h += '<div class="ds-x">' + extra + '</div>';
     else if (d.resume) h += '<div class="ds-x">' + esc(d.resume) + '</div>';
     if (g.autres && g.autres.length) {
-      h += '<div class="ds-o">' + esc(T.older) + ' : ' + g.autres.map(function (o) {
+      h += '<div class="ds-o">' + esc(T.older) + (L === 'fr' ? ' : ' : ': ') + g.autres.map(function (o) {
         return '<a href="' + esc(o.url) + '">' + esc(o.version ? T.v + o.version : o.titre) + '</a>';
       }).join(', ') + '</div>';
     }
