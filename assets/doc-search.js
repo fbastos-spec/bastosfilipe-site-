@@ -35,7 +35,9 @@
   function dateTxt(d) {
     if (!d) return '';
     var p = d.split('-');
-    var j = +p[2], m = MOIS[+p[1] - 1];
+    var m = MOIS[+p[1] - 1];
+    if (!p[2]) return m + ' ' + p[0];
+    var j = +p[2];
     return L === 'en' ? j + ' ' + m + ' ' + p[0] : (j === 1 && L === 'fr' ? '1er' : j) + ' ' + m + ' ' + p[0];
   }
   function vnum(v) { var m = /(\d+)(?:\.(\d+))?/.exec(v || ''); return m ? (+m[1]) * 1000 + (+(m[2] || 0)) : -1; }
@@ -47,7 +49,7 @@
       var lab = [T.all, T.dos, T.vol, T.art][i];
       return '<button type="button" data-t="' + k + '"' + (i === 0 ? ' class="on"' : '') + '>' + lab + '</button>';
     }).join('') + '</span>' +
-    '<select id="ds-l"><option value="">' + esc(T.langs) + '</option><option value="fr">FR</option><option value="en">EN</option><option value="pt">PT</option></select></div></div>' +
+    '<select id="ds-l"><option value="">' + esc(T.langs) + '</option><option value="fr">FR</option><option value="en">EN</option><option value="pt">PT</option><option value="zh">ZH</option></select></div></div>' +
     '<p class="ds-count" id="ds-c"></p><ol class="ds-list" id="ds-r"></ol>' +
     '<section class="ds-in" id="ds-in" hidden><h2 class="ds-h">' + esc(T.intext) + '</h2><ol class="ds-list" id="ds-ir"></ol></section>';
 
@@ -171,13 +173,17 @@
         if (my !== seq) return;
         var byUrl = {};
         groupes.forEach(function (g) { [g].concat(g.autres.map(function (o) { return { doc: o, autres: [] }; })).forEach(function (x) { byUrl[x.doc.url] = x; }); });
-        var seen = {};
-        var hits = data.filter(function (d) { return d.url.indexOf('/arc/dossiers/lire/') >= 0; }).filter(function (d) {
+        var latest = {};
+        groupes.forEach(function (g) { latest[g.doc._k] = g.doc.url; });
+        var best = {}, order = [];
+        data.filter(function (d) { return d.url.indexOf('/arc/dossiers/lire/') >= 0; }).forEach(function (d) {
           var u = d.url.replace(/index\.html$/, '').replace(/#.*$/, ''), g = byUrl[u];
+          if (lang && g && g.doc.langue !== lang) return;
           var k = g ? g.doc._k : u;
-          if (seen[k]) return false; seen[k] = 1;
-          return !lang || !g || g.doc.langue === lang;
-        }).slice(0, 12);
+          if (!(k in best)) { best[k] = d; order.push(k); }
+          else if (latest[k] === u && best[k].url.replace(/#.*$/, '').replace(/index\.html$/, '') !== u) best[k] = d;
+        });
+        var hits = order.map(function (k) { return best[k]; }).slice(0, 12);
         inS.hidden = false;
         inR.innerHTML = hits.length ? hits.map(function (d) {
           var u = d.url.replace(/index\.html$/, '').replace(/#.*$/, ''), g = byUrl[u];

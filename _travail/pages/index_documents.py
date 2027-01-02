@@ -66,13 +66,18 @@ def dossiers():
         titre = meta(page, "citation_title") or (texte(h1.group(1)) if h1 else f.parent.name)
         # Sous-titre : ce qui suit le titre, jusqu'à la phrase « Version texte » / « Text version ».
         sous = ""
-        if corps.startswith(titre):
+        dsub = re.search(r'<p class="d-sub">(.*?)</p>', corps_html, re.S)
+        if dsub:
+            sous = texte(dsub.group(1))
+        elif corps.startswith(titre):
             reste = corps[len(titre):]
             k = re.search(r"(Version texte|Text version|Versão em texto|Versão texto)", reste)
             if k and k.start() < 300:
                 sous = reste[: k.start()].strip()
         nom = f.parent.name
-        if nom.endswith("_en") or "Text version" in corps[:600]:
+        if nom.endswith("_zh"):
+            langue = "zh"
+        elif nom.endswith("_en") or "Text version" in corps[:600]:
             langue = "en"
         elif nom.endswith("_pt") or "Versão em texto" in corps[:600]:
             langue = "pt"
@@ -85,8 +90,9 @@ def dossiers():
             date = date_iso(debut)
         if not date:
             d = meta(page, "citation_publication_date")
-            if re.match(r"\d{4}/\d{2}/\d{2}", d):
+            if re.match(r"\d{4}/\d{2}(/\d{2})?$", d):
                 date = d.replace("/", "-")
+        sous = re.sub(r"\s*(English edition|Edição portuguesa|Édition anglaise)\.?\s*$", "", sous).strip()
         pdf = meta(page, "citation_pdf_url").replace("https://bastosfilipe.com", "")
         resume = ""
         rm = re.search(r"(?:Résumé|Abstract|Resumo)\.?\s+(.{40,400}?[.!?])\s", corps)
